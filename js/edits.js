@@ -6,10 +6,12 @@
 // each character's own farm resource, a task's "Different for Lower Hall" and
 // reloading the characters, which a page that does not know them leaves alone
 // (the PC refuses an edit to the second section for a task that follows the first).
+// 7 added what each card is missing (`live` only). 8 added the rally card on
+// Home and its switch (`set_rally`).
 export const CONTRACT = 2;
-export const CONTRACTS = [1, 2, 3, 4, 5, 6];
+export const CONTRACTS = [1, 2, 3, 4, 5, 6, 7, 8];
 export const KINDS = ["set_setting", "set_often", "set_tick", "set_option", "set_same_as_high",
-  "set_farm_resource", "set_separate", "reload_characters"];
+  "set_farm_resource", "set_separate", "reload_characters", "set_rally"];
 
 /** The one thing an edit changes, as a string two edits can be compared by. */
 export function targetKey(kind, args = {}) {
@@ -22,6 +24,7 @@ export function targetKey(kind, args = {}) {
     case "set_farm_resource": return `farm_resource:${args.character}`;
     case "set_separate": return `separate:${args.task}`;
     case "reload_characters": return "reload";
+    case "set_rally": return "rally";
     default: throw new Error(`not a kind of edit: ${kind}`);
   }
 }
@@ -41,6 +44,7 @@ export function currentValue(settings, kind, args = {}) {
       return typeof pick === "string" ? pick : "";
     }
     case "set_separate": return (((s.sections || {}).lower || {}).separate || {})[args.task];
+    case "set_rally": return (s.rally || {}).on;
     default: return undefined;
   }
 }

@@ -1,6 +1,6 @@
 {
-  "contract": 6,
-  "at": 1794792573.089679,
+  "contract": 8,
+  "at": 1795298970.6037936,
   "data": {
     "sections": [
       {
@@ -870,19 +870,19 @@
       {
         "type": "priority",
         "items": [
-          "Character 2",
           "Character 4",
-          "Character 11",
-          "Character 1",
-          "Character 12",
           "Character 5",
           "Character 6",
-          "Character 10",
-          "Character 9",
-          "Character 8",
           "Character 7",
-          "Character 13",
+          "Character 8",
+          "Character 9",
+          "Character 10",
+          "Character 1",
+          "Character 2",
           "Character 3",
+          "Character 11",
+          "Character 12",
+          "Character 13",
           "Character 14"
         ],
         "ordered": false,
@@ -895,23 +895,7 @@
         "heading": "Characters",
         "default": [
           [
-            "Character 2",
-            false
-          ],
-          [
             "Character 4",
-            false
-          ],
-          [
-            "Character 11",
-            false
-          ],
-          [
-            "Character 1",
-            false
-          ],
-          [
-            "Character 12",
             false
           ],
           [
@@ -923,11 +907,7 @@
             false
           ],
           [
-            "Character 10",
-            false
-          ],
-          [
-            "Character 9",
+            "Character 7",
             false
           ],
           [
@@ -935,15 +915,35 @@
             false
           ],
           [
-            "Character 7",
+            "Character 9",
             false
           ],
           [
-            "Character 13",
+            "Character 10",
+            false
+          ],
+          [
+            "Character 1",
+            false
+          ],
+          [
+            "Character 2",
             false
           ],
           [
             "Character 3",
+            false
+          ],
+          [
+            "Character 11",
+            false
+          ],
+          [
+            "Character 12",
+            false
+          ],
+          [
+            "Character 13",
             false
           ],
           [
@@ -953,16 +953,6 @@
         ],
         "depends_on": "",
         "help": "Used with Chosen characters: only the ticked ones are run, in the order of the game's favorite list.",
-        "editable": true
-      },
-      {
-        "type": "flag",
-        "id": "lower_options",
-        "label": "Let tasks be set apart for Lower Hall",
-        "heading": "Lower Hall",
-        "default": false,
-        "depends_on": "",
-        "help": "Off: every task has one switch and one set of options, for all halls, and its card has no Lower Hall button. On: each task card gets a 'Different for Lower Hall' switch, and a task that has it on gets Lower Hall's own switch and options.",
         "editable": true
       },
       {
@@ -1303,26 +1293,22 @@
         "Twice a day"
       ]
     ],
-    "same_as_high": {
-      "label": "Same tasks as Hall 24+",
-      "help": "Run Lower Hall characters with the tasks ticked on Hall 24+. Lower Hall's own ticks are kept, greyed out, for when this is off. Its options - the resource to farm, the buildings to upgrade - are still its own."
-    },
     "characters": [
       {
         "id": "id:1000001",
-        "name": "Character 5"
+        "name": "Character 4"
       },
       {
         "id": "id:1000002",
-        "name": "Character 6"
+        "name": "Character 5"
       },
       {
         "id": "id:1000003",
-        "name": "Character 10"
+        "name": "Character 6"
       },
       {
         "id": "id:1000004",
-        "name": "Character 9"
+        "name": "Character 7"
       },
       {
         "id": "id:1000005",
@@ -1330,23 +1316,23 @@
       },
       {
         "id": "id:1000006",
-        "name": "Character 7"
+        "name": "Character 9"
       },
       {
         "id": "id:1000007",
-        "name": "Character 1"
+        "name": "Character 10"
       },
       {
         "id": "id:1000008",
-        "name": "Character 2"
+        "name": "Character 1"
       },
       {
         "id": "id:1000009",
-        "name": "Character 3"
+        "name": "Character 2"
       },
       {
         "id": "id:1000010",
-        "name": "Character 4"
+        "name": "Character 3"
       },
       {
         "id": "id:1000011",
@@ -1363,6 +1349,10 @@
       {
         "id": "id:1000014",
         "name": "Character 14"
+      },
+      {
+        "id": "id:1000015",
+        "name": "Character 15"
       }
     ],
     "farm_resource": {
@@ -1401,9 +1391,8 @@
       ]
     },
     "separate": {
-      "label": "Different for Lower Hall",
-      "help": "Off: one on/off and one set of options, for Hall 24+ and Lower Hall alike. On: Lower Hall gets its own switch and its own options on this card.",
-      "shown_by": "lower_options"
+      "label": "Hall 24+ and Lower Hall separately",
+      "help": "Off: all halls - one on/off and one set of options for Hall 24+ and Lower Hall alike. On: each has its own on/off and its own options on this card; with one of them off, only the other's options are shown."
     }
   }
 }

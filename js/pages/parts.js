@@ -81,6 +81,7 @@ export function labelOf(schema, kind, given) {
       return `${words}: ${(who && who.name) || named(args.character) || "a character"}`;
     }
     case "reload_characters": return "Reload characters";
+    case "set_rally": return "Join rally fort";
     default:
       return UNREADABLE;
   }

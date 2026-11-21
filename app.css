@@ -748,3 +748,36 @@ h4.half { margin-top: 14px; }
 .fold-head { display: flex; align-items: center; gap: 4px; cursor: pointer; }
 .fold-head h2 { margin: 14px 4px 6px 0; }
 .fold > .brief { margin: -4px 0 6px 26px; }
+
+/* What a card should have going and has not (contract 7). */
+.who-missing { list-style: none; margin: 6px 0 0; padding: 0; font-size: .8rem; color: var(--warn); }
+.who-missing li::before { content: "\26A0\FE0E  "; }
+
+/* Join rally fort on Home (contract 8): only while it is on. */
+.rally { border-top: 3px solid var(--danger); }
+.rally-head { display: flex; align-items: baseline; gap: 8px; }
+.rally-head h2 { margin: 0; font-size: 1rem; }
+.rally-flag { width: 12px; height: 14px; align-self: center; background:
+  linear-gradient(var(--danger), var(--danger)) 2px 0 / 9px 7px no-repeat,
+  linear-gradient(currentColor, currentColor) 0 0 / 2px 14px no-repeat; opacity: .85; }
+.rally-who { opacity: .7; font-size: .85rem; }
+.rally-count { margin-left: auto; font-weight: 700; }
+.rally-doing { margin: 4px 0 8px; font-size: .85rem; opacity: .8; }
+.rally-none { margin: 4px 0; font-size: .85rem; opacity: .7; }
+.rally-marches { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+.rm { display: flex; align-items: center; gap: 10px; }
+.rm-face { position: relative; flex: none; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center;
+  font-weight: 700; font-size: 1.1rem; color: var(--rm); border: 3px solid var(--rm);
+  background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--rm) 22%, transparent), color-mix(in srgb, var(--rm) 8%, transparent)); }
+.rm-badge { position: absolute; right: -5px; bottom: -5px; width: 20px; height: 20px; padding: 2px; border-radius: 50%;
+  background: var(--card, Canvas); border: 1.5px solid var(--rm); fill: none; stroke: var(--rm); stroke-width: 2.2;
+  stroke-linecap: round; stroke-linejoin: round; box-sizing: border-box; }
+.rm-text { display: flex; flex-direction: column; min-width: 0; }
+.rm-text small { color: var(--rm); }
+.rm-walking { --rm: var(--accent); }
+.rm-returning { --rm: var(--warn); }
+.rm-in-rally { --rm: var(--danger); }
+.rm-out { --rm: currentColor; }
+.rally-facts { margin: 8px 0 0; font-size: .75rem; opacity: .7; }
+.rally-switch .row { margin-top: 6px; }
+.tick { font-variant-numeric: tabular-nums; }

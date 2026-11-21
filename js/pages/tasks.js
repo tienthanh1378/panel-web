@@ -141,6 +141,19 @@ export function column(store, view, section, merged = false) {
   return html || '<p class="empty">No tasks here</p>';
 }
 
+/** Join rally fort's switch (contract 8): its other options are the PC's,
+ *  so only this - on or off, as its Save there does. */
+function rallySwitch(store, settings) {
+  const rally = settings && settings.rally;
+  if (!rally || typeof rally !== "object") return "";
+  const who = rally.character ? `For ${rally.character}. ` : "Choose its character on the PC first. ";
+  return `<div class="card same rally-task">${control(
+    { id: "rally", type: "flag", label: "Join rally fort",
+      help: `${who}Its other options are set on the PC.` },
+    rally.on === true, { kind: "set_rally", args: {}, pending: store.pending(targetKey("set_rally", {})),
+      enabled: store.canEdit() && (rally.on === true || Boolean(rally.character)) })}</div>`;
+}
+
 export function render(store, view, now) {
   const schema = dataOf(store, "schema");
   const settings = dataOf(store, "settings");
@@ -153,7 +166,8 @@ export function render(store, view, now) {
   const sub = (waiting ? `<p class="top-sub">${plural(waiting, "change")} pending</p>` : "")
     + (sections.length ? `<div class="picks picks-top">${sections.map((s) =>
       pick("section", s.id, s.label, s.id === section)).join("")}</div>` : "");
-  const header = top("Tasks", store, "settings", view, now, sub) + rejectedNotices(store);
+  const header = top("Tasks", store, "settings", view, now, sub) + rejectedNotices(store)
+    + rallySwitch(store, settings);
   if (!schema || !settings) return header + EMPTY;
 
   if (section === SPECIAL)

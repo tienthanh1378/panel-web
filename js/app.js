@@ -370,6 +370,14 @@ setInterval(() => {
   if (mayPoll({ visible: document.visibilityState === "visible", editing, expected, sinceLast: now() - lastRefresh })) refresh();
 }, 15000);
 
+// A rally countdown (Home, contract 8) moves every second, by itself: no draw.
+setInterval(() => {
+  for (const el of document.querySelectorAll("[data-ends]")) {
+    const left = Number(el.dataset.ends) - now();
+    el.textContent = left > 0 ? home.leftText(left) : el.dataset.after || "";
+  }
+}, 1000);
+
 // "Updated 2 min ago" and "in 2h47m" move with the clock, not only with a read.
 setInterval(() => {
   const active = document.activeElement;

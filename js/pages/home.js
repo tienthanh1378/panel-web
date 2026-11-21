@@ -4,6 +4,7 @@
 import { esc, amount, duration, minutesLeft, clockTime } from "../format.js";
 import { pcLine } from "../store.js";
 import { EMPTY, dataOf, top } from "./parts.js";
+import { control } from "../fields.js";
 
 const WORD = { now: "Now", trouble: "Trouble", done: "Done", pending: "To come" };
 const RESOURCES = [["food", "Food"], ["wood", "Wood"], ["stone", "Stone"], ["gold", "Gold"]];
@@ -165,6 +166,81 @@ function strips(who, view) {
   return goings(who).map(({ kind, going }) => strip(kind, going)).join("");
 }
 
+/** What the character should have going and has not (contract 7), in the
+ *  warning colour. */
+function missingLines(who) {
+  const lines = list(who.missing).filter((line) => typeof line === "string" && line);
+  return lines.length ? `<ul class="who-missing">${lines.map((line) => `<li>${esc(line)}</li>`).join("")}</ul>` : "";
+}
+
+/** 0:07, 12:30, 1:02:03 - a countdown in seconds. */
+export function leftText(seconds) {
+  const s = Math.max(0, Math.round(seconds));
+  const two = (n) => String(n).padStart(2, "0");
+  const h = Math.floor(s / 3600);
+  const m = Math.floor((s % 3600) / 60);
+  return h ? `${h}:${two(m)}:${two(s % 60)}` : `${m}:${two(s % 60)}`;
+}
+
+/** A countdown the page moves every second (app.js): `data-ends` is when it
+ *  ends, on the PC's clock; it reads `after` once it has. */
+const ticking = (ends, now, after = "") =>
+  `<span class="tick" data-ends="${ends}" data-after="${esc(after)}">${ends - now > 0 ? leftText(ends - now) : esc(after)}</span>`;
+
+const MARCH_WORDS = { walking: "Walking to the rally", returning: "Coming home", "in rally": "In the rally", out: "Out" };
+// The small picture at the lower right of a march's circle, as the game's rail has it.
+const MARCH_BADGE = {
+  walking: '<path d="M9 4.5a1.5 1.5 0 1 0 0-.01M7 21l2-6 3 2v4M10 9l-3 3M10 9l4 3 3-1M10 9l2 5"/>',
+  returning: '<path d="M9 14 4 9l5-5M4 9h11a5 5 0 0 1 0 10h-3"/>',
+  "in rally": '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
+  out: '<circle cx="12" cy="12" r="3"/>',
+};
+
+function march(m, now) {
+  const state = MARCH_BADGE[m.state] ? m.state : "out";
+  const name = String(m.name || "Rally march");
+  const words = state === "in rally" && m.detail ? String(m.detail) : MARCH_WORDS[state];
+  const left = state === "in rally" && typeof m.ends === "number"
+    ? ` · ${ticking(m.ends, now, "looking again")}${m.ends - now > 0 ? " left" : ""}` : "";
+  return `<li class="rm rm-${state.replace(" ", "-")}"><span class="rm-face" aria-hidden="true">${esc(name.slice(0, 1))}`
+    + `<svg class="rm-badge" viewBox="0 0 24 24">${MARCH_BADGE[state]}</svg></span>`
+    + `<span class="rm-text"><b>${esc(name)}</b><small>${esc(words)}${left}</small></span></li>`;
+}
+
+/** Join rally fort (contract 8): on Home only while it is on, as the panel's
+ *  own Home has it - what it is doing, each march out on a rally, and its
+ *  switch (off from here; on from Tasks). */
+function rallyCard(rally, store, now) {
+  if (!rally || typeof rally !== "object") return "";
+  const until = typeof rally.until === "number" ? rally.until : null;
+  const phase = String(rally.phase || "");
+  let doing = esc(phase);
+  if (until && until - now > 0) {
+    if (phase === "Starting") doing = `Starting in ${ticking(until, now, "now")}`;
+    else if (phase === "Looking for rallies") doing = `${esc(phase)} · next look ${ticking(until, now, "now")}`;
+    else doing = `${esc(phase)} · ${ticking(until, now, "now")}`;
+  }
+  const marches = list(rally.marches).filter((m) => m && typeof m === "object");
+  const facts = [
+    list(rally.farming).length ? `Farming: ${list(rally.farming).map(String).join(", ")}` : "",
+    number(rally.joined) ? `joined ${number(rally.joined)} this stretch` : "",
+    rally.last ? `last: ${rally.last}` : "",
+    `hours ${rally.hours || "any time"}`,
+    number(rally.km) ? `within ${number(rally.km)} km` : "",
+  ].filter(Boolean).map(esc).join(" · ");
+  const settings = dataOf(store, "settings") || {};
+  const on = Boolean((settings.rally || {}).on);
+  const toggle = control({ id: "rally", type: "flag", label: "On" }, on, {
+    kind: "set_rally", args: {}, pending: store.pending("rally"), enabled: store.canEdit() });
+  return `<section class="card rally"><div class="rally-head"><span class="rally-flag" aria-hidden="true"></span>`
+    + `<h2>Join rally fort</h2><span class="rally-who">${esc(rally.character)}</span>`
+    + `<span class="rally-count">${marches.length}/${number(rally.max) || 1}</span></div>`
+    + `<p class="rally-doing">${doing}</p>`
+    + (marches.length ? `<ul class="rally-marches">${marches.map((m) => march(m, now)).join("")}</ul>`
+      : '<p class="rally-none">No march out on a rally - free to join</p>')
+    + `<p class="rally-facts">${facts}</p><div class="rally-switch">${toggle}</div></section>`;
+}
+
 function card(who, ctx) {
   const view = ctx.view;
   const status = word(who.status, "pending");
@@ -179,6 +255,7 @@ function card(who, ctx) {
     + (known ? `<span class="who-facts">${known}</span>` : "")
     + pill(who, ctx)
     + `</div><ul class="who-res">${resources}</ul>`
+    + missingLines(who)
     + strips(who, view)
     + "</article>";
 }
@@ -346,6 +423,7 @@ export function render(store, view, now) {
       + `<span class="ev-who">${esc(e.who)}</span> ${esc(e.text)}</li>`).join("");
 
   return header
+    + rallyCard(live.rally, store, now)
     + `<div class="tiles tiles-home">${tiles}</div>`
     + held(live, view)
     + needs(live, view, label)

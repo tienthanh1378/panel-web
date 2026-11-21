@@ -1,28 +1,12 @@
 {
-  "contract": 6,
-  "at": 1794792573.089679,
+  "contract": 8,
+  "at": 1795298970.6037936,
   "data": {
     "settings": {
       "characters": "all",
       "chosen_characters": [
         [
-          "Character 2",
-          true
-        ],
-        [
           "Character 4",
-          true
-        ],
-        [
-          "Character 11",
-          false
-        ],
-        [
-          "Character 1",
-          true
-        ],
-        [
-          "Character 12",
           true
         ],
         [
@@ -34,11 +18,7 @@
           true
         ],
         [
-          "Character 10",
-          true
-        ],
-        [
-          "Character 9",
+          "Character 7",
           true
         ],
         [
@@ -46,11 +26,19 @@
           true
         ],
         [
-          "Character 7",
+          "Character 9",
           true
         ],
         [
-          "Character 13",
+          "Character 10",
+          true
+        ],
+        [
+          "Character 1",
+          true
+        ],
+        [
+          "Character 2",
           true
         ],
         [
@@ -58,11 +46,22 @@
           true
         ],
         [
+          "Character 11",
+          false
+        ],
+        [
+          "Character 12",
+          true
+        ],
+        [
+          "Character 13",
+          true
+        ],
+        [
           "Character 14",
           true
         ]
       ],
-      "lower_options": false,
       "repeat": true,
       "wait_hours": 3,
       "wait_minutes": 0,
@@ -111,13 +110,13 @@
           "alliance_gifts": true,
           "alliance_donate": true,
           "merchant": true,
-          "vip_shop": false,
+          "vip_shop": true,
           "collect_city": true,
           "dispatch": true,
           "expedition": true,
           "daily_objectives": true,
-          "farm_alliance_gold": false,
-          "fortress": false,
+          "farm_alliance_gold": true,
+          "fortress": true,
           "farm": true
         },
         "params": {
@@ -288,10 +287,10 @@
           "blacksmith": true,
           "claim_vip": true,
           "alliance_territory": true,
-          "alliance_gifts": false,
+          "alliance_gifts": true,
           "alliance_donate": true,
-          "merchant": false,
-          "vip_shop": false,
+          "merchant": true,
+          "vip_shop": true,
           "collect_city": true,
           "dispatch": false,
           "expedition": false,
@@ -425,11 +424,11 @@
             "replenish": true
           },
           "train_troops": {
-            "train_barracks": true,
+            "train_barracks": false,
             "tier_barracks": "highest",
-            "train_archery": true,
+            "train_archery": false,
             "tier_archery": "highest",
-            "train_stable": true,
+            "train_stable": false,
             "tier_stable": "highest",
             "train_siege": true,
             "tier_siege": "1"
@@ -447,7 +446,7 @@
           },
           "farm_alliance_gold": {
             "march": 1,
-            "rebuild": true
+            "rebuild": false
           },
           "fortress": {
             "march": 7,
@@ -463,20 +462,20 @@
         "separate": {
           "upgrade_city": true,
           "research": true,
-          "train_troops": true,
+          "train_troops": false,
           "blacksmith": false,
           "claim_vip": false,
           "alliance_territory": false,
-          "alliance_gifts": true,
+          "alliance_gifts": false,
           "alliance_donate": false,
-          "merchant": true,
+          "merchant": false,
           "vip_shop": false,
           "collect_city": false,
           "dispatch": true,
           "expedition": true,
           "daily_objectives": false,
           "farm_alliance_gold": true,
-          "fortress": false,
+          "fortress": true,
           "farm": true
         }
       },
@@ -492,7 +491,11 @@
       }
     },
     "farm_resources": {
-      "id:1000001": "wood"
+      "id:1000013": "gold"
+    },
+    "rally": {
+      "on": true,
+      "character": "Character 11"
     }
   }
 }

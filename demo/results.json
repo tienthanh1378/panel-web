@@ -1,8 +1,32 @@
 {
-  "contract": 6,
-  "at": 1794792573.089679,
+  "contract": 8,
+  "at": 1795298970.6037936,
   "data": {
     "results": [
+      {
+        "id": "79739070-f84c-4c88-a771-6503e6409138",
+        "status": "applied",
+        "message": "",
+        "at": 1794932789.11032,
+        "kind": "set_farm_resource",
+        "args": {
+          "character": "id:1000013",
+          "value": "gold",
+          "seen": ""
+        }
+      },
+      {
+        "id": "655f0516-554f-4e21-87e4-9b525f784932",
+        "status": "applied",
+        "message": "",
+        "at": 1794924557.3210812,
+        "kind": "set_separate",
+        "args": {
+          "task": "fortress",
+          "value": true,
+          "seen": false
+        }
+      },
       {
         "id": "a35430d0-ac07-4ae2-86ee-8232dc22e458",
         "status": "applied",
