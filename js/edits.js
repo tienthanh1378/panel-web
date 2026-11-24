@@ -9,7 +9,7 @@
 // 7 added what each card is missing (`live` only). 8 added the rally card on
 // Home and its switch (`set_rally`).
 export const CONTRACT = 2;
-export const CONTRACTS = [1, 2, 3, 4, 5, 6, 7, 8];
+export const CONTRACTS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 export const KINDS = ["set_setting", "set_often", "set_tick", "set_option", "set_same_as_high",
   "set_farm_resource", "set_separate", "reload_characters", "set_rally"];
 

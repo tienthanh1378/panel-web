@@ -1,12 +1,12 @@
 {
-  "contract": 8,
-  "at": 1795298970.6037936,
+  "contract": 9,
+  "at": 1795535696.3318775,
   "data": {
     "state": "waiting",
-    "line": "Waiting - next cycle at 17:04",
+    "line": "Waiting - next cycle at 09:43",
     "running": true,
     "cycle": 6,
-    "next_cycle_at": 1795309491.6188583,
+    "next_cycle_at": 1795542205.3976934,
     "asleep_until": null,
     "panel": {
       "version": "example",

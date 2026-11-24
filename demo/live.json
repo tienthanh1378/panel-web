@@ -1,172 +1,129 @@
 {
-  "contract": 8,
-  "at": 1795298970.6037936,
+  "contract": 9,
+  "at": 1795535696.3318775,
   "data": {
     "cycle": 6,
-    "cycle_started": "13:17:45",
-    "next": "Character 10",
+    "cycle_started": "05:28:29",
+    "next": "Character 9",
     "home_order": [
-      "Character 4",
-      "Character 5",
-      "Character 6",
-      "Character 7",
-      "Character 8",
       "Character 9",
       "Character 10",
       "Character 1",
       "Character 2",
       "Character 3",
+      "Character 4",
+      "Character 5",
+      "Character 6",
+      "Character 7",
+      "Character 8",
       "Character 11",
       "Character 12",
       "Character 13",
       "Character 14"
     ],
-    "last_cycle_seconds": 2043,
-    "cycle_done": "62 task run(s), 11 character(s), 178 skipped as done today",
-    "next_run": "3h12m (at 17:04) (drawn from 3h-3h30m)",
+    "last_cycle_seconds": 3018,
+    "cycle_done": "291 task run(s), 12 character(s), 3 cycle(s), 1 retried after farming, 1 character(s) revisited, 527 skipped as done today, 1 failure(s)",
+    "next_run": "1h55m (at 09:43)",
     "current": "",
-    "progress": 0.9333333333333333,
+    "progress": 1.0,
     "stopped": false,
     "totals": {
       "characters_done": 14,
-      "characters_total": 15,
-      "tasks_ok": 62,
-      "tasks_failed": 0,
+      "characters_total": 14,
+      "tasks_ok": 137,
+      "tasks_failed": 1,
       "tasks_nothing": 0,
-      "marches": 59,
-      "research": 0,
-      "upgrades": 1
+      "marches": 50,
+      "research": 1,
+      "upgrades": 0
+    },
+    "today": {
+      "day": "2026-11-24",
+      "r4_returned": 12,
+      "lodes_built": 1
     },
     "characters": [
       {
         "name": "Character 1",
         "game": "Game",
-        "index": 2,
-        "total": 11,
-        "section": "lower",
-        "why": "City Hall 18",
+        "index": 3,
+        "total": 12,
+        "section": "high",
+        "why": "power 18,886,873",
         "status": "done",
-        "started": "13:22:08",
-        "finished": "13:24:07",
+        "started": "05:35:18",
+        "finished": "05:38:08",
         "marches": 4,
         "order": [
           "upgrade_city",
           "research",
-          "alliance_donate",
           "expedition",
-          "collect_city",
-          "merchant",
-          "vip_shop",
-          "blacksmith",
-          "train_troops",
           "dispatch",
+          "collect_city",
           "alliance_territory",
-          "daily_objectives",
+          "alliance_donate",
+          "train_troops",
           "claim_vip",
+          "blacksmith",
+          "merchant",
+          "daily_objectives",
           "alliance_gifts",
+          "vip_shop",
+          "farm_alliance_gold",
           "fortress",
           "farm"
         ],
-        "hall": 18,
-        "vip": 5,
-        "power": 1628560,
+        "hall": 25,
+        "vip": 11,
+        "power": 18886873,
         "resources": {
-          "food": 62000000,
-          "wood": 39460000,
-          "stone": 56700000,
-          "gold": 41300000,
-          "gems": 8371
+          "food": 15380000,
+          "wood": 5560000,
+          "stone": 21630000,
+          "gold": 326800000,
+          "gems": 18037
         },
         "gained": {
-          "wood": 1180000
+          "food": 160000,
+          "wood": 140000,
+          "stone": 100000,
+          "gold": 7100000
         },
-        "research": {
-          "text": "Engineering 1→2",
-          "left_minutes": 408,
-          "fraction": 0.56
-        },
-        "upgrades": [
-          {
-            "text": "Siege Workshop to Level 17",
-            "left_minutes": 1225,
-            "fraction": 0.04
-          }
-        ],
-        "missing": [
-          "Upgrade · 1 of 2 builders idle"
-        ],
+        "research": null,
+        "upgrades": [],
+        "missing": [],
         "runs": [
+          {
+            "id": "upgrade_city",
+            "label": "Upgrade city",
+            "state": "skipped",
+            "detail": "not ticked for Hall 24+ - skipping",
+            "seconds": null,
+            "at": "05:35:18"
+          },
           {
             "id": "research",
             "label": "Research",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "not ticked for Hall 24+ - skipping",
             "seconds": null,
-            "at": "13:22:08"
-          },
-          {
-            "id": "alliance_donate",
-            "label": "Donate technology",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:22:08"
+            "at": "05:35:18"
           },
           {
             "id": "expedition",
             "label": "Collect Expedition",
             "state": "skipped",
-            "detail": "not ticked for Lower Hall - skipping",
+            "detail": "already run 2 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:22:08"
-          },
-          {
-            "id": "collect_city",
-            "label": "Collect resource in city",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:22:08"
-          },
-          {
-            "id": "merchant",
-            "label": "Buy from the merchant",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:22:08"
-          },
-          {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:22:08"
+            "at": "05:35:18"
           },
           {
             "id": "dispatch",
             "label": "Travel from Dispatch",
             "state": "skipped",
-            "detail": "not ticked for Lower Hall - skipping",
-            "seconds": null,
-            "at": "13:22:08"
-          },
-          {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:22:08"
-          },
-          {
-            "id": "daily_objectives",
-            "label": "Claim Daily Objectives",
-            "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:22:08"
+            "at": "05:35:18"
           },
           {
             "id": "claim_vip",
@@ -174,7 +131,23 @@
             "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:22:08"
+            "at": "05:35:18"
+          },
+          {
+            "id": "merchant",
+            "label": "Buy from the merchant",
+            "state": "skipped",
+            "detail": "not there for the alliance this cycle - skipping the walk",
+            "seconds": null,
+            "at": "05:35:18"
+          },
+          {
+            "id": "daily_objectives",
+            "label": "Claim Daily Objectives",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:35:18"
           },
           {
             "id": "alliance_gifts",
@@ -182,39 +155,634 @@
             "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:22:08"
+            "at": "05:35:18"
           },
           {
-            "id": "fortress",
-            "label": "Build 1 troop",
-            "state": "skipped",
-            "detail": "not ticked for Lower Hall - skipping",
-            "seconds": null,
-            "at": "13:22:08"
-          },
-          {
-            "id": "upgrade_city",
-            "label": "Upgrade city",
+            "id": "collect_city",
+            "label": "Collect resource in city",
             "state": "ok",
-            "detail": "City Hall 18; both builders busy (Wall to Level 18, Siege Workshop to Level 17)",
-            "seconds": 21.3,
-            "at": "13:22:14"
+            "detail": "16 bubble(s) collected in 4 click(s) (gold 4/4, stone 4/4, wood 4/4, food 4/4)",
+            "seconds": 7.1,
+            "at": "05:35:23"
           },
           {
-            "id": "vip_shop",
-            "label": "Buy from the VIP shop",
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
             "state": "ok",
-            "detail": "already bought out this week for Character 1",
-            "seconds": 2.1,
-            "at": "13:22:35"
+            "detail": "collected the finished item; started 5 x Animal Bone (40,729) (queue 0 -> 5/5)",
+            "seconds": 8.8,
+            "at": "05:35:30"
           },
           {
             "id": "train_troops",
             "label": "Keep troops training",
             "state": "ok",
             "detail": "nothing idle to train",
-            "seconds": 8.9,
-            "at": "13:22:37"
+            "seconds": 15.0,
+            "at": "05:35:39"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "ok",
+            "detail": "pressed CLAIM - claimed the territory earnings",
+            "seconds": 9.5,
+            "at": "05:35:54"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "ok",
+            "detail": "donated 17 time(s) to skill #1 (chances 17 -> 0)",
+            "seconds": 19.9,
+            "at": "05:36:04"
+          },
+          {
+            "id": "vip_shop",
+            "label": "Buy from the VIP shop",
+            "state": "ok",
+            "detail": "already bought out this week for Character 1",
+            "seconds": 1.5,
+            "at": "05:36:24"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "ok",
+            "detail": "the gather list had no 'Tap to Join' row (scored 0.41)",
+            "seconds": 16.1,
+            "at": "05:36:25"
+          },
+          {
+            "id": "fortress",
+            "label": "Build 1 troop",
+            "state": "ok",
+            "detail": "not sending - the day's building credit reward is already full at 20000/20000",
+            "seconds": 11.3,
+            "at": "05:36:41"
+          },
+          {
+            "id": "farm",
+            "label": "Farm resource",
+            "state": "ok",
+            "detail": "4 march(es) - queue full",
+            "seconds": 46.2,
+            "at": "05:36:53"
+          }
+        ]
+      },
+      {
+        "name": "Character 2",
+        "game": "Game",
+        "index": 4,
+        "total": 12,
+        "section": "high",
+        "why": "power 17,633,526",
+        "status": "done",
+        "started": "05:38:08",
+        "finished": "05:40:49",
+        "marches": 4,
+        "order": [
+          "upgrade_city",
+          "research",
+          "blacksmith",
+          "train_troops",
+          "merchant",
+          "expedition",
+          "collect_city",
+          "dispatch",
+          "claim_vip",
+          "daily_objectives",
+          "alliance_gifts",
+          "alliance_donate",
+          "alliance_territory",
+          "vip_shop",
+          "farm_alliance_gold",
+          "fortress",
+          "farm"
+        ],
+        "hall": 25,
+        "vip": 10,
+        "power": 17633526,
+        "resources": {
+          "food": 92200000,
+          "wood": 82700000,
+          "stone": 836400000,
+          "gold": 17620000,
+          "gems": 37921
+        },
+        "gained": {
+          "food": 1300000,
+          "wood": 1300000,
+          "stone": 13500000,
+          "gold": 140000
+        },
+        "research": null,
+        "upgrades": [],
+        "missing": [],
+        "runs": [
+          {
+            "id": "upgrade_city",
+            "label": "Upgrade city",
+            "state": "skipped",
+            "detail": "not ticked for Hall 24+ - skipping",
+            "seconds": null,
+            "at": "05:38:08"
+          },
+          {
+            "id": "research",
+            "label": "Research",
+            "state": "skipped",
+            "detail": "not ticked for Hall 24+ - skipping",
+            "seconds": null,
+            "at": "05:38:08"
+          },
+          {
+            "id": "merchant",
+            "label": "Buy from the merchant",
+            "state": "skipped",
+            "detail": "not there for the alliance this cycle - skipping the walk",
+            "seconds": null,
+            "at": "05:38:08"
+          },
+          {
+            "id": "expedition",
+            "label": "Collect Expedition",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:38:08"
+          },
+          {
+            "id": "dispatch",
+            "label": "Travel from Dispatch",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:38:08"
+          },
+          {
+            "id": "claim_vip",
+            "label": "Claim VIP chest",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:38:08"
+          },
+          {
+            "id": "daily_objectives",
+            "label": "Claim Daily Objectives",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:38:08"
+          },
+          {
+            "id": "alliance_gifts",
+            "label": "Collect alliance gifts",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:38:08"
+          },
+          {
+            "id": "collect_city",
+            "label": "Collect resource in city",
+            "state": "ok",
+            "detail": "16 bubble(s) collected in 4 click(s) (gold 4/4, stone 4/4, wood 4/4, food 4/4)",
+            "seconds": 7.9,
+            "at": "05:38:13"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "ok",
+            "detail": "collected the finished item; started 5 x Animal Bone (36,756) (queue 0 -> 5/5)",
+            "seconds": 9.1,
+            "at": "05:38:21"
+          },
+          {
+            "id": "train_troops",
+            "label": "Keep troops training",
+            "state": "ok",
+            "detail": "nothing idle to train",
+            "seconds": 9.0,
+            "at": "05:38:30"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "ok",
+            "detail": "pressed CLAIM - claimed the territory earnings",
+            "seconds": 8.6,
+            "at": "05:38:39"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "ok",
+            "detail": "donated 17 time(s) to skill #1 (chances 17 -> 0)",
+            "seconds": 21.3,
+            "at": "05:38:48"
+          },
+          {
+            "id": "vip_shop",
+            "label": "Buy from the VIP shop",
+            "state": "ok",
+            "detail": "already bought out this week for Character 2",
+            "seconds": 1.6,
+            "at": "05:39:09"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "ok",
+            "detail": "the gather list had no 'Tap to Join' row (scored 0.41)",
+            "seconds": 14.7,
+            "at": "05:39:11"
+          },
+          {
+            "id": "fortress",
+            "label": "Build 1 troop",
+            "state": "ok",
+            "detail": "not sending - the day's building credit reward is already full at 20000/20000",
+            "seconds": 11.1,
+            "at": "05:39:26"
+          },
+          {
+            "id": "farm",
+            "label": "Farm resource",
+            "state": "ok",
+            "detail": "4 march(es) - queue full",
+            "seconds": 43.6,
+            "at": "05:39:37"
+          }
+        ]
+      },
+      {
+        "name": "Character 3",
+        "game": "Game",
+        "index": 5,
+        "total": 12,
+        "section": "high",
+        "why": "power 17,000,177",
+        "status": "done",
+        "started": "05:40:49",
+        "finished": "05:43:31",
+        "marches": 4,
+        "order": [
+          "upgrade_city",
+          "research",
+          "daily_objectives",
+          "alliance_territory",
+          "alliance_gifts",
+          "collect_city",
+          "alliance_donate",
+          "merchant",
+          "claim_vip",
+          "blacksmith",
+          "vip_shop",
+          "expedition",
+          "dispatch",
+          "train_troops",
+          "farm_alliance_gold",
+          "fortress",
+          "farm"
+        ],
+        "hall": 25,
+        "vip": 10,
+        "power": 17000177,
+        "resources": {
+          "food": 100000000,
+          "wood": 50700000,
+          "stone": 53300000,
+          "gold": 15200000,
+          "gems": 3174
+        },
+        "gained": {
+          "wood": 900000,
+          "stone": 800000,
+          "gold": 1500000
+        },
+        "research": null,
+        "upgrades": [],
+        "missing": [],
+        "runs": [
+          {
+            "id": "upgrade_city",
+            "label": "Upgrade city",
+            "state": "skipped",
+            "detail": "not ticked for Hall 24+ - skipping",
+            "seconds": null,
+            "at": "05:40:49"
+          },
+          {
+            "id": "research",
+            "label": "Research",
+            "state": "skipped",
+            "detail": "not ticked for Hall 24+ - skipping",
+            "seconds": null,
+            "at": "05:40:49"
+          },
+          {
+            "id": "daily_objectives",
+            "label": "Claim Daily Objectives",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:40:49"
+          },
+          {
+            "id": "alliance_gifts",
+            "label": "Collect alliance gifts",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:40:49"
+          },
+          {
+            "id": "merchant",
+            "label": "Buy from the merchant",
+            "state": "skipped",
+            "detail": "not there for the alliance this cycle - skipping the walk",
+            "seconds": null,
+            "at": "05:40:49"
+          },
+          {
+            "id": "claim_vip",
+            "label": "Claim VIP chest",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:40:49"
+          },
+          {
+            "id": "expedition",
+            "label": "Collect Expedition",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:40:49"
+          },
+          {
+            "id": "dispatch",
+            "label": "Travel from Dispatch",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:40:49"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "ok",
+            "detail": "pressed CLAIM - claimed the territory earnings",
+            "seconds": 8.0,
+            "at": "05:40:54"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "ok",
+            "detail": "donated 17 time(s) to skill #1 (chances 17 -> 0)",
+            "seconds": 23.0,
+            "at": "05:41:02"
+          },
+          {
+            "id": "collect_city",
+            "label": "Collect resource in city",
+            "state": "ok",
+            "detail": "16 bubble(s) collected in 4 click(s) (gold 4/4, stone 4/4, wood 4/4, food 4/4)",
+            "seconds": 6.4,
+            "at": "05:41:25"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "ok",
+            "detail": "collected the finished item; started 4 x Animal Bone (24,860) (queue 1 -> 5/5)",
+            "seconds": 8.4,
+            "at": "05:41:31"
+          },
+          {
+            "id": "train_troops",
+            "label": "Keep troops training",
+            "state": "ok",
+            "detail": "nothing idle to train",
+            "seconds": 7.0,
+            "at": "05:41:40"
+          },
+          {
+            "id": "vip_shop",
+            "label": "Buy from the VIP shop",
+            "state": "ok",
+            "detail": "the VIP shop did not open - skipped",
+            "seconds": 2.8,
+            "at": "05:41:47"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "ok",
+            "detail": "the gather list had no 'Tap to Join' row (scored 0.41)",
+            "seconds": 16.5,
+            "at": "05:41:50"
+          },
+          {
+            "id": "fortress",
+            "label": "Build 1 troop",
+            "state": "ok",
+            "detail": "not sending - the day's building credit reward is already full at 20000/20000",
+            "seconds": 12.5,
+            "at": "05:42:06"
+          },
+          {
+            "id": "farm",
+            "label": "Farm resource",
+            "state": "ok",
+            "detail": "4 march(es) - queue full",
+            "seconds": 43.4,
+            "at": "05:42:19"
+          }
+        ]
+      },
+      {
+        "name": "Character 4",
+        "game": "Game",
+        "index": 6,
+        "total": 12,
+        "section": "high",
+        "why": "power 17,259,569",
+        "status": "done",
+        "started": "05:43:31",
+        "finished": "05:46:15",
+        "marches": 4,
+        "order": [
+          "upgrade_city",
+          "research",
+          "alliance_territory",
+          "daily_objectives",
+          "alliance_gifts",
+          "claim_vip",
+          "blacksmith",
+          "expedition",
+          "vip_shop",
+          "collect_city",
+          "train_troops",
+          "merchant",
+          "dispatch",
+          "alliance_donate",
+          "farm_alliance_gold",
+          "fortress",
+          "farm"
+        ],
+        "hall": 25,
+        "vip": 10,
+        "power": 17259569,
+        "resources": {
+          "food": 29250000,
+          "wood": 6300000,
+          "stone": 503900000,
+          "gold": 93700000,
+          "gems": 16215
+        },
+        "gained": {
+          "food": 90000,
+          "wood": 90000,
+          "stone": 11700000,
+          "gold": 1500000
+        },
+        "research": null,
+        "upgrades": [],
+        "missing": [],
+        "runs": [
+          {
+            "id": "upgrade_city",
+            "label": "Upgrade city",
+            "state": "skipped",
+            "detail": "not ticked for Hall 24+ - skipping",
+            "seconds": null,
+            "at": "05:43:31"
+          },
+          {
+            "id": "research",
+            "label": "Research",
+            "state": "skipped",
+            "detail": "not ticked for Hall 24+ - skipping",
+            "seconds": null,
+            "at": "05:43:31"
+          },
+          {
+            "id": "daily_objectives",
+            "label": "Claim Daily Objectives",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:43:31"
+          },
+          {
+            "id": "alliance_gifts",
+            "label": "Collect alliance gifts",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:43:31"
+          },
+          {
+            "id": "claim_vip",
+            "label": "Claim VIP chest",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:43:31"
+          },
+          {
+            "id": "expedition",
+            "label": "Collect Expedition",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:43:31"
+          },
+          {
+            "id": "merchant",
+            "label": "Buy from the merchant",
+            "state": "skipped",
+            "detail": "not there for the alliance this cycle - skipping the walk",
+            "seconds": null,
+            "at": "05:43:31"
+          },
+          {
+            "id": "dispatch",
+            "label": "Travel from Dispatch",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:43:31"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "ok",
+            "detail": "pressed CLAIM - claimed the territory earnings",
+            "seconds": 7.8,
+            "at": "05:43:37"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "ok",
+            "detail": "donated 17 time(s) to skill #1 (chances 17 -> 0)",
+            "seconds": 21.1,
+            "at": "05:43:44"
+          },
+          {
+            "id": "collect_city",
+            "label": "Collect resource in city",
+            "state": "ok",
+            "detail": "16 bubble(s) collected in 4 click(s) (gold 4/4, stone 4/4, wood 4/4, food 4/4)",
+            "seconds": 6.7,
+            "at": "05:44:06"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "ok",
+            "detail": "collected the finished item; started 5 x Animal Bone (37,878) (queue 0 -> 5/5)",
+            "seconds": 8.8,
+            "at": "05:44:12"
+          },
+          {
+            "id": "train_troops",
+            "label": "Keep troops training",
+            "state": "ok",
+            "detail": "training Siege Workshop (Tier I)",
+            "seconds": 13.5,
+            "at": "05:44:21"
+          },
+          {
+            "id": "vip_shop",
+            "label": "Buy from the VIP shop",
+            "state": "ok",
+            "detail": "the VIP shop did not open - skipped",
+            "seconds": 2.8,
+            "at": "05:44:35"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "ok",
+            "detail": "the gather list had no 'Tap to Join' row (scored 0.43)",
+            "seconds": 16.1,
+            "at": "05:44:37"
+          },
+          {
+            "id": "fortress",
+            "label": "Build 1 troop",
+            "state": "ok",
+            "detail": "not sending - the day's building credit reward is already full at 20000/20000",
+            "seconds": 10.0,
+            "at": "05:44:53"
           },
           {
             "id": "farm",
@@ -222,840 +790,88 @@
             "state": "ok",
             "detail": "4 march(es) - queue full",
             "seconds": 42.8,
-            "at": "13:22:46"
-          }
-        ]
-      },
-      {
-        "name": "Character 2",
-        "game": "Game",
-        "index": 3,
-        "total": 11,
-        "section": "lower",
-        "why": "City Hall 1",
-        "status": "done",
-        "started": "13:24:07",
-        "finished": "13:26:40",
-        "marches": 2,
-        "order": [
-          "upgrade_city",
-          "research",
-          "alliance_donate",
-          "collect_city",
-          "train_troops",
-          "claim_vip",
-          "alliance_territory",
-          "merchant",
-          "vip_shop",
-          "expedition",
-          "daily_objectives",
-          "dispatch",
-          "blacksmith",
-          "alliance_gifts",
-          "fortress",
-          "farm"
-        ],
-        "hall": 1,
-        "vip": 5,
-        "power": 1528883,
-        "resources": {
-          "food": 77900000,
-          "wood": 83000000,
-          "stone": 54500000,
-          "gold": 23100000,
-          "gems": 2066
-        },
-        "gained": {
-          "food": 6300000,
-          "gold": 1400000
-        },
-        "research": null,
-        "upgrades": [
-          {
-            "text": "Siege Workshop to Level 17",
-            "left_minutes": 117,
-            "fraction": 0.94
-          }
-        ],
-        "missing": [
-          "Research · none going",
-          "Upgrade · 1 of 2 builders idle"
-        ],
-        "runs": [
-          {
-            "id": "research",
-            "label": "Research",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:24:07"
-          },
-          {
-            "id": "alliance_donate",
-            "label": "Donate technology",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:24:07"
-          },
-          {
-            "id": "collect_city",
-            "label": "Collect resource in city",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:24:07"
-          },
-          {
-            "id": "claim_vip",
-            "label": "Claim VIP chest",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:24:07"
-          },
-          {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:24:07"
-          },
-          {
-            "id": "merchant",
-            "label": "Buy from the merchant",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:24:07"
-          },
-          {
-            "id": "expedition",
-            "label": "Collect Expedition",
-            "state": "skipped",
-            "detail": "not ticked for Lower Hall - skipping",
-            "seconds": null,
-            "at": "13:24:07"
-          },
-          {
-            "id": "daily_objectives",
-            "label": "Claim Daily Objectives",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:24:07"
-          },
-          {
-            "id": "dispatch",
-            "label": "Travel from Dispatch",
-            "state": "skipped",
-            "detail": "not ticked for Lower Hall - skipping",
-            "seconds": null,
-            "at": "13:24:07"
-          },
-          {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:24:07"
-          },
-          {
-            "id": "alliance_gifts",
-            "label": "Collect alliance gifts",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:24:07"
-          },
-          {
-            "id": "fortress",
-            "label": "Build 1 troop",
-            "state": "skipped",
-            "detail": "not ticked for Lower Hall - skipping",
-            "seconds": null,
-            "at": "13:24:07"
-          },
-          {
-            "id": "upgrade_city",
-            "label": "Upgrade city",
-            "state": "ok",
-            "detail": "City Hall 17; City Hall 17 -> 18: too long for the second builder's contract (queue notice closed); Academy 15 is busy (no upgrade button - already upgrading?); City Hall -> 18: too long for the second builder's contract (queue notice closed); Tavern: the upgrade dialog did not open",
-            "seconds": 75.3,
-            "at": "13:24:13"
-          },
-          {
-            "id": "train_troops",
-            "label": "Keep troops training",
-            "state": "ok",
-            "detail": "nothing idle to train",
-            "seconds": 11.6,
-            "at": "13:25:28"
-          },
-          {
-            "id": "vip_shop",
-            "label": "Buy from the VIP shop",
-            "state": "ok",
-            "detail": "already bought out this week for Character 2",
-            "seconds": 1.9,
-            "at": "13:25:40"
-          },
-          {
-            "id": "farm",
-            "label": "Farm resource",
-            "state": "ok",
-            "detail": "2 march(es) - queue full",
-            "seconds": 24.4,
-            "at": "13:25:42"
-          }
-        ]
-      },
-      {
-        "name": "Character 3",
-        "game": "Game",
-        "index": 4,
-        "total": 11,
-        "section": "lower",
-        "why": "City Hall 18",
-        "status": "done",
-        "started": "13:26:40",
-        "finished": "13:28:34",
-        "marches": 3,
-        "order": [
-          "upgrade_city",
-          "research",
-          "merchant",
-          "blacksmith",
-          "vip_shop",
-          "expedition",
-          "alliance_donate",
-          "dispatch",
-          "claim_vip",
-          "alliance_gifts",
-          "alliance_territory",
-          "train_troops",
-          "daily_objectives",
-          "collect_city",
-          "fortress",
-          "farm"
-        ],
-        "hall": 18,
-        "vip": 5,
-        "power": 1676788,
-        "resources": {
-          "food": 85100000,
-          "wood": 76700000,
-          "stone": 19550000,
-          "gold": 33900000,
-          "gems": 733
-        },
-        "gained": {
-          "stone": 500000,
-          "gold": 200000
-        },
-        "research": {
-          "text": "a technology",
-          "left_minutes": 257,
-          "fraction": 0.91
-        },
-        "upgrades": [
-          {
-            "text": "Archery Range to Level 18",
-            "left_minutes": 246,
-            "fraction": 0.8
-          },
-          {
-            "text": "City Hall to Level 19",
-            "left_minutes": 5345,
-            "fraction": 0.13
-          }
-        ],
-        "missing": [],
-        "runs": [
-          {
-            "id": "research",
-            "label": "Research",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:26:40"
-          },
-          {
-            "id": "merchant",
-            "label": "Buy from the merchant",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:26:40"
-          },
-          {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:26:40"
-          },
-          {
-            "id": "expedition",
-            "label": "Collect Expedition",
-            "state": "skipped",
-            "detail": "not ticked for Lower Hall - skipping",
-            "seconds": null,
-            "at": "13:26:40"
-          },
-          {
-            "id": "alliance_donate",
-            "label": "Donate technology",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:26:40"
-          },
-          {
-            "id": "dispatch",
-            "label": "Travel from Dispatch",
-            "state": "skipped",
-            "detail": "not ticked for Lower Hall - skipping",
-            "seconds": null,
-            "at": "13:26:40"
-          },
-          {
-            "id": "claim_vip",
-            "label": "Claim VIP chest",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:26:40"
-          },
-          {
-            "id": "alliance_gifts",
-            "label": "Collect alliance gifts",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:26:40"
-          },
-          {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:26:40"
-          },
-          {
-            "id": "daily_objectives",
-            "label": "Claim Daily Objectives",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:26:40"
-          },
-          {
-            "id": "collect_city",
-            "label": "Collect resource in city",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:26:40"
-          },
-          {
-            "id": "fortress",
-            "label": "Build 1 troop",
-            "state": "skipped",
-            "detail": "not ticked for Lower Hall - skipping",
-            "seconds": null,
-            "at": "13:26:40"
-          },
-          {
-            "id": "upgrade_city",
-            "label": "Upgrade city",
-            "state": "ok",
-            "detail": "City Hall 18; both builders busy (Archery Range to Level 18, City Hall to Level 19)",
-            "seconds": 18.2,
-            "at": "13:26:45"
-          },
-          {
-            "id": "vip_shop",
-            "label": "Buy from the VIP shop",
-            "state": "ok",
-            "detail": "already bought out this week for Character 3",
-            "seconds": 2.3,
-            "at": "13:27:03"
-          },
-          {
-            "id": "train_troops",
-            "label": "Keep troops training",
-            "state": "ok",
-            "detail": "training Siege Workshop (Tier I)",
-            "seconds": 11.9,
-            "at": "13:27:06"
-          },
-          {
-            "id": "farm",
-            "label": "Farm resource",
-            "state": "ok",
-            "detail": "3 march(es) - queue full",
-            "seconds": 35.2,
-            "at": "13:27:18"
-          }
-        ]
-      },
-      {
-        "name": "Character 4",
-        "game": "Game",
-        "index": 5,
-        "total": 11,
-        "section": "high",
-        "why": "power 18,354,046",
-        "status": "done",
-        "started": "13:28:34",
-        "finished": "13:30:33",
-        "marches": 5,
-        "order": [
-          "upgrade_city",
-          "research",
-          "alliance_donate",
-          "alliance_gifts",
-          "train_troops",
-          "collect_city",
-          "dispatch",
-          "merchant",
-          "vip_shop",
-          "alliance_territory",
-          "blacksmith",
-          "claim_vip",
-          "expedition",
-          "daily_objectives",
-          "fortress",
-          "farm"
-        ],
-        "hall": 25,
-        "vip": 11,
-        "power": 18354046,
-        "resources": {
-          "food": 1200000000,
-          "wood": 60600000,
-          "stone": 64900000,
-          "gold": 73200000,
-          "gems": 14667
-        },
-        "gained": {
-          "wood": 1100000,
-          "stone": 1100000,
-          "gold": 1300000
-        },
-        "research": null,
-        "upgrades": [],
-        "missing": [],
-        "runs": [
-          {
-            "id": "upgrade_city",
-            "label": "Upgrade city",
-            "state": "skipped",
-            "detail": "not ticked for Hall 24+ - skipping",
-            "seconds": null,
-            "at": "13:28:34"
-          },
-          {
-            "id": "research",
-            "label": "Research",
-            "state": "skipped",
-            "detail": "not ticked for Hall 24+ - skipping",
-            "seconds": null,
-            "at": "13:28:34"
-          },
-          {
-            "id": "alliance_donate",
-            "label": "Donate technology",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:28:34"
-          },
-          {
-            "id": "alliance_gifts",
-            "label": "Collect alliance gifts",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:28:34"
-          },
-          {
-            "id": "collect_city",
-            "label": "Collect resource in city",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:28:34"
-          },
-          {
-            "id": "dispatch",
-            "label": "Travel from Dispatch",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:28:34"
-          },
-          {
-            "id": "merchant",
-            "label": "Buy from the merchant",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:28:34"
-          },
-          {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:28:34"
-          },
-          {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:28:34"
-          },
-          {
-            "id": "claim_vip",
-            "label": "Claim VIP chest",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:28:34"
-          },
-          {
-            "id": "expedition",
-            "label": "Collect Expedition",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:28:34"
-          },
-          {
-            "id": "daily_objectives",
-            "label": "Claim Daily Objectives",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:28:34"
-          },
-          {
-            "id": "train_troops",
-            "label": "Keep troops training",
-            "state": "ok",
-            "detail": "nothing idle to train",
-            "seconds": 8.2,
-            "at": "13:28:40"
-          },
-          {
-            "id": "vip_shop",
-            "label": "Buy from the VIP shop",
-            "state": "ok",
-            "detail": "already bought out this week for Character 4",
-            "seconds": 2.2,
-            "at": "13:28:48"
-          },
-          {
-            "id": "fortress",
-            "label": "Build 1 troop",
-            "state": "ok",
-            "detail": "not sending - the day's building credit reward is already full at 20000/20000",
-            "seconds": 15.7,
-            "at": "13:28:50"
-          },
-          {
-            "id": "farm",
-            "label": "Farm resource",
-            "state": "ok",
-            "detail": "5 march(es) - queue full",
-            "seconds": 52.4,
-            "at": "13:29:06"
+            "at": "05:45:03"
           }
         ]
       },
       {
         "name": "Character 5",
         "game": "Game",
-        "index": 6,
-        "total": 11,
-        "section": "high",
-        "why": "power 19,197,223",
-        "status": "done",
-        "started": "13:30:33",
-        "finished": "13:33:01",
-        "marches": 5,
-        "order": [
-          "upgrade_city",
-          "research",
-          "alliance_donate",
-          "claim_vip",
-          "expedition",
-          "daily_objectives",
-          "alliance_territory",
-          "vip_shop",
-          "alliance_gifts",
-          "merchant",
-          "collect_city",
-          "train_troops",
-          "dispatch",
-          "blacksmith",
-          "fortress",
-          "farm"
-        ],
-        "hall": 25,
-        "vip": 10,
-        "power": 19197223,
-        "resources": {
-          "food": 8580000,
-          "wood": 120000000,
-          "stone": 69800000,
-          "gold": 77900000,
-          "gems": 19920
-        },
-        "gained": {
-          "food": 140000,
-          "stone": 1200000,
-          "gold": 1200000
-        },
-        "research": null,
-        "upgrades": [],
-        "missing": [],
-        "runs": [
-          {
-            "id": "upgrade_city",
-            "label": "Upgrade city",
-            "state": "skipped",
-            "detail": "not ticked for Hall 24+ - skipping",
-            "seconds": null,
-            "at": "13:30:33"
-          },
-          {
-            "id": "research",
-            "label": "Research",
-            "state": "skipped",
-            "detail": "not ticked for Hall 24+ - skipping",
-            "seconds": null,
-            "at": "13:30:33"
-          },
-          {
-            "id": "alliance_donate",
-            "label": "Donate technology",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:30:33"
-          },
-          {
-            "id": "claim_vip",
-            "label": "Claim VIP chest",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:30:33"
-          },
-          {
-            "id": "expedition",
-            "label": "Collect Expedition",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:30:33"
-          },
-          {
-            "id": "daily_objectives",
-            "label": "Claim Daily Objectives",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:30:33"
-          },
-          {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:30:33"
-          },
-          {
-            "id": "alliance_gifts",
-            "label": "Collect alliance gifts",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:30:33"
-          },
-          {
-            "id": "merchant",
-            "label": "Buy from the merchant",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:30:33"
-          },
-          {
-            "id": "collect_city",
-            "label": "Collect resource in city",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:30:33"
-          },
-          {
-            "id": "dispatch",
-            "label": "Travel from Dispatch",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:30:33"
-          },
-          {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:30:33"
-          },
-          {
-            "id": "vip_shop",
-            "label": "Buy from the VIP shop",
-            "state": "ok",
-            "detail": "already bought out this week for Character 5",
-            "seconds": 3.4,
-            "at": "13:30:39"
-          },
-          {
-            "id": "train_troops",
-            "label": "Keep troops training",
-            "state": "ok",
-            "detail": "nothing idle to train",
-            "seconds": 14.2,
-            "at": "13:30:42"
-          },
-          {
-            "id": "fortress",
-            "label": "Build 1 troop",
-            "state": "ok",
-            "detail": "not sending - the day's building credit reward is already full at 20000/20000",
-            "seconds": 23.0,
-            "at": "13:30:56"
-          },
-          {
-            "id": "farm",
-            "label": "Farm resource",
-            "state": "ok",
-            "detail": "5 march(es) - queue full",
-            "seconds": 57.6,
-            "at": "13:31:19"
-          }
-        ]
-      },
-      {
-        "name": "Character 6",
-        "game": "Game",
         "index": 7,
-        "total": 11,
-        "section": "high",
-        "why": "power 18,882,073",
-        "status": "done",
-        "started": "13:33:01",
-        "finished": "13:35:10",
-        "marches": 5,
+        "total": 12,
+        "section": "lower",
+        "why": "City Hall 16",
+        "status": "trouble",
+        "started": "05:46:15",
+        "finished": "05:49:38",
+        "marches": 3,
         "order": [
           "upgrade_city",
           "research",
           "expedition",
-          "vip_shop",
-          "alliance_gifts",
-          "claim_vip",
-          "dispatch",
-          "train_troops",
-          "daily_objectives",
           "merchant",
           "alliance_territory",
           "blacksmith",
-          "alliance_donate",
+          "daily_objectives",
+          "alliance_gifts",
+          "claim_vip",
+          "dispatch",
           "collect_city",
+          "alliance_donate",
+          "vip_shop",
+          "train_troops",
+          "farm_alliance_gold",
           "fortress",
           "farm"
         ],
-        "hall": 25,
-        "vip": 11,
-        "power": 18882073,
+        "hall": 16,
+        "vip": 5,
+        "power": 1225292,
         "resources": {
-          "food": 14940000,
-          "wood": 5120000,
-          "stone": 21040000,
-          "gold": 278400000,
-          "gems": 18037
+          "food": 65800000,
+          "wood": 66800000,
+          "stone": 48700000,
+          "gold": 19000000,
+          "gems": 913
         },
         "gained": {
-          "food": 140000,
-          "wood": 120000,
-          "stone": 100000,
-          "gold": 13400000
+          "food": 3200000,
+          "wood": 3900000
         },
-        "research": null,
-        "upgrades": [],
+        "research": {
+          "text": "Plow 0→1",
+          "left_minutes": 203,
+          "fraction": 0.38
+        },
+        "upgrades": [
+          {
+            "text": "Storehouse to Level 16",
+            "left_minutes": 46,
+            "fraction": 0.97
+          },
+          {
+            "text": "City Hall to Level 17",
+            "left_minutes": 3206,
+            "fraction": 0.54
+          }
+        ],
         "missing": [],
         "runs": [
-          {
-            "id": "upgrade_city",
-            "label": "Upgrade city",
-            "state": "skipped",
-            "detail": "not ticked for Hall 24+ - skipping",
-            "seconds": null,
-            "at": "13:33:01"
-          },
-          {
-            "id": "research",
-            "label": "Research",
-            "state": "skipped",
-            "detail": "not ticked for Hall 24+ - skipping",
-            "seconds": null,
-            "at": "13:33:01"
-          },
           {
             "id": "expedition",
             "label": "Collect Expedition",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 1) - skipping",
+            "detail": "not ticked for Lower Hall - skipping",
             "seconds": null,
-            "at": "13:33:01"
+            "at": "05:46:15"
           },
           {
-            "id": "alliance_gifts",
-            "label": "Collect alliance gifts",
+            "id": "merchant",
+            "label": "Buy from the merchant",
             "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "detail": "not there for the alliance this cycle - skipping the walk",
             "seconds": null,
-            "at": "13:33:01"
-          },
-          {
-            "id": "claim_vip",
-            "label": "Claim VIP chest",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:33:01"
-          },
-          {
-            "id": "dispatch",
-            "label": "Travel from Dispatch",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:33:01"
+            "at": "05:46:15"
           },
           {
             "id": "daily_objectives",
@@ -1063,757 +879,192 @@
             "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:33:01"
+            "at": "05:46:15"
           },
           {
-            "id": "merchant",
-            "label": "Buy from the merchant",
+            "id": "alliance_gifts",
+            "label": "Collect alliance gifts",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:33:01"
+            "at": "05:46:15"
           },
           {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
+            "id": "claim_vip",
+            "label": "Claim VIP chest",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:33:01"
+            "at": "05:46:15"
           },
           {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
+            "id": "dispatch",
+            "label": "Travel from Dispatch",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "not ticked for Lower Hall - skipping",
             "seconds": null,
-            "at": "13:33:01"
+            "at": "05:46:15"
           },
           {
-            "id": "alliance_donate",
-            "label": "Donate technology",
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "not ticked for Lower Hall - skipping",
             "seconds": null,
-            "at": "13:33:01"
-          },
-          {
-            "id": "collect_city",
-            "label": "Collect resource in city",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:33:01"
-          },
-          {
-            "id": "vip_shop",
-            "label": "Buy from the VIP shop",
-            "state": "ok",
-            "detail": "already bought out this week for Character 6",
-            "seconds": 2.0,
-            "at": "13:33:06"
-          },
-          {
-            "id": "train_troops",
-            "label": "Keep troops training",
-            "state": "ok",
-            "detail": "nothing idle to train",
-            "seconds": 16.7,
-            "at": "13:33:08"
+            "at": "05:46:15"
           },
           {
             "id": "fortress",
             "label": "Build 1 troop",
-            "state": "ok",
-            "detail": "not sending - the day's building credit reward is already full at 20000/20000",
-            "seconds": 16.2,
-            "at": "13:33:25"
+            "state": "skipped",
+            "detail": "not ticked for Lower Hall - skipping",
+            "seconds": null,
+            "at": "05:46:15"
           },
-          {
-            "id": "farm",
-            "label": "Farm resource",
-            "state": "ok",
-            "detail": "5 march(es) - queue full",
-            "seconds": 50.4,
-            "at": "13:33:41"
-          }
-        ]
-      },
-      {
-        "name": "Character 7",
-        "game": "Game",
-        "index": 8,
-        "total": 11,
-        "section": "high",
-        "why": "power 17,619,126",
-        "status": "done",
-        "started": "13:35:10",
-        "finished": "13:38:06",
-        "marches": 5,
-        "order": [
-          "upgrade_city",
-          "research",
-          "merchant",
-          "dispatch",
-          "vip_shop",
-          "blacksmith",
-          "alliance_gifts",
-          "claim_vip",
-          "alliance_territory",
-          "collect_city",
-          "expedition",
-          "alliance_donate",
-          "daily_objectives",
-          "train_troops",
-          "fortress",
-          "farm"
-        ],
-        "hall": 25,
-        "vip": 10,
-        "power": 17619126,
-        "resources": {
-          "food": 87100000,
-          "wood": 16600000,
-          "stone": 751700000,
-          "gold": 16050000,
-          "gems": 37921
-        },
-        "gained": {
-          "food": 600000,
-          "wood": 9040000,
-          "stone": 30900000,
-          "gold": 120000
-        },
-        "research": null,
-        "upgrades": [],
-        "missing": [],
-        "runs": [
           {
             "id": "upgrade_city",
             "label": "Upgrade city",
-            "state": "skipped",
-            "detail": "not ticked for Hall 24+ - skipping",
-            "seconds": null,
-            "at": "13:35:10"
-          },
-          {
-            "id": "research",
-            "label": "Research",
-            "state": "skipped",
-            "detail": "not ticked for Hall 24+ - skipping",
-            "seconds": null,
-            "at": "13:35:10"
-          },
-          {
-            "id": "dispatch",
-            "label": "Travel from Dispatch",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:35:10"
-          },
-          {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:35:10"
-          },
-          {
-            "id": "alliance_gifts",
-            "label": "Collect alliance gifts",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:35:10"
-          },
-          {
-            "id": "claim_vip",
-            "label": "Claim VIP chest",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:35:10"
+            "state": "ok",
+            "detail": "City Hall 16; both builders busy (Storehouse to Level 16, City Hall to Level 17)",
+            "seconds": 15.0,
+            "at": "05:46:21"
           },
           {
             "id": "alliance_territory",
             "label": "Claim alliance resource",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:35:10"
-          },
-          {
-            "id": "collect_city",
-            "label": "Collect resource in city",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:35:10"
-          },
-          {
-            "id": "expedition",
-            "label": "Collect Expedition",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:35:10"
+            "state": "ok",
+            "detail": "pressed CLAIM - claimed the territory earnings",
+            "seconds": 7.9,
+            "at": "05:46:36"
           },
           {
             "id": "alliance_donate",
             "label": "Donate technology",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:35:10"
-          },
-          {
-            "id": "daily_objectives",
-            "label": "Claim Daily Objectives",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:35:10"
-          },
-          {
-            "id": "merchant",
-            "label": "Buy from the merchant",
             "state": "ok",
-            "detail": "bought 7 item(s) over two stocks",
-            "seconds": 28.4,
-            "at": "13:35:16"
-          },
-          {
-            "id": "vip_shop",
-            "label": "Buy from the VIP shop",
-            "state": "ok",
-            "detail": "already bought out this week for Character 7",
-            "seconds": 1.8,
-            "at": "13:35:45"
-          },
-          {
-            "id": "train_troops",
-            "label": "Keep troops training",
-            "state": "ok",
-            "detail": "training Siege Workshop (Tier I)",
-            "seconds": 13.8,
-            "at": "13:35:47"
-          },
-          {
-            "id": "fortress",
-            "label": "Build 1 troop",
-            "state": "ok",
-            "detail": "not sending - the day's building credit reward is already full at 20000/20000",
-            "seconds": 13.9,
-            "at": "13:36:00"
-          },
-          {
-            "id": "farm",
-            "label": "Farm resource",
-            "state": "ok",
-            "detail": "5 march(es) - queue full",
-            "seconds": 56.7,
-            "at": "13:36:14"
-          }
-        ]
-      },
-      {
-        "name": "Character 8",
-        "game": "Game",
-        "index": 9,
-        "total": 11,
-        "section": "high",
-        "why": "power 16,987,377",
-        "status": "done",
-        "started": "13:38:06",
-        "finished": "13:40:24",
-        "marches": 5,
-        "order": [
-          "upgrade_city",
-          "research",
-          "train_troops",
-          "blacksmith",
-          "claim_vip",
-          "daily_objectives",
-          "alliance_donate",
-          "merchant",
-          "dispatch",
-          "collect_city",
-          "alliance_territory",
-          "vip_shop",
-          "alliance_gifts",
-          "expedition",
-          "fortress",
-          "farm"
-        ],
-        "hall": 25,
-        "vip": 10,
-        "power": 16987377,
-        "resources": {
-          "food": 92970000,
-          "wood": 46200000,
-          "stone": 48800000,
-          "gold": 6060000,
-          "gems": 3174
-        },
-        "gained": {
-          "food": 3640000,
-          "wood": 700000,
-          "stone": 800000,
-          "gold": 120000
-        },
-        "research": null,
-        "upgrades": [],
-        "missing": [],
-        "runs": [
-          {
-            "id": "upgrade_city",
-            "label": "Upgrade city",
-            "state": "skipped",
-            "detail": "not ticked for Hall 24+ - skipping",
-            "seconds": null,
-            "at": "13:38:06"
-          },
-          {
-            "id": "research",
-            "label": "Research",
-            "state": "skipped",
-            "detail": "not ticked for Hall 24+ - skipping",
-            "seconds": null,
-            "at": "13:38:06"
-          },
-          {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:38:06"
-          },
-          {
-            "id": "claim_vip",
-            "label": "Claim VIP chest",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:38:06"
-          },
-          {
-            "id": "daily_objectives",
-            "label": "Claim Daily Objectives",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:38:06"
-          },
-          {
-            "id": "alliance_donate",
-            "label": "Donate technology",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:38:06"
-          },
-          {
-            "id": "dispatch",
-            "label": "Travel from Dispatch",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:38:06"
-          },
-          {
-            "id": "collect_city",
-            "label": "Collect resource in city",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:38:06"
-          },
-          {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:38:06"
-          },
-          {
-            "id": "alliance_gifts",
-            "label": "Collect alliance gifts",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:38:06"
-          },
-          {
-            "id": "expedition",
-            "label": "Collect Expedition",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:38:06"
-          },
-          {
-            "id": "train_troops",
-            "label": "Keep troops training",
-            "state": "ok",
-            "detail": "training Siege Workshop (Tier I)",
-            "seconds": 14.1,
-            "at": "13:38:11"
-          },
-          {
-            "id": "merchant",
-            "label": "Buy from the merchant",
-            "state": "ok",
-            "detail": "the merchant's shop did not open - skipped",
-            "seconds": 0.9,
-            "at": "13:38:25"
-          },
-          {
-            "id": "vip_shop",
-            "label": "Buy from the VIP shop",
-            "state": "ok",
-            "detail": "the VIP shop did not open - skipped",
-            "seconds": 3.4,
-            "at": "13:38:26"
-          },
-          {
-            "id": "fortress",
-            "label": "Build 1 troop",
-            "state": "ok",
-            "detail": "not sending - the day's building credit reward is already full at 20000/20000",
-            "seconds": 14.0,
-            "at": "13:38:30"
-          },
-          {
-            "id": "farm",
-            "label": "Farm resource",
-            "state": "ok",
-            "detail": "5 march(es) - queue full",
-            "seconds": 55.0,
-            "at": "13:38:44"
-          }
-        ]
-      },
-      {
-        "name": "Character 9",
-        "game": "Game",
-        "index": 10,
-        "total": 11,
-        "section": "high",
-        "why": "power 17,246,769",
-        "status": "done",
-        "started": "13:40:24",
-        "finished": "13:42:59",
-        "marches": 5,
-        "order": [
-          "upgrade_city",
-          "research",
-          "claim_vip",
-          "expedition",
-          "daily_objectives",
-          "blacksmith",
-          "merchant",
-          "alliance_gifts",
-          "train_troops",
-          "dispatch",
-          "alliance_donate",
-          "collect_city",
-          "alliance_territory",
-          "vip_shop",
-          "fortress",
-          "farm"
-        ],
-        "hall": 25,
-        "vip": 10,
-        "power": 17246769,
-        "resources": {
-          "food": 28720000,
-          "wood": 5790000,
-          "stone": 427500000,
-          "gold": 7930000,
-          "gems": 16215
-        },
-        "gained": {
-          "food": 50000,
-          "wood": 50000,
-          "stone": 27500000
-        },
-        "research": null,
-        "upgrades": [],
-        "missing": [],
-        "runs": [
-          {
-            "id": "upgrade_city",
-            "label": "Upgrade city",
-            "state": "skipped",
-            "detail": "not ticked for Hall 24+ - skipping",
-            "seconds": null,
-            "at": "13:40:24"
-          },
-          {
-            "id": "research",
-            "label": "Research",
-            "state": "skipped",
-            "detail": "not ticked for Hall 24+ - skipping",
-            "seconds": null,
-            "at": "13:40:24"
-          },
-          {
-            "id": "claim_vip",
-            "label": "Claim VIP chest",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:40:24"
-          },
-          {
-            "id": "expedition",
-            "label": "Collect Expedition",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:40:24"
-          },
-          {
-            "id": "daily_objectives",
-            "label": "Claim Daily Objectives",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:40:24"
-          },
-          {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:40:24"
-          },
-          {
-            "id": "alliance_gifts",
-            "label": "Collect alliance gifts",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:40:24"
-          },
-          {
-            "id": "dispatch",
-            "label": "Travel from Dispatch",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:40:24"
-          },
-          {
-            "id": "alliance_donate",
-            "label": "Donate technology",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:40:24"
-          },
-          {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:40:24"
-          },
-          {
-            "id": "merchant",
-            "label": "Buy from the merchant",
-            "state": "ok",
-            "detail": "bought 7 item(s) over two stocks",
-            "seconds": 23.7,
-            "at": "13:40:29"
+            "detail": "donated 17 time(s) to skill #1 (chances 17 -> 0)",
+            "seconds": 26.5,
+            "at": "05:46:44"
           },
           {
             "id": "collect_city",
             "label": "Collect resource in city",
             "state": "ok",
             "detail": "16 bubble(s) collected in 4 click(s) (gold 4/4, stone 4/4, wood 4/4, food 4/4)",
-            "seconds": 8.3,
-            "at": "13:40:53"
+            "seconds": 15.0,
+            "at": "05:47:10"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "failed",
+            "detail": "BlacksmithMissing: the blacksmith options did not appear (settings icon score 0.47; screen saved to captures\\smith-options-missing-054734.png)",
+            "seconds": null,
+            "at": "05:47:25"
           },
           {
             "id": "train_troops",
             "label": "Keep troops training",
             "state": "ok",
-            "detail": "training Siege Workshop (Tier I)",
-            "seconds": 11.7,
-            "at": "13:41:01"
+            "detail": "nothing idle to train",
+            "seconds": 19.8,
+            "at": "05:47:35"
+          },
+          {
+            "id": "research",
+            "label": "Research",
+            "state": "ok",
+            "detail": "researching Plow 0 -> 1 - 5h28m left (done about 11:17)",
+            "seconds": 42.3,
+            "at": "05:47:55"
           },
           {
             "id": "vip_shop",
             "label": "Buy from the VIP shop",
             "state": "ok",
-            "detail": "the VIP shop did not open - skipped",
-            "seconds": 3.0,
-            "at": "13:41:13"
-          },
-          {
-            "id": "fortress",
-            "label": "Build 1 troop",
-            "state": "ok",
-            "detail": "not sending - the day's building credit reward is already full at 20000/20000",
-            "seconds": 15.4,
-            "at": "13:41:16"
+            "detail": "already bought out this week for Character 5",
+            "seconds": 1.7,
+            "at": "05:48:37"
           },
           {
             "id": "farm",
             "label": "Farm resource",
             "state": "ok",
-            "detail": "5 march(es) - queue full",
-            "seconds": 58.8,
-            "at": "13:41:32"
+            "detail": "3 march(es) - queue full",
+            "seconds": 30.4,
+            "at": "05:48:39"
           }
         ]
       },
       {
-        "name": "Character 10",
+        "name": "Character 6",
         "game": "Game",
-        "index": 11,
-        "total": 11,
+        "index": 8,
+        "total": 12,
         "section": "lower",
-        "why": "City Hall 16",
+        "why": "City Hall 18",
         "status": "done",
-        "started": "13:42:59",
-        "finished": "13:44:41",
-        "marches": 0,
+        "started": "05:49:38",
+        "finished": "05:53:10",
+        "marches": 2,
         "order": [
           "upgrade_city",
           "research",
           "alliance_gifts",
-          "merchant",
-          "expedition",
-          "vip_shop",
-          "train_troops",
-          "collect_city",
-          "claim_vip",
-          "alliance_territory",
-          "alliance_donate",
-          "daily_objectives",
           "dispatch",
+          "claim_vip",
+          "expedition",
+          "train_troops",
+          "merchant",
           "blacksmith",
+          "vip_shop",
+          "collect_city",
+          "alliance_territory",
+          "daily_objectives",
+          "alliance_donate",
+          "farm_alliance_gold",
           "fortress",
           "farm"
         ],
-        "hall": 16,
+        "hall": 18,
         "vip": 5,
-        "power": 1165284,
+        "power": 1717914,
         "resources": {
-          "food": 64400000,
-          "wood": 64900000,
-          "stone": 47100000,
-          "gold": 19800000,
-          "gems": 1063
+          "food": 60100000,
+          "wood": 42950000,
+          "stone": 57700000,
+          "gold": 43700000,
+          "gems": 8071
         },
         "gained": {
-          "food": 1700000,
-          "wood": 1500000,
-          "gold": 1200000
+          "food": 900000,
+          "wood": 970000,
+          "stone": 600000,
+          "gold": 500000
         },
-        "research": {
-          "text": "Buckler 3→4",
-          "left_minutes": 151,
-          "fraction": 0.78
-        },
+        "research": null,
         "upgrades": [
           {
-            "text": "Hospital to Level 15",
-            "left_minutes": 405,
-            "fraction": 0.4
+            "text": "Barracks to Level 18",
+            "left_minutes": 369,
+            "fraction": 0.84
           },
           {
-            "text": "Archery Range to Level 16",
-            "left_minutes": 913,
-            "fraction": 0.58
-          },
-          {
-            "text": "Archery Range to Level 16",
-            "left_minutes": 922,
-            "fraction": 0.57
+            "text": "Academy to Level 18",
+            "left_minutes": 633,
+            "fraction": 0.47
           }
         ],
-        "missing": [],
+        "missing": [
+          "Research · none going"
+        ],
         "runs": [
-          {
-            "id": "research",
-            "label": "Research",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:42:59"
-          },
           {
             "id": "alliance_gifts",
             "label": "Collect alliance gifts",
             "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:42:59"
-          },
-          {
-            "id": "merchant",
-            "label": "Buy from the merchant",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:42:59"
-          },
-          {
-            "id": "expedition",
-            "label": "Collect Expedition",
-            "state": "skipped",
-            "detail": "not ticked for Lower Hall - skipping",
-            "seconds": null,
-            "at": "13:42:59"
-          },
-          {
-            "id": "collect_city",
-            "label": "Collect resource in city",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:42:59"
-          },
-          {
-            "id": "claim_vip",
-            "label": "Claim VIP chest",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:42:59"
-          },
-          {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:42:59"
-          },
-          {
-            "id": "alliance_donate",
-            "label": "Donate technology",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:42:59"
-          },
-          {
-            "id": "daily_objectives",
-            "label": "Claim Daily Objectives",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:42:59"
+            "at": "05:49:38"
           },
           {
             "id": "dispatch",
@@ -1821,15 +1072,47 @@
             "state": "skipped",
             "detail": "not ticked for Lower Hall - skipping",
             "seconds": null,
-            "at": "13:42:59"
+            "at": "05:49:38"
           },
           {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
+            "id": "claim_vip",
+            "label": "Claim VIP chest",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:42:59"
+            "at": "05:49:38"
+          },
+          {
+            "id": "expedition",
+            "label": "Collect Expedition",
+            "state": "skipped",
+            "detail": "not ticked for Lower Hall - skipping",
+            "seconds": null,
+            "at": "05:49:38"
+          },
+          {
+            "id": "merchant",
+            "label": "Buy from the merchant",
+            "state": "skipped",
+            "detail": "not there for the alliance this cycle - skipping the walk",
+            "seconds": null,
+            "at": "05:49:38"
+          },
+          {
+            "id": "daily_objectives",
+            "label": "Claim Daily Objectives",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:49:38"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "skipped",
+            "detail": "not ticked for Lower Hall - skipping",
+            "seconds": null,
+            "at": "05:49:38"
           },
           {
             "id": "fortress",
@@ -1837,39 +1120,854 @@
             "state": "skipped",
             "detail": "not ticked for Lower Hall - skipping",
             "seconds": null,
-            "at": "13:42:59"
+            "at": "05:49:38"
           },
           {
             "id": "upgrade_city",
             "label": "Upgrade city",
             "state": "ok",
-            "detail": "City Hall 16; both builders busy until about 17:20 - not opened",
-            "seconds": 0.0,
-            "at": "13:42:59"
+            "detail": "City Hall 18; both builders busy (Academy to Level 18, Barracks to Level 18)",
+            "seconds": 18.9,
+            "at": "05:49:44"
           },
           {
-            "id": "vip_shop",
-            "label": "Buy from the VIP shop",
+            "id": "collect_city",
+            "label": "Collect resource in city",
             "state": "ok",
-            "detail": "already bought out this week for Character 10",
-            "seconds": 8.2,
-            "at": "13:42:59"
+            "detail": "16 bubble(s) collected in 4 click(s) (gold 4/4, stone 4/4, wood 4/4, food 4/4)",
+            "seconds": 7.9,
+            "at": "05:50:03"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "ok",
+            "detail": "nothing to collect; started 5 x Animal Bone (1,920) (queue 0 -> 5/5)",
+            "seconds": 35.4,
+            "at": "05:50:11"
           },
           {
             "id": "train_troops",
             "label": "Keep troops training",
             "state": "ok",
             "detail": "nothing idle to train",
-            "seconds": 10.0,
-            "at": "13:43:07"
+            "seconds": 12.0,
+            "at": "05:50:46"
+          },
+          {
+            "id": "research",
+            "label": "Research",
+            "state": "ok",
+            "detail": "the Academy is being upgraded - not before about 09:50",
+            "seconds": 0.0,
+            "at": "05:50:58"
+          },
+          {
+            "id": "vip_shop",
+            "label": "Buy from the VIP shop",
+            "state": "ok",
+            "detail": "already bought out this week for Character 6",
+            "seconds": 1.8,
+            "at": "05:50:58"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "ok",
+            "detail": "pressed CLAIM - claimed the territory earnings",
+            "seconds": 8.1,
+            "at": "05:51:00"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "ok",
+            "detail": "donated 17 time(s) to skill #1 (chances 17 -> 0)",
+            "seconds": 23.0,
+            "at": "05:51:08"
+          },
+          {
+            "id": "farm",
+            "label": "Farm resource",
+            "state": "ok",
+            "detail": "2 march(es) - queue full",
+            "seconds": 22.5,
+            "at": "05:51:31"
+          }
+        ]
+      },
+      {
+        "name": "Character 7",
+        "game": "Game",
+        "index": 9,
+        "total": 12,
+        "section": "lower",
+        "why": "City Hall 17",
+        "status": "done",
+        "started": "05:53:10",
+        "finished": "05:57:34",
+        "marches": 2,
+        "order": [
+          "upgrade_city",
+          "research",
+          "alliance_gifts",
+          "dispatch",
+          "alliance_donate",
+          "train_troops",
+          "blacksmith",
+          "expedition",
+          "vip_shop",
+          "collect_city",
+          "merchant",
+          "alliance_territory",
+          "claim_vip",
+          "daily_objectives",
+          "farm_alliance_gold",
+          "fortress",
+          "farm"
+        ],
+        "hall": 17,
+        "vip": 5,
+        "power": 1572853,
+        "resources": {
+          "food": 83500000,
+          "wood": 8470000,
+          "stone": 61400000,
+          "gold": 23200000,
+          "gems": 1766
+        },
+        "gained": {
+          "food": 4100000,
+          "stone": 100000,
+          "wood": 2400000
+        },
+        "research": null,
+        "upgrades": [
+          {
+            "text": "Academy to Level 17",
+            "left_minutes": 1237,
+            "fraction": 0.82
+          },
+          {
+            "text": "City Hall to Level 18",
+            "left_minutes": 2726,
+            "fraction": 0.53
+          }
+        ],
+        "missing": [
+          "Research · none going"
+        ],
+        "runs": [
+          {
+            "id": "alliance_gifts",
+            "label": "Collect alliance gifts",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:53:10"
+          },
+          {
+            "id": "dispatch",
+            "label": "Travel from Dispatch",
+            "state": "skipped",
+            "detail": "not ticked for Lower Hall - skipping",
+            "seconds": null,
+            "at": "05:53:10"
+          },
+          {
+            "id": "expedition",
+            "label": "Collect Expedition",
+            "state": "skipped",
+            "detail": "not ticked for Lower Hall - skipping",
+            "seconds": null,
+            "at": "05:53:10"
+          },
+          {
+            "id": "merchant",
+            "label": "Buy from the merchant",
+            "state": "skipped",
+            "detail": "not there for the alliance this cycle - skipping the walk",
+            "seconds": null,
+            "at": "05:53:10"
+          },
+          {
+            "id": "claim_vip",
+            "label": "Claim VIP chest",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:53:10"
+          },
+          {
+            "id": "daily_objectives",
+            "label": "Claim Daily Objectives",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:53:10"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "skipped",
+            "detail": "not ticked for Lower Hall - skipping",
+            "seconds": null,
+            "at": "05:53:10"
+          },
+          {
+            "id": "fortress",
+            "label": "Build 1 troop",
+            "state": "skipped",
+            "detail": "not ticked for Lower Hall - skipping",
+            "seconds": null,
+            "at": "05:53:10"
+          },
+          {
+            "id": "upgrade_city",
+            "label": "Upgrade city",
+            "state": "ok",
+            "detail": "City Hall 17; both builders busy (Academy to Level 17, City Hall to Level 18)",
+            "seconds": 19.4,
+            "at": "05:53:15"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "ok",
+            "detail": "pressed CLAIM - claimed the territory earnings",
+            "seconds": 9.5,
+            "at": "05:53:34"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "ok",
+            "detail": "donated 8 time(s) on the War page(s) - the alliance skills took nothing (chances 8 -> 0); a tech on the Development page had no resource DONATE button - it may be on cooldown",
+            "seconds": 125.6,
+            "at": "05:53:44"
+          },
+          {
+            "id": "collect_city",
+            "label": "Collect resource in city",
+            "state": "ok",
+            "detail": "14 bubble(s) collected in 4 click(s) (gold 4/4, stone 2/2, wood 4/4, food 4/4)",
+            "seconds": 15.1,
+            "at": "05:55:49"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "ok",
+            "detail": "collected the finished item; started 3 x Animal Bone (1,755) (queue 2 -> 5/5)",
+            "seconds": 10.4,
+            "at": "05:56:04"
+          },
+          {
+            "id": "train_troops",
+            "label": "Keep troops training",
+            "state": "ok",
+            "detail": "training Siege Workshop (Tier I)",
+            "seconds": 13.7,
+            "at": "05:56:15"
+          },
+          {
+            "id": "research",
+            "label": "Research",
+            "state": "ok",
+            "detail": "the Academy is being upgraded - not before about 09:53",
+            "seconds": 0.0,
+            "at": "05:56:29"
+          },
+          {
+            "id": "vip_shop",
+            "label": "Buy from the VIP shop",
+            "state": "ok",
+            "detail": "already bought out this week for Character 7",
+            "seconds": 1.7,
+            "at": "05:56:29"
+          },
+          {
+            "id": "farm",
+            "label": "Farm resource",
+            "state": "ok",
+            "detail": "2 march(es) - queue full",
+            "seconds": 24.1,
+            "at": "05:56:30"
+          }
+        ]
+      },
+      {
+        "name": "Character 8",
+        "game": "Game",
+        "index": 10,
+        "total": 12,
+        "section": "lower",
+        "why": "City Hall 18",
+        "status": "done",
+        "started": "05:57:34",
+        "finished": "06:00:43",
+        "marches": 3,
+        "order": [
+          "upgrade_city",
+          "research",
+          "claim_vip",
+          "blacksmith",
+          "alliance_gifts",
+          "train_troops",
+          "expedition",
+          "dispatch",
+          "alliance_donate",
+          "collect_city",
+          "alliance_territory",
+          "daily_objectives",
+          "vip_shop",
+          "merchant",
+          "farm_alliance_gold",
+          "fortress",
+          "farm"
+        ],
+        "hall": 18,
+        "vip": 5,
+        "power": 1725972,
+        "resources": {
+          "food": 82700000,
+          "wood": 73200000,
+          "stone": 22650000,
+          "gold": 35000000,
+          "gems": 433
+        },
+        "gained": {
+          "food": 600000,
+          "wood": 500000,
+          "stone": 720000,
+          "gold": 200000
+        },
+        "research": null,
+        "upgrades": [
+          {
+            "text": "City Hall to Level 19",
+            "left_minutes": 1097,
+            "fraction": 0.82
+          },
+          {
+            "text": "Academy to Level 18",
+            "left_minutes": 1189,
+            "fraction": 0.47
+          }
+        ],
+        "missing": [
+          "Research · none going"
+        ],
+        "runs": [
+          {
+            "id": "claim_vip",
+            "label": "Claim VIP chest",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:57:34"
+          },
+          {
+            "id": "alliance_gifts",
+            "label": "Collect alliance gifts",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:57:34"
+          },
+          {
+            "id": "expedition",
+            "label": "Collect Expedition",
+            "state": "skipped",
+            "detail": "not ticked for Lower Hall - skipping",
+            "seconds": null,
+            "at": "05:57:34"
+          },
+          {
+            "id": "dispatch",
+            "label": "Travel from Dispatch",
+            "state": "skipped",
+            "detail": "not ticked for Lower Hall - skipping",
+            "seconds": null,
+            "at": "05:57:34"
+          },
+          {
+            "id": "daily_objectives",
+            "label": "Claim Daily Objectives",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "05:57:34"
+          },
+          {
+            "id": "merchant",
+            "label": "Buy from the merchant",
+            "state": "skipped",
+            "detail": "not there for the alliance this cycle - skipping the walk",
+            "seconds": null,
+            "at": "05:57:34"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "skipped",
+            "detail": "not ticked for Lower Hall - skipping",
+            "seconds": null,
+            "at": "05:57:34"
+          },
+          {
+            "id": "fortress",
+            "label": "Build 1 troop",
+            "state": "skipped",
+            "detail": "not ticked for Lower Hall - skipping",
+            "seconds": null,
+            "at": "05:57:34"
+          },
+          {
+            "id": "upgrade_city",
+            "label": "Upgrade city",
+            "state": "ok",
+            "detail": "City Hall 18; both builders busy (Academy to Level 18, City Hall to Level 19)",
+            "seconds": 16.6,
+            "at": "05:57:39"
+          },
+          {
+            "id": "collect_city",
+            "label": "Collect resource in city",
+            "state": "ok",
+            "detail": "16 bubble(s) collected in 4 click(s) (gold 4/4, stone 4/4, wood 4/4, food 4/4)",
+            "seconds": 8.0,
+            "at": "05:57:55"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "ok",
+            "detail": "nothing to collect; started 4 x Animal Bone (1,713) (queue 1 -> 5/5)",
+            "seconds": 35.4,
+            "at": "05:58:04"
+          },
+          {
+            "id": "train_troops",
+            "label": "Keep troops training",
+            "state": "ok",
+            "detail": "nothing idle to train",
+            "seconds": 20.1,
+            "at": "05:58:39"
+          },
+          {
+            "id": "research",
+            "label": "Research",
+            "state": "ok",
+            "detail": "the Academy is being upgraded - not before about 09:57",
+            "seconds": 0.0,
+            "at": "05:58:59"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "ok",
+            "detail": "pressed CLAIM - claimed the territory earnings",
+            "seconds": 8.2,
+            "at": "05:58:59"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "ok",
+            "detail": "donated 18 time(s) to skill #2 (chances 18 -> 0)",
+            "seconds": 22.1,
+            "at": "05:59:07"
+          },
+          {
+            "id": "vip_shop",
+            "label": "Buy from the VIP shop",
+            "state": "ok",
+            "detail": "already bought out this week for Character 8",
+            "seconds": 1.7,
+            "at": "05:59:29"
+          },
+          {
+            "id": "farm",
+            "label": "Farm resource",
+            "state": "ok",
+            "detail": "3 march(es) - queue full",
+            "seconds": 31.3,
+            "at": "05:59:31"
+          }
+        ]
+      },
+      {
+        "name": "Character 9",
+        "game": "Game",
+        "index": 11,
+        "total": 12,
+        "section": "high",
+        "why": "power 18,366,846",
+        "status": "done",
+        "started": "06:00:43",
+        "finished": "06:01:52",
+        "marches": 0,
+        "order": [
+          "upgrade_city",
+          "research",
+          "merchant",
+          "expedition",
+          "blacksmith",
+          "alliance_donate",
+          "claim_vip",
+          "train_troops",
+          "daily_objectives",
+          "alliance_gifts",
+          "collect_city",
+          "dispatch",
+          "alliance_territory",
+          "vip_shop",
+          "farm_alliance_gold",
+          "fortress",
+          "farm"
+        ],
+        "hall": 25,
+        "vip": 11,
+        "power": 18366846,
+        "resources": {
+          "food": 1300000000,
+          "wood": 65400000,
+          "stone": 71800000,
+          "gold": 88400000,
+          "gems": 14667
+        },
+        "gained": {
+          "wood": 1200000,
+          "stone": 1100000,
+          "gold": 1400000
+        },
+        "research": null,
+        "upgrades": [],
+        "missing": [],
+        "runs": [
+          {
+            "id": "upgrade_city",
+            "label": "Upgrade city",
+            "state": "skipped",
+            "detail": "not ticked for Hall 24+ - skipping",
+            "seconds": null,
+            "at": "06:00:43"
+          },
+          {
+            "id": "research",
+            "label": "Research",
+            "state": "skipped",
+            "detail": "not ticked for Hall 24+ - skipping",
+            "seconds": null,
+            "at": "06:00:43"
+          },
+          {
+            "id": "merchant",
+            "label": "Buy from the merchant",
+            "state": "skipped",
+            "detail": "not there for the alliance this cycle - skipping the walk",
+            "seconds": null,
+            "at": "06:00:43"
+          },
+          {
+            "id": "expedition",
+            "label": "Collect Expedition",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:00:43"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "seconds": null,
+            "at": "06:00:43"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "seconds": null,
+            "at": "06:00:43"
+          },
+          {
+            "id": "claim_vip",
+            "label": "Claim VIP chest",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:00:43"
+          },
+          {
+            "id": "daily_objectives",
+            "label": "Claim Daily Objectives",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:00:43"
+          },
+          {
+            "id": "alliance_gifts",
+            "label": "Collect alliance gifts",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:00:43"
+          },
+          {
+            "id": "collect_city",
+            "label": "Collect resource in city",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "seconds": null,
+            "at": "06:00:43"
+          },
+          {
+            "id": "dispatch",
+            "label": "Travel from Dispatch",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:00:43"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "seconds": null,
+            "at": "06:00:43"
+          },
+          {
+            "id": "train_troops",
+            "label": "Keep troops training",
+            "state": "ok",
+            "detail": "nothing idle to train",
+            "seconds": 6.9,
+            "at": "06:00:48"
+          },
+          {
+            "id": "vip_shop",
+            "label": "Buy from the VIP shop",
+            "state": "ok",
+            "detail": "already bought out this week for Character 9",
+            "seconds": 1.8,
+            "at": "06:00:55"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "ok",
+            "detail": "skipped: 5/5 marches already out",
+            "seconds": 2.0,
+            "at": "06:00:57"
+          },
+          {
+            "id": "fortress",
+            "label": "Build 1 troop",
+            "state": "ok",
+            "detail": "not sending - the day's building credit reward is already full at 20000/20000; R4: none at 20,000, 0 still building of 0 read",
+            "seconds": 24.8,
+            "at": "06:00:59"
           },
           {
             "id": "farm",
             "label": "Farm resource",
             "state": "ok",
             "detail": "0 march(es) - queue full",
-            "seconds": 5.0,
-            "at": "13:43:17"
+            "seconds": 3.2,
+            "at": "06:01:24"
+          }
+        ]
+      },
+      {
+        "name": "Character 10",
+        "game": "Game",
+        "index": 12,
+        "total": 12,
+        "section": "high",
+        "why": "power 19,215,676",
+        "status": "done",
+        "started": "06:01:52",
+        "finished": "06:04:19",
+        "marches": 0,
+        "order": [
+          "upgrade_city",
+          "research",
+          "alliance_territory",
+          "blacksmith",
+          "alliance_donate",
+          "expedition",
+          "dispatch",
+          "claim_vip",
+          "vip_shop",
+          "train_troops",
+          "collect_city",
+          "daily_objectives",
+          "alliance_gifts",
+          "merchant",
+          "farm_alliance_gold",
+          "fortress",
+          "farm"
+        ],
+        "hall": 25,
+        "vip": 10,
+        "power": 19215676,
+        "resources": {
+          "food": 89600000,
+          "wood": 1300000000,
+          "stone": 75600000,
+          "gold": 90100000,
+          "gems": 19920
+        },
+        "gained": {
+          "food": 1000000,
+          "stone": 800000,
+          "gold": 1400000
+        },
+        "research": null,
+        "upgrades": [],
+        "missing": [],
+        "runs": [
+          {
+            "id": "upgrade_city",
+            "label": "Upgrade city",
+            "state": "skipped",
+            "detail": "not ticked for Hall 24+ - skipping",
+            "seconds": null,
+            "at": "06:01:52"
+          },
+          {
+            "id": "research",
+            "label": "Research",
+            "state": "skipped",
+            "detail": "not ticked for Hall 24+ - skipping",
+            "seconds": null,
+            "at": "06:01:52"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "seconds": null,
+            "at": "06:01:52"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "seconds": null,
+            "at": "06:01:52"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "seconds": null,
+            "at": "06:01:52"
+          },
+          {
+            "id": "expedition",
+            "label": "Collect Expedition",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:01:52"
+          },
+          {
+            "id": "dispatch",
+            "label": "Travel from Dispatch",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:01:52"
+          },
+          {
+            "id": "claim_vip",
+            "label": "Claim VIP chest",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:01:52"
+          },
+          {
+            "id": "collect_city",
+            "label": "Collect resource in city",
+            "state": "skipped",
+            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "seconds": null,
+            "at": "06:01:52"
+          },
+          {
+            "id": "daily_objectives",
+            "label": "Claim Daily Objectives",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:01:52"
+          },
+          {
+            "id": "alliance_gifts",
+            "label": "Collect alliance gifts",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:01:52"
+          },
+          {
+            "id": "merchant",
+            "label": "Buy from the merchant",
+            "state": "skipped",
+            "detail": "not there for the alliance this cycle - skipping the walk",
+            "seconds": null,
+            "at": "06:01:52"
+          },
+          {
+            "id": "vip_shop",
+            "label": "Buy from the VIP shop",
+            "state": "ok",
+            "detail": "already bought out this week for Character 10",
+            "seconds": 1.8,
+            "at": "06:01:58"
+          },
+          {
+            "id": "train_troops",
+            "label": "Keep troops training",
+            "state": "ok",
+            "detail": "nothing idle to train",
+            "seconds": 10.8,
+            "at": "06:01:59"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "ok",
+            "detail": "skipped: 5/5 marches already out",
+            "seconds": 2.0,
+            "at": "06:02:10"
+          },
+          {
+            "id": "fortress",
+            "label": "Build 1 troop",
+            "state": "ok",
+            "detail": "nothing of ours is helping, and one has gone already today",
+            "seconds": 18.7,
+            "at": "06:02:12"
+          },
+          {
+            "id": "farm",
+            "label": "Farm resource",
+            "state": "ok",
+            "detail": "0 march(es) - queue full",
+            "seconds": 3.1,
+            "at": "06:02:31"
           }
         ]
       },
@@ -1879,43 +1977,43 @@
         "index": 1,
         "total": 4,
         "section": "high",
-        "why": "power 23,130,671",
+        "why": "power 23,147,561",
         "status": "done",
-        "started": "13:44:41",
-        "finished": "13:47:02",
+        "started": "06:04:19",
+        "finished": "06:07:45",
         "marches": 5,
         "order": [
           "upgrade_city",
           "research",
-          "vip_shop",
-          "alliance_territory",
-          "expedition",
-          "alliance_donate",
-          "blacksmith",
-          "dispatch",
-          "merchant",
           "daily_objectives",
-          "collect_city",
-          "alliance_gifts",
-          "claim_vip",
+          "merchant",
+          "vip_shop",
+          "expedition",
+          "dispatch",
+          "blacksmith",
           "train_troops",
+          "alliance_territory",
+          "collect_city",
+          "alliance_donate",
+          "claim_vip",
+          "alliance_gifts",
+          "farm_alliance_gold",
           "fortress",
           "farm"
         ],
         "hall": 25,
         "vip": 12,
-        "power": 23130671,
+        "power": 23147561,
         "resources": {
           "food": 1800000000,
-          "wood": 13500000,
-          "stone": 302000000,
-          "gold": 129500000,
-          "gems": 40302
+          "gold": 168500000,
+          "stone": 309300000,
+          "wood": 14260000
         },
         "gained": {
-          "wood": 160000,
-          "stone": 300000,
-          "gold": 1300000
+          "wood": 170000,
+          "stone": 1200000,
+          "gold": 10900000
         },
         "research": null,
         "upgrades": [],
@@ -1927,7 +2025,7 @@
             "state": "skipped",
             "detail": "not ticked for Hall 24+ - skipping",
             "seconds": null,
-            "at": "13:44:41"
+            "at": "06:04:19"
           },
           {
             "id": "research",
@@ -1935,55 +2033,7 @@
             "state": "skipped",
             "detail": "not ticked for Hall 24+ - skipping",
             "seconds": null,
-            "at": "13:44:41"
-          },
-          {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:44:41"
-          },
-          {
-            "id": "expedition",
-            "label": "Collect Expedition",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:44:41"
-          },
-          {
-            "id": "alliance_donate",
-            "label": "Donate technology",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:44:41"
-          },
-          {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:44:41"
-          },
-          {
-            "id": "dispatch",
-            "label": "Travel from Dispatch",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:44:41"
-          },
-          {
-            "id": "merchant",
-            "label": "Buy from the merchant",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:44:41"
+            "at": "06:04:19"
           },
           {
             "id": "daily_objectives",
@@ -1991,23 +2041,23 @@
             "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:44:41"
+            "at": "06:04:19"
           },
           {
-            "id": "collect_city",
-            "label": "Collect resource in city",
+            "id": "expedition",
+            "label": "Collect Expedition",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "already run 2 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:44:41"
+            "at": "06:04:19"
           },
           {
-            "id": "alliance_gifts",
-            "label": "Collect alliance gifts",
+            "id": "dispatch",
+            "label": "Travel from Dispatch",
             "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:44:41"
+            "at": "06:04:19"
           },
           {
             "id": "claim_vip",
@@ -2015,39 +2065,95 @@
             "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:44:41"
+            "at": "06:04:19"
+          },
+          {
+            "id": "alliance_gifts",
+            "label": "Collect alliance gifts",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:04:19"
+          },
+          {
+            "id": "merchant",
+            "label": "Buy from the merchant",
+            "state": "ok",
+            "detail": "the Mysterious Merchant is away from the city - she travels the kingdom and comes back",
+            "seconds": 12.0,
+            "at": "06:04:24"
           },
           {
             "id": "vip_shop",
             "label": "Buy from the VIP shop",
             "state": "ok",
             "detail": "already bought out this week for Character 11",
-            "seconds": 2.1,
-            "at": "13:44:47"
+            "seconds": 4.4,
+            "at": "06:04:36"
+          },
+          {
+            "id": "collect_city",
+            "label": "Collect resource in city",
+            "state": "ok",
+            "detail": "16 bubble(s) collected in 4 click(s) (gold 4/4, stone 4/4, wood 4/4, food 4/4)",
+            "seconds": 8.5,
+            "at": "06:04:40"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "ok",
+            "detail": "collected the finished item; started 2 x Animal Bone (25,326) (queue 3 -> 5/5)",
+            "seconds": 5.9,
+            "at": "06:04:49"
           },
           {
             "id": "train_troops",
             "label": "Keep troops training",
             "state": "ok",
-            "detail": "training Siege Workshop (Tier I)",
-            "seconds": 14.5,
-            "at": "13:44:49"
+            "detail": "nothing idle to train",
+            "seconds": 9.4,
+            "at": "06:04:55"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "ok",
+            "detail": "pressed CLAIM - claimed the territory earnings",
+            "seconds": 8.3,
+            "at": "06:05:04"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "ok",
+            "detail": "donated 18 time(s) to skill #1 (chances 18 -> 0)",
+            "seconds": 23.7,
+            "at": "06:05:13"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "ok",
+            "detail": "the node at 652,538 did not offer Gather - no Alliance Mother Lode found there",
+            "seconds": 25.7,
+            "at": "06:05:36"
           },
           {
             "id": "fortress",
             "label": "Build 1 troop",
             "state": "ok",
-            "detail": "nothing at 350,900 offered BUILD",
-            "seconds": 31.4,
-            "at": "13:45:03"
+            "detail": "not sending - the day's building credit reward is already full at 20000/20000",
+            "seconds": 32.9,
+            "at": "06:06:02"
           },
           {
             "id": "farm",
             "label": "Farm resource",
             "state": "ok",
             "detail": "5 march(es) - queue full",
-            "seconds": 50.3,
-            "at": "13:45:35"
+            "seconds": 48.7,
+            "at": "06:06:35"
           }
         ]
       },
@@ -2057,43 +2163,42 @@
         "index": 2,
         "total": 4,
         "section": "high",
-        "why": "power 16,968,177",
+        "why": "power 16,979,396",
         "status": "done",
-        "started": "13:47:02",
-        "finished": "13:49:01",
-        "marches": 5,
+        "started": "06:07:45",
+        "finished": "06:13:07",
+        "marches": 4,
         "order": [
           "upgrade_city",
           "research",
+          "vip_shop",
+          "alliance_gifts",
           "expedition",
           "daily_objectives",
-          "alliance_donate",
-          "blacksmith",
-          "alliance_territory",
-          "claim_vip",
-          "vip_shop",
-          "train_troops",
-          "alliance_gifts",
-          "collect_city",
-          "dispatch",
           "merchant",
+          "alliance_territory",
+          "train_troops",
+          "blacksmith",
+          "dispatch",
+          "collect_city",
+          "alliance_donate",
+          "claim_vip",
+          "farm_alliance_gold",
           "fortress",
           "farm"
         ],
         "hall": 25,
         "vip": 10,
-        "power": 16968177,
+        "power": 16979396,
         "resources": {
-          "food": 80000000,
-          "wood": 12110000,
-          "stone": 1400000000,
-          "gold": 97400000,
-          "gems": 18960
+          "food": 84800000,
+          "gold": 143400000,
+          "wood": 12650000
         },
         "gained": {
-          "food": 700000,
-          "wood": 80000,
-          "gold": 1000000
+          "food": 800000,
+          "wood": 90000,
+          "gold": 7200000
         },
         "research": null,
         "upgrades": [],
@@ -2105,7 +2210,7 @@
             "state": "skipped",
             "detail": "not ticked for Hall 24+ - skipping",
             "seconds": null,
-            "at": "13:47:02"
+            "at": "06:07:45"
           },
           {
             "id": "research",
@@ -2113,55 +2218,7 @@
             "state": "skipped",
             "detail": "not ticked for Hall 24+ - skipping",
             "seconds": null,
-            "at": "13:47:02"
-          },
-          {
-            "id": "expedition",
-            "label": "Collect Expedition",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:47:02"
-          },
-          {
-            "id": "daily_objectives",
-            "label": "Claim Daily Objectives",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:47:02"
-          },
-          {
-            "id": "alliance_donate",
-            "label": "Donate technology",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:47:02"
-          },
-          {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:47:02"
-          },
-          {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:47:02"
-          },
-          {
-            "id": "claim_vip",
-            "label": "Claim VIP chest",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:47:02"
+            "at": "06:07:45"
           },
           {
             "id": "alliance_gifts",
@@ -2169,15 +2226,31 @@
             "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:47:02"
+            "at": "06:07:45"
           },
           {
-            "id": "collect_city",
-            "label": "Collect resource in city",
+            "id": "expedition",
+            "label": "Collect Expedition",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "already run 2 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:47:02"
+            "at": "06:07:45"
+          },
+          {
+            "id": "daily_objectives",
+            "label": "Claim Daily Objectives",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:07:45"
+          },
+          {
+            "id": "merchant",
+            "label": "Buy from the merchant",
+            "state": "skipped",
+            "detail": "not there for the alliance this cycle - skipping the walk",
+            "seconds": null,
+            "at": "06:07:45"
           },
           {
             "id": "dispatch",
@@ -2185,47 +2258,87 @@
             "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:47:02"
+            "at": "06:07:45"
           },
           {
-            "id": "merchant",
-            "label": "Buy from the merchant",
+            "id": "claim_vip",
+            "label": "Claim VIP chest",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:47:02"
-          },
-          {
-            "id": "fortress",
-            "label": "Build 1 troop",
-            "state": "skipped",
-            "detail": "not there for the alliance this cycle - skipping the walk",
-            "seconds": null,
-            "at": "13:47:02"
+            "at": "06:07:45"
           },
           {
             "id": "vip_shop",
             "label": "Buy from the VIP shop",
             "state": "ok",
             "detail": "the VIP shop did not open - skipped",
-            "seconds": 4.2,
-            "at": "13:47:08"
+            "seconds": 3.6,
+            "at": "06:07:50"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "ok",
+            "detail": "pressed CLAIM - claimed the territory earnings",
+            "seconds": 9.1,
+            "at": "06:07:54"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "ok",
+            "detail": "donated 18 time(s) to skill #1 (chances 18 -> 0)",
+            "seconds": 22.2,
+            "at": "06:08:03"
+          },
+          {
+            "id": "collect_city",
+            "label": "Collect resource in city",
+            "state": "ok",
+            "detail": "16 bubble(s) collected in 4 click(s) (gold 4/4, stone 4/4, wood 4/4, food 4/4)",
+            "seconds": 6.7,
+            "at": "06:08:25"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "ok",
+            "detail": "collected the finished item; started 4 x Animal Bone (28,189) (queue 1 -> 5/5)",
+            "seconds": 7.0,
+            "at": "06:08:32"
           },
           {
             "id": "train_troops",
             "label": "Keep troops training",
             "state": "ok",
             "detail": "nothing idle to train",
-            "seconds": 10.1,
-            "at": "13:47:12"
+            "seconds": 8.4,
+            "at": "06:08:39"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "ok",
+            "detail": "skipped: 1/5 out, and it is gathering",
+            "seconds": 2.0,
+            "at": "06:08:47"
+          },
+          {
+            "id": "fortress",
+            "label": "Build 1 troop",
+            "state": "ok",
+            "detail": "not sending - the day's building credit reward is already full at 20000/20000; R4: returned 29 at 20,000 ('F2P Fam4' - 20,000 credit, 7h18m in; 'ov Fam7' - 20,000 credit, 7h16m in; 'ov Faml16' - 20,000 credit, 7h19m in; 'nv Fam8s' - 20,000 credit, 7h14m in; 'ov Faml12' - 20,000 credit, 7h04m in; 'ov Faml14' - 20,000 credit, 6h53m in; 'F2P Fam8' - 20,000 credit, 7h14m in; 'F2P fam10' - 20,000 credit, 7h11m in; 'ov Faml17' - 20,000 credit, 7h09m in; 'F2P Fam5' - 20,000 credit, 7h02m in; 'ov Faml13' - 20,000 credit, 7h in; 'F2P Fam9' - 20,000 credit, 7h15m in; 'F2P Fam7' - 20,000 credit, 7h07m in; 'F2P Fam6' - 20,000 credit, 7h05m in; 'NNV Fam05' - 20,000 credit, 7h24m in; 'NNV Fam09' - 20,000 credit, 7h06m in; 'NNV Fam04' - 20,000 credit, 7h25m in; 'NNV Fami0' - 20,000 credit, 7h13m in; 'NNV Fam08' - 20,000 credit, 7h10m in; 'NNV Famill' - 20,000 credit, 7h29m in; 'NNV Fam03' - 20,000 credit, 7h29m in; 'NNV Fam02' - 20,000 credit, 7h28m in; 'NNV Fam0il' - 20,000 credit, 7h27m in; 'NNV Fam06' - 20,000 credit, 7h21m in; 'NNV Fam07' - 20,000 credit, 7h19m in; 'NNV Fami2' - 20,000 credit, 7h13m in; 'NNV Fami3' - 20,000 credit, 7h08m in; 'NNV Faml14' - 20,000 credit, 7h01m in; ov Fam15 - gone from the list on the second look), 0 still building of 0 read",
+            "seconds": 184.6,
+            "at": "06:08:49"
           },
           {
             "id": "farm",
             "label": "Farm resource",
             "state": "ok",
-            "detail": "5 march(es) - queue full",
-            "seconds": 60.5,
-            "at": "13:47:22"
+            "detail": "4 march(es) - queue full",
+            "seconds": 43.3,
+            "at": "06:11:54"
           }
         ]
       },
@@ -2235,42 +2348,43 @@
         "index": 3,
         "total": 4,
         "section": "high",
-        "why": "power 16,037,866",
+        "why": "power 16,052,265",
         "status": "done",
-        "started": "13:49:01",
-        "finished": "13:51:12",
-        "marches": 5,
+        "started": "06:13:07",
+        "finished": "06:16:01",
+        "marches": 4,
         "order": [
           "upgrade_city",
           "research",
+          "merchant",
           "train_troops",
           "claim_vip",
-          "alliance_gifts",
-          "daily_objectives",
-          "blacksmith",
-          "merchant",
-          "collect_city",
-          "expedition",
-          "vip_shop",
-          "alliance_donate",
           "dispatch",
           "alliance_territory",
+          "expedition",
+          "daily_objectives",
+          "blacksmith",
+          "vip_shop",
+          "alliance_donate",
+          "alliance_gifts",
+          "collect_city",
+          "farm_alliance_gold",
           "fortress",
           "farm"
         ],
         "hall": 25,
         "vip": 10,
-        "power": 16037866,
+        "power": 16052265,
         "resources": {
-          "food": 102200000,
-          "gold": 17700000,
-          "stone": 58700000,
+          "food": 107700000,
+          "gold": 21780000,
+          "stone": 217800000,
           "wood": 1700000000
         },
         "gained": {
           "food": 700000,
-          "stone": 800000,
-          "gold": 1240000
+          "stone": 5500000,
+          "gold": 550000
         },
         "research": null,
         "upgrades": [],
@@ -2282,7 +2396,7 @@
             "state": "skipped",
             "detail": "not ticked for Hall 24+ - skipping",
             "seconds": null,
-            "at": "13:49:01"
+            "at": "06:13:07"
           },
           {
             "id": "research",
@@ -2290,7 +2404,15 @@
             "state": "skipped",
             "detail": "not ticked for Hall 24+ - skipping",
             "seconds": null,
-            "at": "13:49:01"
+            "at": "06:13:07"
+          },
+          {
+            "id": "merchant",
+            "label": "Buy from the merchant",
+            "state": "skipped",
+            "detail": "not there for the alliance this cycle - skipping the walk",
+            "seconds": null,
+            "at": "06:13:07"
           },
           {
             "id": "claim_vip",
@@ -2298,63 +2420,7 @@
             "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:49:01"
-          },
-          {
-            "id": "alliance_gifts",
-            "label": "Collect alliance gifts",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:49:01"
-          },
-          {
-            "id": "daily_objectives",
-            "label": "Claim Daily Objectives",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:49:01"
-          },
-          {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:49:01"
-          },
-          {
-            "id": "merchant",
-            "label": "Buy from the merchant",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:49:01"
-          },
-          {
-            "id": "collect_city",
-            "label": "Collect resource in city",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:49:01"
-          },
-          {
-            "id": "expedition",
-            "label": "Collect Expedition",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:49:01"
-          },
-          {
-            "id": "alliance_donate",
-            "label": "Donate technology",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:49:01"
+            "at": "06:13:07"
           },
           {
             "id": "dispatch",
@@ -2362,47 +2428,111 @@
             "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:49:01"
+            "at": "06:13:07"
           },
           {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
+            "id": "expedition",
+            "label": "Collect Expedition",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "already run 2 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:49:01"
+            "at": "06:13:07"
           },
           {
-            "id": "fortress",
-            "label": "Build 1 troop",
+            "id": "daily_objectives",
+            "label": "Claim Daily Objectives",
             "state": "skipped",
-            "detail": "not there for the alliance this cycle - skipping the walk",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:49:01"
+            "at": "06:13:07"
+          },
+          {
+            "id": "alliance_gifts",
+            "label": "Collect alliance gifts",
+            "state": "skipped",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
+            "seconds": null,
+            "at": "06:13:07"
+          },
+          {
+            "id": "collect_city",
+            "label": "Collect resource in city",
+            "state": "later",
+            "detail": "no resources on screen yet - the city may still be drawing after the game loaded",
+            "seconds": null,
+            "at": "06:13:12"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "ok",
+            "detail": "collected the finished item; started 4 x Animal Bone (29,478) (queue 1 -> 5/5)",
+            "seconds": 6.8,
+            "at": "06:13:14"
           },
           {
             "id": "train_troops",
             "label": "Keep troops training",
             "state": "ok",
-            "detail": "training Siege Workshop (Tier I)",
-            "seconds": 14.2,
-            "at": "13:49:07"
+            "detail": "nothing idle to train",
+            "seconds": 8.5,
+            "at": "06:13:21"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "ok",
+            "detail": "pressed CLAIM - claimed the territory earnings",
+            "seconds": 8.7,
+            "at": "06:13:29"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "ok",
+            "detail": "donated 18 time(s) to skill #1 (chances 18 -> 0)",
+            "seconds": 23.8,
+            "at": "06:13:38"
           },
           {
             "id": "vip_shop",
             "label": "Buy from the VIP shop",
             "state": "ok",
             "detail": "the VIP shop did not open - skipped",
-            "seconds": 3.8,
-            "at": "13:49:21"
+            "seconds": 3.1,
+            "at": "06:14:02"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "ok",
+            "detail": "the gather list had no 'Tap to Join' row (scored 0.43)",
+            "seconds": 14.4,
+            "at": "06:14:05"
+          },
+          {
+            "id": "fortress",
+            "label": "Build 1 troop",
+            "state": "ok",
+            "detail": "not sending - the day's building credit reward is already full at 20000/20000",
+            "seconds": 12.3,
+            "at": "06:14:19"
           },
           {
             "id": "farm",
             "label": "Farm resource",
             "state": "ok",
-            "detail": "5 march(es) - queue full",
-            "seconds": 72.4,
-            "at": "13:49:25"
+            "detail": "4 march(es) - queue full",
+            "seconds": 57.2,
+            "at": "06:14:32"
+          },
+          {
+            "id": "collect_city",
+            "label": "Collect resource in city",
+            "state": "ok",
+            "detail": "16 bubble(s) collected in 4 click(s) (gold 4/4, stone 4/4, wood 4/4, food 4/4)",
+            "seconds": 7.9,
+            "at": "06:15:29"
           }
         ]
       },
@@ -2414,66 +2544,69 @@
         "section": "lower",
         "why": "City Hall 16",
         "status": "done",
-        "started": "13:51:12",
-        "finished": "13:51:48",
+        "started": "06:16:01",
+        "finished": "06:18:47",
         "marches": 2,
         "order": [
           "upgrade_city",
           "research",
-          "claim_vip",
-          "daily_objectives",
-          "blacksmith",
-          "collect_city",
-          "merchant",
+          "alliance_territory",
           "train_troops",
-          "vip_shop",
-          "alliance_gifts",
+          "blacksmith",
+          "merchant",
+          "claim_vip",
+          "collect_city",
           "expedition",
           "dispatch",
           "alliance_donate",
-          "alliance_territory",
+          "vip_shop",
+          "daily_objectives",
+          "alliance_gifts",
+          "farm_alliance_gold",
           "fortress",
           "farm"
         ],
         "hall": 16,
         "vip": 5,
-        "power": 965342,
+        "power": 1022379,
         "resources": {
-          "food": 17600000,
-          "wood": 17400000,
-          "stone": 13200000,
-          "gold": 5070000,
-          "gems": 3185
+          "food": 22600000,
+          "wood": 22200000,
+          "stone": 17700000,
+          "gold": 5220000,
+          "gems": 3035
         },
         "gained": {
-          "gold": 340000
+          "food": 2100000,
+          "stone": 2600000,
+          "gold": 10000
         },
         "research": {
-          "text": "a technology",
-          "left_minutes": 199,
-          "fraction": 0.93
+          "text": "Buckler 1→2",
+          "left_minutes": 317,
+          "fraction": 0.21
         },
         "upgrades": [
           {
-            "text": "Storehouse to Level 16",
-            "left_minutes": 192,
-            "fraction": 0.72
+            "text": "Lumber Mill to Level 16",
+            "left_minutes": 276,
+            "fraction": 0.58
           },
           {
-            "text": "Siege Workshop to Level 15",
-            "left_minutes": 953,
-            "fraction": 0.36
+            "text": "Stable to Level 16",
+            "left_minutes": 387,
+            "fraction": 0.52
           }
         ],
         "missing": [],
         "runs": [
           {
-            "id": "research",
-            "label": "Research",
+            "id": "merchant",
+            "label": "Buy from the merchant",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "not there for the alliance this cycle - skipping the walk",
             "seconds": null,
-            "at": "13:51:12"
+            "at": "06:16:01"
           },
           {
             "id": "claim_vip",
@@ -2481,47 +2614,7 @@
             "state": "skipped",
             "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:51:12"
-          },
-          {
-            "id": "daily_objectives",
-            "label": "Claim Daily Objectives",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:51:12"
-          },
-          {
-            "id": "blacksmith",
-            "label": "Collect blacksmith and produce",
-            "state": "skipped",
-            "detail": "1 of 2 done today, next one in 2h08m",
-            "seconds": null,
-            "at": "13:51:12"
-          },
-          {
-            "id": "collect_city",
-            "label": "Collect resource in city",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:51:12"
-          },
-          {
-            "id": "merchant",
-            "label": "Buy from the merchant",
-            "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
-            "seconds": null,
-            "at": "13:51:12"
-          },
-          {
-            "id": "alliance_gifts",
-            "label": "Collect alliance gifts",
-            "state": "skipped",
-            "detail": "already run 1 time(s) today (limit 1) - skipping",
-            "seconds": null,
-            "at": "13:51:12"
+            "at": "06:16:01"
           },
           {
             "id": "expedition",
@@ -2529,7 +2622,7 @@
             "state": "skipped",
             "detail": "not ticked for Lower Hall - skipping",
             "seconds": null,
-            "at": "13:51:12"
+            "at": "06:16:01"
           },
           {
             "id": "dispatch",
@@ -2537,379 +2630,427 @@
             "state": "skipped",
             "detail": "not ticked for Lower Hall - skipping",
             "seconds": null,
-            "at": "13:51:12"
+            "at": "06:16:01"
           },
           {
-            "id": "alliance_donate",
-            "label": "Donate technology",
+            "id": "daily_objectives",
+            "label": "Claim Daily Objectives",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:51:12"
+            "at": "06:16:01"
           },
           {
-            "id": "alliance_territory",
-            "label": "Claim alliance resource",
+            "id": "alliance_gifts",
+            "label": "Collect alliance gifts",
             "state": "skipped",
-            "detail": "already run 2 time(s) today (limit 2) - skipping",
+            "detail": "already run 1 time(s) today (limit 1) - skipping",
             "seconds": null,
-            "at": "13:51:12"
+            "at": "06:16:01"
+          },
+          {
+            "id": "farm_alliance_gold",
+            "label": "Farm alliance gold",
+            "state": "skipped",
+            "detail": "not ticked for Lower Hall - skipping",
+            "seconds": null,
+            "at": "06:16:01"
           },
           {
             "id": "fortress",
             "label": "Build 1 troop",
             "state": "skipped",
-            "detail": "not there for the alliance this cycle - skipping the walk",
+            "detail": "not ticked for Lower Hall - skipping",
             "seconds": null,
-            "at": "13:51:12"
+            "at": "06:16:01"
           },
           {
             "id": "upgrade_city",
             "label": "Upgrade city",
             "state": "ok",
-            "detail": "City Hall 16; both builders busy (Storehouse to Level 16, Siege Workshop to Level 15)",
-            "seconds": 19.7,
-            "at": "13:51:17"
+            "detail": "City Hall 16; both builders busy (Stable to Level 16, Lumber Mill to Level 16)",
+            "seconds": 17.1,
+            "at": "06:16:07"
+          },
+          {
+            "id": "alliance_territory",
+            "label": "Claim alliance resource",
+            "state": "ok",
+            "detail": "pressed CLAIM - claimed the territory earnings",
+            "seconds": 8.2,
+            "at": "06:16:24"
+          },
+          {
+            "id": "alliance_donate",
+            "label": "Donate technology",
+            "state": "ok",
+            "detail": "donated 18 time(s) on the Development page(s) - the alliance skills took nothing (chances 18 -> 0)",
+            "seconds": 29.3,
+            "at": "06:16:32"
+          },
+          {
+            "id": "collect_city",
+            "label": "Collect resource in city",
+            "state": "ok",
+            "detail": "13 bubble(s) collected in 4 click(s) (gold 4/4, stone 4/4, wood 2/2, food 3/3)",
+            "seconds": 15.0,
+            "at": "06:17:01"
+          },
+          {
+            "id": "blacksmith",
+            "label": "Collect blacksmith and produce",
+            "state": "ok",
+            "detail": "collected the finished item; started 4 x Animal Bone (405) (queue 1 -> 5/5)",
+            "seconds": 10.4,
+            "at": "06:17:16"
           },
           {
             "id": "train_troops",
             "label": "Keep troops training",
             "state": "ok",
-            "detail": "nothing idle to train",
-            "seconds": 7.5,
-            "at": "13:51:37"
+            "detail": "training Siege Workshop (Tier I)",
+            "seconds": 14.7,
+            "at": "06:17:27"
+          },
+          {
+            "id": "research",
+            "label": "Research",
+            "state": "ok",
+            "detail": "research under way - a technology - 6h11m left (done about 12:30)",
+            "seconds": 62.4,
+            "at": "06:17:41"
           },
           {
             "id": "vip_shop",
             "label": "Buy from the VIP shop",
             "state": "ok",
             "detail": "the VIP shop did not open - skipped",
-            "seconds": 3.6,
-            "at": "13:51:44"
+            "seconds": 3.3,
+            "at": "06:18:44"
           },
           {
             "id": "farm",
             "label": "Farm resource",
             "state": "ok",
             "detail": "2 march(es) - queue full",
-            "seconds": 23.8,
-            "at": "13:51:48"
+            "seconds": 22.3,
+            "at": "06:18:47"
           }
         ]
       }
     ],
     "events": [
       {
-        "at": "13:51:48",
+        "at": "07:47:47",
         "who": "",
-        "text": "cycle 6 done · next 17:04",
+        "text": "panel restarted",
         "kind": "info"
       },
       {
-        "at": "13:51:48",
+        "at": "07:30:36",
+        "who": "",
+        "text": "panel restarted",
+        "kind": "info"
+      },
+      {
+        "at": "06:56:54",
+        "who": "",
+        "text": "panel restarted",
+        "kind": "info"
+      },
+      {
+        "at": "06:31:51",
+        "who": "",
+        "text": "panel restarted",
+        "kind": "info"
+      },
+      {
+        "at": "06:18:47",
+        "who": "",
+        "text": "cycle 6 done · next 09:43",
+        "kind": "info"
+      },
+      {
+        "at": "06:18:47",
         "who": "Character 14",
         "text": "Farm resource: 2 marches",
         "kind": "ok"
       },
       {
-        "at": "13:51:17",
+        "at": "06:17:41",
+        "who": "Character 14",
+        "text": "Research: busy · 12:30",
+        "kind": "ok"
+      },
+      {
+        "at": "06:16:07",
         "who": "Character 14",
         "text": "Upgrade city: builders busy",
         "kind": "ok"
       },
       {
-        "at": "13:51:12",
+        "at": "06:16:01",
         "who": "Character 14",
         "text": "started 4/4",
         "kind": "info"
       },
       {
-        "at": "13:49:25",
+        "at": "06:14:32",
         "who": "Character 13",
-        "text": "Farm resource: 5 marches",
+        "text": "Farm resource: 4 marches",
         "kind": "ok"
       },
       {
-        "at": "13:49:01",
+        "at": "06:13:07",
         "who": "Character 13",
         "text": "started 3/4",
         "kind": "info"
       },
       {
-        "at": "13:47:22",
+        "at": "06:11:54",
         "who": "Character 12",
-        "text": "Farm resource: 5 marches",
+        "text": "Farm resource: 4 marches",
         "kind": "ok"
       },
       {
-        "at": "13:47:02",
+        "at": "06:07:45",
         "who": "Character 12",
         "text": "started 2/4",
         "kind": "info"
       },
       {
-        "at": "13:45:35",
+        "at": "06:06:35",
         "who": "Character 11",
         "text": "Farm resource: 5 marches",
         "kind": "ok"
       },
       {
-        "at": "13:44:41",
+        "at": "06:04:19",
         "who": "Character 11",
         "text": "started 1/4",
         "kind": "info"
       },
       {
-        "at": "13:43:17",
+        "at": "06:02:31",
         "who": "",
         "text": "Rise of Kingdoms Global (2/2)",
         "kind": "info"
       },
       {
-        "at": "13:43:17",
+        "at": "06:02:31",
         "who": "Character 10",
         "text": "Farm resource: 0 marches",
         "kind": "ok"
       },
       {
-        "at": "13:42:59",
+        "at": "06:01:52",
         "who": "Character 10",
-        "text": "Upgrade city: builders busy",
-        "kind": "ok"
-      },
-      {
-        "at": "13:42:59",
-        "who": "Character 10",
-        "text": "started 11/11",
+        "text": "started 12/12",
         "kind": "info"
       },
       {
-        "at": "13:41:32",
+        "at": "06:01:24",
         "who": "Character 9",
-        "text": "Farm resource: 5 marches",
+        "text": "Farm resource: 0 marches",
         "kind": "ok"
       },
       {
-        "at": "13:40:24",
+        "at": "06:00:43",
         "who": "Character 9",
-        "text": "started 10/11",
+        "text": "started 11/12",
         "kind": "info"
       },
       {
-        "at": "13:38:44",
+        "at": "05:59:31",
         "who": "Character 8",
-        "text": "Farm resource: 5 marches",
-        "kind": "ok"
-      },
-      {
-        "at": "13:38:06",
-        "who": "Character 8",
-        "text": "started 9/11",
-        "kind": "info"
-      },
-      {
-        "at": "13:36:14",
-        "who": "Character 7",
-        "text": "Farm resource: 5 marches",
-        "kind": "ok"
-      },
-      {
-        "at": "13:35:10",
-        "who": "Character 7",
-        "text": "started 8/11",
-        "kind": "info"
-      },
-      {
-        "at": "13:33:41",
-        "who": "Character 6",
-        "text": "Farm resource: 5 marches",
-        "kind": "ok"
-      },
-      {
-        "at": "13:33:01",
-        "who": "Character 6",
-        "text": "started 7/11",
-        "kind": "info"
-      },
-      {
-        "at": "13:31:19",
-        "who": "Character 5",
-        "text": "Farm resource: 5 marches",
-        "kind": "ok"
-      },
-      {
-        "at": "13:30:33",
-        "who": "Character 5",
-        "text": "started 6/11",
-        "kind": "info"
-      },
-      {
-        "at": "13:29:06",
-        "who": "Character 4",
-        "text": "Farm resource: 5 marches",
-        "kind": "ok"
-      },
-      {
-        "at": "13:28:34",
-        "who": "Character 4",
-        "text": "started 5/11",
-        "kind": "info"
-      },
-      {
-        "at": "13:27:18",
-        "who": "Character 3",
         "text": "Farm resource: 3 marches",
         "kind": "ok"
       },
       {
-        "at": "13:26:45",
-        "who": "Character 3",
+        "at": "05:58:59",
+        "who": "Character 8",
+        "text": "Research: the Academy is being upgraded",
+        "kind": "ok"
+      },
+      {
+        "at": "05:57:39",
+        "who": "Character 8",
         "text": "Upgrade city: builders busy",
         "kind": "ok"
       },
       {
-        "at": "13:26:40",
-        "who": "Character 3",
-        "text": "started 4/11",
+        "at": "05:57:34",
+        "who": "Character 8",
+        "text": "started 10/12",
         "kind": "info"
       },
       {
-        "at": "13:25:42",
-        "who": "Character 2",
+        "at": "05:56:30",
+        "who": "Character 7",
         "text": "Farm resource: 2 marches",
         "kind": "ok"
       },
       {
-        "at": "13:24:13",
-        "who": "Character 2",
-        "text": "Upgrade city: City Hall 17",
+        "at": "05:56:29",
+        "who": "Character 7",
+        "text": "Research: the Academy is being upgraded",
         "kind": "ok"
       },
       {
-        "at": "13:24:07",
-        "who": "Character 2",
-        "text": "started 3/11",
+        "at": "05:53:15",
+        "who": "Character 7",
+        "text": "Upgrade city: builders busy",
+        "kind": "ok"
+      },
+      {
+        "at": "05:53:10",
+        "who": "Character 7",
+        "text": "started 9/12",
         "kind": "info"
       },
       {
-        "at": "13:22:46",
+        "at": "05:51:31",
+        "who": "Character 6",
+        "text": "Farm resource: 2 marches",
+        "kind": "ok"
+      },
+      {
+        "at": "05:50:58",
+        "who": "Character 6",
+        "text": "Research: the Academy is being upgraded",
+        "kind": "ok"
+      },
+      {
+        "at": "05:49:44",
+        "who": "Character 6",
+        "text": "Upgrade city: builders busy",
+        "kind": "ok"
+      },
+      {
+        "at": "05:49:38",
+        "who": "Character 6",
+        "text": "started 8/12",
+        "kind": "info"
+      },
+      {
+        "at": "05:48:39",
+        "who": "Character 5",
+        "text": "Farm resource: 3 marches",
+        "kind": "ok"
+      },
+      {
+        "at": "05:47:55",
+        "who": "Character 5",
+        "text": "Research: Plow 0→1 · 11:17",
+        "kind": "ok"
+      },
+      {
+        "at": "05:47:25",
+        "who": "Character 5",
+        "text": "Collect blacksmith and produce failed: BlacksmithMissing: the blacksmith options did not appear (settings icon score 0.47; screen saved to captures\\smith-options-missing-054734.png)",
+        "kind": "error"
+      },
+      {
+        "at": "05:46:21",
+        "who": "Character 5",
+        "text": "Upgrade city: builders busy",
+        "kind": "ok"
+      },
+      {
+        "at": "05:46:15",
+        "who": "Character 5",
+        "text": "started 7/12",
+        "kind": "info"
+      },
+      {
+        "at": "05:45:03",
+        "who": "Character 4",
+        "text": "Farm resource: 4 marches",
+        "kind": "ok"
+      },
+      {
+        "at": "05:43:31",
+        "who": "Character 4",
+        "text": "started 6/12",
+        "kind": "info"
+      },
+      {
+        "at": "05:42:19",
+        "who": "Character 3",
+        "text": "Farm resource: 4 marches",
+        "kind": "ok"
+      },
+      {
+        "at": "05:40:49",
+        "who": "Character 3",
+        "text": "started 5/12",
+        "kind": "info"
+      },
+      {
+        "at": "05:39:37",
+        "who": "Character 2",
+        "text": "Farm resource: 4 marches",
+        "kind": "ok"
+      },
+      {
+        "at": "05:38:08",
+        "who": "Character 2",
+        "text": "started 4/12",
+        "kind": "info"
+      },
+      {
+        "at": "05:36:53",
         "who": "Character 1",
         "text": "Farm resource: 4 marches",
         "kind": "ok"
       },
       {
-        "at": "13:22:14",
+        "at": "05:35:18",
         "who": "Character 1",
-        "text": "Upgrade city: builders busy",
-        "kind": "ok"
-      },
-      {
-        "at": "13:22:08",
-        "who": "Character 1",
-        "text": "started 2/11",
+        "text": "started 3/12",
         "kind": "info"
       },
       {
-        "at": "13:20:46",
+        "at": "05:33:57",
         "who": "Character 10",
-        "text": "Farm resource: 3 marches",
+        "text": "Farm resource: 5 marches",
         "kind": "ok"
       },
       {
-        "at": "13:19:28",
+        "at": "05:32:15",
         "who": "Character 10",
-        "text": "Upgrade city: Hospital →16",
-        "kind": "ok"
-      },
-      {
-        "at": "13:19:23",
-        "who": "Character 10",
-        "text": "started 1/11",
+        "text": "started 2/12",
         "kind": "info"
       },
       {
-        "at": "13:17:45",
+        "at": "05:31:05",
+        "who": "Character 9",
+        "text": "Farm resource: 4 marches",
+        "kind": "ok"
+      },
+      {
+        "at": "05:29:28",
+        "who": "Character 9",
+        "text": "started 1/12",
+        "kind": "info"
+      },
+      {
+        "at": "05:28:29",
         "who": "",
         "text": "Rise of Kingdoms (1/2)",
-        "kind": "info"
-      },
-      {
-        "at": "13:17:45",
-        "who": "",
-        "text": "cycle 6 started",
-        "kind": "info"
-      },
-      {
-        "at": "12:50:08",
-        "who": "",
-        "text": "stopped by user",
-        "kind": "error"
-      },
-      {
-        "at": "12:50:08",
-        "who": "",
-        "text": "panel restarted",
-        "kind": "info"
-      },
-      {
-        "at": "12:05:36",
-        "who": "",
-        "text": "panel restarted",
-        "kind": "info"
-      },
-      {
-        "at": "10:24:05",
-        "who": "",
-        "text": "stopped by user",
-        "kind": "error"
-      },
-      {
-        "at": "10:24:05",
-        "who": "",
-        "text": "panel restarted",
-        "kind": "info"
-      },
-      {
-        "at": "09:55:33",
-        "who": "",
-        "text": "cycle 5 done · next 13:21",
-        "kind": "info"
-      },
-      {
-        "at": "09:55:33",
-        "who": "Character 14",
-        "text": "Farm resource: 0 marches",
-        "kind": "ok"
-      },
-      {
-        "at": "09:54:22",
-        "who": "Character 14",
-        "text": "Farm resource: 1 march",
-        "kind": "ok"
-      },
-      {
-        "at": "09:52:29",
-        "who": "Character 14",
-        "text": "Upgrade city: builders busy",
-        "kind": "ok"
-      },
-      {
-        "at": "09:52:24",
-        "who": "Character 14",
-        "text": "started 4/4",
         "kind": "info"
       }
     ],
     "rally": {
       "character": "Character 11",
       "phase": "Looking for rallies",
-      "until": 1795298976.2187984,
+      "until": 1795535701.9886372,
       "marches": [
         {
           "name": "Joan of Arc",
           "state": "in rally",
           "detail": "Preparing",
-          "ends": 1795299719.2187984
+          "ends": 1795536444.9886372
         },
         {
           "name": "Sun Tzu",

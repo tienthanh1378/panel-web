@@ -18,6 +18,16 @@ const word = (value, fallback) => (/^[a-z]+$/.test(String(value)) ? String(value
 const hhmm = (clock) => String(clock || "").slice(0, 5);
 const list = (value) => (Array.isArray(value) ? value : []);
 
+/** The day's two counts (contract 9: `live.today`), or null for a PC that does
+ *  not send them. A count whose day is older than yesterday - UTC, and zones
+ *  differ, so a day's slack - is 0, not an old number. */
+function dayCounts(today, now) {
+  if (!today || typeof today !== "object") return null;
+  const yesterday = new Date((now - 86400) * 1000).toISOString().slice(0, 10);
+  const fresh = typeof today.day === "string" && today.day >= yesterday;
+  return { returned: fresh ? number(today.r4_returned) : 0, lodes: fresh ? number(today.lodes_built) : 0 };
+}
+
 /** "HH:MM:SS" on the PC's clock -> seconds into its day, or null. */
 function clockSeconds(clock) {
   const m = /^(\d\d):(\d\d)(?::(\d\d))?$/.exec(String(clock || ""));
@@ -385,6 +395,7 @@ export function render(store, view, now) {
   if (!live) return top("Home", store, "status", view, now, line(text)) + EMPTY;
 
   const totals = live.totals || {};
+  const day = dayCounts(live.today, now);
   const { dial, bar } = progress(live, mode);
   const next = focus(status, live, mode, now, text);
   // How long the last finished cycle ran (contract 4), once the PC says it, in
@@ -404,6 +415,8 @@ export function render(store, view, now) {
     [number(totals.marches), "Marches", "marches", true],
     [number(totals.research), "Research", "research", true],
     [number(totals.upgrades), "Upgrades", "upgrades", true],
+    // the day's, not the cycle's (contract 9); a PC that does not send them gets no tile
+    ...(day ? [[day.returned, "Returned today", "returned", true], [day.lodes, "Lodes today", "lodes", true]] : []),
   ].map(([value, label, kind, counts]) =>
     `<div class="tile tile-${kind}"><b${counts ? ` data-count="${esc(value)}"` : ""}>${esc(value)}</b><span>${label}</span></div>`).join("");
 

@@ -1,30 +1,10 @@
 {
-  "contract": 8,
-  "at": 1795298970.6037936,
+  "contract": 9,
+  "at": 1795535696.3318775,
   "data": {
     "settings": {
       "characters": "all",
       "chosen_characters": [
-        [
-          "Character 4",
-          true
-        ],
-        [
-          "Character 5",
-          true
-        ],
-        [
-          "Character 6",
-          true
-        ],
-        [
-          "Character 7",
-          true
-        ],
-        [
-          "Character 8",
-          true
-        ],
         [
           "Character 9",
           true
@@ -43,6 +23,26 @@
         ],
         [
           "Character 3",
+          true
+        ],
+        [
+          "Character 4",
+          true
+        ],
+        [
+          "Character 5",
+          true
+        ],
+        [
+          "Character 6",
+          true
+        ],
+        [
+          "Character 7",
+          true
+        ],
+        [
+          "Character 8",
           true
         ],
         [
@@ -270,7 +270,14 @@
           },
           "fortress": {
             "march": 7,
-            "r4": false
+            "r4": true,
+            "r4_at_a": true,
+            "r4_at_a_h": 0,
+            "r4_at_b": true,
+            "r4_at_b_h": 12,
+            "r4_cycle": true,
+            "r4_hold": false,
+            "r4_hold_from": 14
           },
           "farm": {
             "resource": "highest",
@@ -424,11 +431,11 @@
             "replenish": true
           },
           "train_troops": {
-            "train_barracks": false,
+            "train_barracks": true,
             "tier_barracks": "highest",
-            "train_archery": false,
+            "train_archery": true,
             "tier_archery": "highest",
-            "train_stable": false,
+            "train_stable": true,
             "tier_stable": "highest",
             "train_siege": true,
             "tier_siege": "1"
@@ -450,10 +457,17 @@
           },
           "fortress": {
             "march": 7,
-            "r4": false
+            "r4": false,
+            "r4_at_a": false,
+            "r4_at_a_h": 0,
+            "r4_at_b": false,
+            "r4_at_b_h": 12,
+            "r4_cycle": true,
+            "r4_hold": false,
+            "r4_hold_from": 14
           },
           "farm": {
-            "resource": "lowest_gold",
+            "resource": "lowest",
             "start_level": 6,
             "min_level": 1
           }
@@ -462,7 +476,7 @@
         "separate": {
           "upgrade_city": true,
           "research": true,
-          "train_troops": false,
+          "train_troops": true,
           "blacksmith": false,
           "claim_vip": false,
           "alliance_territory": false,
@@ -491,6 +505,8 @@
       }
     },
     "farm_resources": {
+      "id:1000011": "gold",
+      "id:1000012": "gold",
       "id:1000013": "gold"
     },
     "rally": {

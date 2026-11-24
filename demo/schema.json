@@ -1,6 +1,6 @@
 {
-  "contract": 8,
-  "at": 1795298970.6037936,
+  "contract": 9,
+  "at": 1795535696.3318775,
   "data": {
     "sections": [
       {
@@ -630,7 +630,7 @@
             "type": "number",
             "min": 0,
             "max": 23,
-            "picker": "",
+            "picker": "{n:02d}",
             "prefix": "from",
             "id": "from_hour",
             "label": "h UTC",
@@ -707,7 +707,89 @@
             "heading": "R4",
             "default": false,
             "depends_on": "",
-            "help": "Only acts on an account whose fortress popup shows the purple R4 flag. Reads every member's Individual Credit in the BUILD list and returns the troops at exactly 20,000 - nobody else's. Runs with each cycle, like the other tasks; troops still under 20,000 wait for the next cycle.",
+            "help": "Only acts on an account whose fortress popup shows the purple R4 flag. Reads every member's Individual Credit in the BUILD list and returns the troops at exactly 20,000 - nobody else's. The switches below say when: with each cycle, at set UTC hours, or after a hold. Troops still under 20,000 wait for the next time.",
+            "editable": true
+          },
+          {
+            "type": "flag",
+            "id": "r4_at_a",
+            "label": "R4: extra return at a set UTC hour",
+            "heading": "R4",
+            "default": false,
+            "depends_on": "r4",
+            "help": "The panel wakes (even from hibernation) at this UTC hour, visits the characters that are R4 one after another and returns the troops at 20,000 - a short pass of its own, once per UTC day, between cycles. A character that has lost the R4 flag is left out until a cycle sees the flag again.",
+            "editable": true
+          },
+          {
+            "type": "number",
+            "min": 0,
+            "max": 23,
+            "picker": "{n:02d}",
+            "prefix": "at",
+            "id": "r4_at_a_h",
+            "label": "h UTC",
+            "heading": "R4",
+            "default": 0,
+            "depends_on": "r4_at_a",
+            "help": "The UTC hour of this return - 0 UTC is the start of the day's 20,000 credit.",
+            "editable": true
+          },
+          {
+            "type": "flag",
+            "id": "r4_at_b",
+            "label": "R4: another extra return at a set UTC hour",
+            "heading": "R4",
+            "default": false,
+            "depends_on": "r4",
+            "help": "A second extra return, as the one above.",
+            "editable": true
+          },
+          {
+            "type": "number",
+            "min": 0,
+            "max": 23,
+            "picker": "{n:02d}",
+            "prefix": "at",
+            "id": "r4_at_b_h",
+            "label": "h UTC",
+            "heading": "R4",
+            "default": 12,
+            "depends_on": "r4_at_b",
+            "help": "The UTC hour of the second extra return.",
+            "editable": true
+          },
+          {
+            "type": "flag",
+            "id": "r4_cycle",
+            "label": "R4: return every cycle",
+            "heading": "R4",
+            "default": true,
+            "depends_on": "r4",
+            "help": "Each cycle returns the troops at 20,000, as it always has. Off: cycles leave them alone and only the extra returns (and the hold's, at 0 UTC) do it.",
+            "editable": true
+          },
+          {
+            "type": "flag",
+            "id": "r4_hold",
+            "label": "R4: hold returns until 0 UTC",
+            "heading": "R4",
+            "default": false,
+            "depends_on": "r4",
+            "help": "The 20,000 credit counts once per UTC day. With this on, from the hour below to 0 UTC the cycles leave troops where they are, so they earn the next day's credit too; at 0 UTC the panel wakes (even from hibernation) and returns them in one short pass over the characters that are R4. A character that has lost the R4 flag is left out until a cycle sees the flag again.",
+            "editable": true
+          },
+          {
+            "type": "number",
+            "min": 0,
+            "max": 23,
+            "picker": "{n:02d}",
+            "prefix": "from",
+            "id": "r4_hold_from",
+            "label": "h UTC",
+            "heading": "R4",
+            "default": 14,
+            "depends_on": "r4_hold",
+            "help": "When the hold starts, on the UTC clock. It ends at 0 UTC.",
             "editable": true
           }
         ]
@@ -870,16 +952,16 @@
       {
         "type": "priority",
         "items": [
-          "Character 4",
-          "Character 5",
-          "Character 6",
-          "Character 7",
-          "Character 8",
           "Character 9",
           "Character 10",
           "Character 1",
           "Character 2",
           "Character 3",
+          "Character 4",
+          "Character 5",
+          "Character 6",
+          "Character 7",
+          "Character 8",
           "Character 11",
           "Character 12",
           "Character 13",
@@ -894,26 +976,6 @@
         "label": "Characters to run",
         "heading": "Characters",
         "default": [
-          [
-            "Character 4",
-            false
-          ],
-          [
-            "Character 5",
-            false
-          ],
-          [
-            "Character 6",
-            false
-          ],
-          [
-            "Character 7",
-            false
-          ],
-          [
-            "Character 8",
-            false
-          ],
           [
             "Character 9",
             false
@@ -932,6 +994,26 @@
           ],
           [
             "Character 3",
+            false
+          ],
+          [
+            "Character 4",
+            false
+          ],
+          [
+            "Character 5",
+            false
+          ],
+          [
+            "Character 6",
+            false
+          ],
+          [
+            "Character 7",
+            false
+          ],
+          [
+            "Character 8",
             false
           ],
           [
@@ -969,7 +1051,7 @@
         "type": "number",
         "min": 0,
         "max": 23,
-        "picker": "",
+        "picker": "{n:02d}",
         "prefix": "at least",
         "id": "wait_hours",
         "label": "h",
@@ -983,7 +1065,7 @@
         "type": "number",
         "min": 0,
         "max": 59,
-        "picker": "",
+        "picker": "{n:02d}",
         "prefix": "",
         "id": "wait_minutes",
         "label": "min",
@@ -997,7 +1079,7 @@
         "type": "number",
         "min": 0,
         "max": 23,
-        "picker": "",
+        "picker": "{n:02d}",
         "prefix": "at most",
         "id": "wait_max_hours",
         "label": "h",
@@ -1011,7 +1093,7 @@
         "type": "number",
         "min": 0,
         "max": 59,
-        "picker": "",
+        "picker": "{n:02d}",
         "prefix": "",
         "id": "wait_max_minutes",
         "label": "min",
@@ -1035,7 +1117,7 @@
         "type": "number",
         "min": 0,
         "max": 23,
-        "picker": "",
+        "picker": "{n:02d}",
         "prefix": "",
         "id": "start_hour",
         "label": "h",
@@ -1049,7 +1131,7 @@
         "type": "number",
         "min": 0,
         "max": 59,
-        "picker": "",
+        "picker": "{n:02d}",
         "prefix": "",
         "id": "start_minute",
         "label": "min",
@@ -1073,7 +1155,7 @@
         "type": "number",
         "min": 0,
         "max": 23,
-        "picker": "",
+        "picker": "{n:02d}",
         "prefix": "",
         "id": "end_hour",
         "label": "h",
@@ -1087,7 +1169,7 @@
         "type": "number",
         "min": 0,
         "max": 59,
-        "picker": "",
+        "picker": "{n:02d}",
         "prefix": "",
         "id": "end_minute",
         "label": "min",
@@ -1296,43 +1378,43 @@
     "characters": [
       {
         "id": "id:1000001",
-        "name": "Character 4"
-      },
-      {
-        "id": "id:1000002",
-        "name": "Character 5"
-      },
-      {
-        "id": "id:1000003",
-        "name": "Character 6"
-      },
-      {
-        "id": "id:1000004",
-        "name": "Character 7"
-      },
-      {
-        "id": "id:1000005",
-        "name": "Character 8"
-      },
-      {
-        "id": "id:1000006",
         "name": "Character 9"
       },
       {
-        "id": "id:1000007",
+        "id": "id:1000002",
         "name": "Character 10"
       },
       {
-        "id": "id:1000008",
+        "id": "id:1000003",
         "name": "Character 1"
       },
       {
-        "id": "id:1000009",
+        "id": "id:1000004",
         "name": "Character 2"
       },
       {
-        "id": "id:1000010",
+        "id": "id:1000005",
         "name": "Character 3"
+      },
+      {
+        "id": "id:1000006",
+        "name": "Character 4"
+      },
+      {
+        "id": "id:1000007",
+        "name": "Character 5"
+      },
+      {
+        "id": "id:1000008",
+        "name": "Character 6"
+      },
+      {
+        "id": "id:1000009",
+        "name": "Character 7"
+      },
+      {
+        "id": "id:1000010",
+        "name": "Character 8"
       },
       {
         "id": "id:1000011",
@@ -1349,10 +1431,6 @@
       {
         "id": "id:1000014",
         "name": "Character 14"
-      },
-      {
-        "id": "id:1000015",
-        "name": "Character 15"
       }
     ],
     "farm_resource": {
