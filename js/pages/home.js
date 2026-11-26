@@ -3,6 +3,7 @@
 // the latest happenings.
 import { esc, amount, duration, minutesLeft, clockTime } from "../format.js";
 // contract 10: live.r4 (the R4 sweeps) and live.rally.off_at
+// contract 11: live.rally.ap and use_ap (the Action Points gauge)
 import { pcLine } from "../store.js";
 import { EMPTY, dataOf, top } from "./parts.js";
 import { control } from "../fields.js";
@@ -218,6 +219,24 @@ function march(m, now) {
     + `<span class="rm-text"><b>${esc(name)}</b><small>${esc(words)}${left}</small></span></li>`;
 }
 
+// Under this share of the most, the AP gauge turns amber, as the panel's does.
+const AP_LOW = 0.2;
+
+/** The rally character's Action Points (contract 11): a gauge of left of max,
+ *  "~" when counted down by each join since the game was last read. */
+function apGauge(ap) {
+  if (!ap || typeof ap !== "object") return "";
+  const { left, max: most } = ap;
+  if (!Number.isInteger(left) || !Number.isInteger(most) || most <= 0 || left < 0) return "";
+  const shown = Math.min(left, most);
+  const words = `${ap.counted ? "~" : ""}${left.toLocaleString("en-US")}/${most.toLocaleString("en-US")}`;
+  const low = shown < most * AP_LOW ? " ap-low" : "";
+  return `<div class="rally-ap${low}"><span class="ap-k" aria-hidden="true">AP</span>`
+    + `<progress class="ap-bar" max="${most}" value="${shown}" aria-label="Action Points ${esc(words)}`
+    + `${ap.counted ? ", counted since the last reading" : ""}"></progress>`
+    + `<span class="ap-v">${esc(words)}</span></div>`;
+}
+
 /** Join rally fort (contract 8): on Home only while it is on, as the panel's
  *  own Home has it - what it is doing, each march out on a rally, and its
  *  switch (off from here; on from Tasks). */
@@ -238,6 +257,7 @@ function rallyCard(rally, store, now) {
     rally.last ? `last: ${rally.last}` : "",
     `hours ${rally.hours || "any time"}`,
     number(rally.km) ? `within ${number(rally.km)} km` : "",
+    rally.use_ap === true ? "AP items used when short" : "",
   ].filter(Boolean).map(esc).join(" · ");
   // When it switches itself off (contract 10), with the time left counting down.
   const offAt = typeof rally.off_at === "number" ? rally.off_at : null;
@@ -250,7 +270,7 @@ function rallyCard(rally, store, now) {
   return `<section class="card rally"><div class="rally-head"><span class="rally-flag" aria-hidden="true"></span>`
     + `<h2>Join rally fort</h2><span class="rally-who">${esc(rally.character)}</span>`
     + `<span class="rally-count">${marches.length}/${number(rally.max) || 1}</span></div>`
-    + `<p class="rally-doing">${doing}</p>`
+    + `<p class="rally-doing">${doing}</p>${apGauge(rally.ap)}`
     + (marches.length ? `<ul class="rally-marches">${marches.map((m) => march(m, now)).join("")}</ul>`
       : '<p class="rally-none">No march out on a rally - free to join</p>')
     + `<p class="rally-facts">${facts}</p>${off}<div class="rally-switch">${toggle}</div></section>`;

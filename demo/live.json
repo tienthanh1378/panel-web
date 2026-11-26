@@ -1,5 +1,5 @@
 {
-  "contract": 10,
+  "contract": 11,
   "at": 1795535696.3318775,
   "data": {
     "cycle": 6,
@@ -3068,7 +3068,13 @@
       "joined": 1,
       "hours": "08:00-23:00",
       "km": 50,
-      "off_at": null
+      "off_at": null,
+      "ap": {
+        "left": 1360,
+        "max": 1500,
+        "counted": true
+      },
+      "use_ap": true
     },
     "r4": [
       {

@@ -785,6 +785,19 @@ h4.half { margin-top: 14px; }
 .rally-facts { margin: 8px 0 0; font-size: .75rem; opacity: .7; }
 .rally-switch .row { margin-top: 6px; }
 .rally-off { margin: 4px 0 0; font-size: .75rem; color: var(--warn); }
+/* The rally character's Action Points (contract 11): green, amber when low. */
+.rally-ap { --ap: var(--ok); display: flex; align-items: center; gap: 8px; margin: 0 0 10px; max-width: 320px; }
+.rally-ap.ap-low { --ap: var(--warn); }
+.ap-k { flex: none; font-size: .7rem; font-weight: 800; letter-spacing: .08em; color: var(--ap); }
+.ap-bar { flex: 1; min-width: 0; height: 9px; border: 0; border-radius: 5px; overflow: hidden; appearance: none;
+  background: color-mix(in srgb, var(--ap) 16%, transparent); accent-color: var(--ap);
+  box-shadow: inset 0 1px 2px color-mix(in srgb, #000 18%, transparent); }
+.ap-bar::-webkit-progress-bar { background: color-mix(in srgb, var(--ap) 16%, transparent); }
+.ap-bar::-webkit-progress-value { border-radius: 5px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--ap) 70%, #fff), var(--ap)); }
+.ap-bar::-moz-progress-bar { border-radius: 5px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--ap) 70%, #fff), var(--ap)); }
+.ap-v { flex: none; font-size: .8rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 .tick { font-variant-numeric: tabular-nums; }
 
 /* The R4 fortress sweeps of the last two days (contract 10). */
