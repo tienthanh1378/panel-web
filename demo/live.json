@@ -1,5 +1,5 @@
 {
-  "contract": 9,
+  "contract": 10,
   "at": 1795535696.3318775,
   "data": {
     "cycle": 6,
@@ -3067,7 +3067,35 @@
       "last": "Lvl 10 Barbarian Fort, 6 km at 09:59",
       "joined": 1,
       "hours": "08:00-23:00",
-      "km": 50
-    }
+      "km": 50,
+      "off_at": null
+    },
+    "r4": [
+      {
+        "at": 1795533896.3,
+        "character": "Character 3",
+        "returned": [
+          "'Member 7' - 20,000 credit, 5h58m in",
+          "'Member 2' - 20,000 credit, 6h04m in"
+        ],
+        "failed": [],
+        "building": 9,
+        "looked": 11,
+        "longest": 18600,
+        "blocked": false,
+        "dry_run": false
+      },
+      {
+        "at": 1795505696.3,
+        "character": "Character 3",
+        "returned": [],
+        "failed": [],
+        "building": 12,
+        "looked": 12,
+        "longest": 17400,
+        "blocked": false,
+        "dry_run": false
+      }
+    ]
   }
 }

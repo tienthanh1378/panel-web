@@ -2,6 +2,7 @@
 // and the bar of the cycle's progress, the count tiles, a card per character,
 // the latest happenings.
 import { esc, amount, duration, minutesLeft, clockTime } from "../format.js";
+// contract 10: live.r4 (the R4 sweeps) and live.rally.off_at
 import { pcLine } from "../store.js";
 import { EMPTY, dataOf, top } from "./parts.js";
 import { control } from "../fields.js";
@@ -238,6 +239,10 @@ function rallyCard(rally, store, now) {
     `hours ${rally.hours || "any time"}`,
     number(rally.km) ? `within ${number(rally.km)} km` : "",
   ].filter(Boolean).map(esc).join(" · ");
+  // When it switches itself off (contract 10), with the time left counting down.
+  const offAt = typeof rally.off_at === "number" ? rally.off_at : null;
+  const off = offAt && offAt - now > 0
+    ? `<p class="rally-off">Turns itself off at ${esc(clockTime(offAt, now))} · ${ticking(offAt, now, "now")} left</p>` : "";
   const settings = dataOf(store, "settings") || {};
   const on = Boolean((settings.rally || {}).on);
   const toggle = control({ id: "rally", type: "flag", label: "On" }, on, {
@@ -248,7 +253,45 @@ function rallyCard(rally, store, now) {
     + `<p class="rally-doing">${doing}</p>`
     + (marches.length ? `<ul class="rally-marches">${marches.map((m) => march(m, now)).join("")}</ul>`
       : '<p class="rally-none">No march out on a rally - free to join</p>')
-    + `<p class="rally-facts">${facts}</p><div class="rally-switch">${toggle}</div></section>`;
+    + `<p class="rally-facts">${facts}</p>${off}<div class="rally-switch">${toggle}</div></section>`;
+}
+
+// What Home shows of the R4 sweeps before "Show all".
+const SWEEPS_SHOWN = 3;
+
+/** One R4 sweep (contract 10): when, who, how many went home, and the lines. */
+function sweep(s, now) {
+  const returned = list(s.returned).map(String);
+  const failed = list(s.failed).map(String);
+  const tags = [
+    s.dry_run ? '<span class="r4-tag">dry run</span>' : "",
+    s.blocked ? '<span class="r4-tag r4-tag-warn">list not read to its end</span>' : "",
+  ].join("");
+  const head = returned.length
+    ? `${returned.length} returned` : failed.length ? "none returned" : "none full yet";
+  const still = number(s.looked)
+    ? `${number(s.building)} of ${number(s.looked)} still building`
+      + (number(s.longest) > 0 ? ` · longest ${esc(duration(number(s.longest)))}` : "") : "";
+  const lines = returned.map((line) => `<li class="r4-ok">${esc(line)}</li>`).join("")
+    + failed.map((line) => `<li class="r4-fail">would not go: ${esc(line)}</li>`).join("");
+  return `<li class="r4 r4-${returned.length ? "some" : "none"}${failed.length ? " r4-failed" : ""}">`
+    + `<div class="r4-head"><time>${esc(clockTime(s.at, now))}</time> <b>${esc(s.character)}</b>`
+    + ` <span class="r4-count">${head}</span>${tags}</div>`
+    + (still ? `<small class="r4-still">${still}</small>` : "")
+    + (lines ? `<ul class="r4-lines">${lines}</ul>` : "") + "</li>";
+}
+
+/** The R4 fortress sweeps of the last two days, newest first (contract 10),
+ *  as the panel also posts them to Discord; nothing for a PC that sends none. */
+function sweeps(live, view, now) {
+  const all = list(live.r4).filter((s) => s && typeof s === "object" && typeof s.at === "number");
+  if (!all.length) return "";
+  const shown = view.open && view.open.has("more:r4") ? all : all.slice(0, SWEEPS_SHOWN);
+  const sent = all.reduce((total, s) => total + list(s.returned).length, 0);
+  return `<section class="card r4s"><div class="r4s-head"><span class="r4s-icon" aria-hidden="true"></span>`
+    + `<h2>R4 sweeps</h2><span class="r4s-sum">${sent} returned · last two days</span></div>`
+    + `<ul class="r4-list">${shown.map((s) => sweep(s, now)).join("")}</ul>`
+    + `${more(view, "r4", all.length, SWEEPS_SHOWN)}</section>`;
 }
 
 function card(who, ctx) {
@@ -440,6 +483,7 @@ export function render(store, view, now) {
     + `<div class="tiles tiles-home">${tiles}</div>`
     + held(live, view)
     + needs(live, view, label)
+    + sweeps(live, view, now)
     + `<section class="cards">${everyone || EMPTY}</section>`
     + (events ? `<h2>Activity</h2><div class="card events"><ul>${events}</ul>${more(view, "events", all.length, EVENTS_SHOWN)}</div>` : "");
 }

@@ -7,9 +7,10 @@
 // reloading the characters, which a page that does not know them leaves alone
 // (the PC refuses an edit to the second section for a task that follows the first).
 // 7 added what each card is missing (`live` only). 8 added the rally card on
-// Home and its switch (`set_rally`).
+// Home and its switch (`set_rally`). 9 and 10 added to `live` only (the day's
+// counts; the R4 sweeps and when the rally switches itself off).
 export const CONTRACT = 2;
-export const CONTRACTS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+export const CONTRACTS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 export const KINDS = ["set_setting", "set_often", "set_tick", "set_option", "set_same_as_high",
   "set_farm_resource", "set_separate", "reload_characters", "set_rally"];
 
