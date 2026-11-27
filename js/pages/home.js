@@ -308,10 +308,16 @@ function sweeps(live, view, now) {
   if (!all.length) return "";
   const shown = view.open && view.open.has("more:r4") ? all : all.slice(0, SWEEPS_SHOWN);
   const sent = all.reduce((total, s) => total + list(s.returned).length, 0);
-  return `<section class="card r4s"><div class="r4s-head"><span class="r4s-icon" aria-hidden="true"></span>`
-    + `<h2>R4 sweeps</h2><span class="r4s-sum">${sent} returned · last two days</span></div>`
-    + `<ul class="r4-list">${shown.map((s) => sweep(s, now)).join("")}</ul>`
-    + `${more(view, "r4", all.length, SWEEPS_SHOWN)}</section>`;
+  // Open until folded (27 Nov: "Allow to collapse"); a tap on the head folds
+  // it to its one line, and the device remembers (view.open "shut:r4").
+  const open = !(view.open && view.open.has("shut:r4"));
+  return `<section class="card r4s${open ? " r4s-open" : ""}">`
+    + `<button type="button" class="r4s-head" data-open="shut:r4" aria-expanded="${open}">`
+    + `<span class="r4s-icon" aria-hidden="true"></span>`
+    + `<h2>R4 sweeps</h2><span class="r4s-sum">${sent} returned · last two days</span>`
+    + `<span class="r4s-chev" aria-hidden="true"></span></button>`
+    + (open ? `<ul class="r4-list">${shown.map((s) => sweep(s, now)).join("")}</ul>`
+      + more(view, "r4", all.length, SWEEPS_SHOWN) : "") + "</section>";
 }
 
 function card(who, ctx) {

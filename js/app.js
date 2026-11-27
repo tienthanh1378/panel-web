@@ -36,8 +36,13 @@ const page = document.getElementById("page");
 const nav = document.querySelector(".nav");
 const toastBox = document.getElementById("toast");
 const now = () => Date.now() / 1000;
+// The cards folded on this device ("shut:r4"), kept across visits (27 Nov).
+const SHUT = "panel.shut";
+const shutKept = () => {
+  try { return (JSON.parse(keep.get(SHUT) || "[]") || []).filter((k) => typeof k === "string" && k.startsWith("shut:")); } catch { return []; }
+};
 const view = {
-  period: "today", section: "high", tab: "", open: new Set(), pick: "",
+  period: "today", section: "high", tab: "", open: new Set(shutKept()), pick: "",
   theme: THEMES.includes(keep.get("panel.theme")) ? keep.get("panel.theme") : "device",
   demo: false, connectError: "", repo: keep.get("panel.repo") || "",
   connected: false,
@@ -285,6 +290,8 @@ document.addEventListener("click", async (event) => {
   else if (on(".ring")) view.pick = "";
   else if ((hit = on("[data-open]"))) {
     if (!view.open.delete(hit.dataset.open)) view.open.add(hit.dataset.open);
+    if (hit.dataset.open.startsWith("shut:"))
+      keep.set(SHUT, JSON.stringify([...view.open].filter((k) => k.startsWith("shut:"))));
   } else if ((hit = on("[data-dismiss]"))) store.dismiss(hit.dataset.dismiss);
   else if ((hit = on("[data-cancel]"))) {
     try {
