@@ -1,195 +1,905 @@
 {
-  "contract": 11,
-  "at": 1795535696.3318775,
+  "contract": 12,
+  "at": 1795877170.9480495,
   "data": {
     "zone": "utc",
-    "today": "2026-11-24",
+    "today": "2026-11-28",
     "days": [
       {
-        "day": "2026-11-24",
-        "cycles": 5,
+        "day": "2026-11-28",
+        "cycles": 3,
         "gained": {
-          "food": 14950000.0,
-          "wood": 11660000.000000007,
-          "stone": 38720000.0,
-          "gold": 32400000.0
+          "food": 103930000.0,
+          "wood": 105110000.0,
+          "stone": 16159999.999999996,
+          "gold": 27830000.0
         },
-        "research": 2,
-        "training": 30,
-        "seconds": 9064.70000000001,
-        "cycle_seconds": 11105.400000000005,
+        "research": 0,
+        "training": 50,
+        "seconds": 7139.7999999999865,
+        "cycle_seconds": 8389.199999999988,
         "characters": [
           {
-            "name": "Character 2",
+            "name": "Character 1",
             "gained": {
-              "food": 1300000.0,
-              "wood": 1300000.0,
-              "stone": 13500000.0,
-              "gold": 140000.0
+              "food": 100000000.0,
+              "wood": 1200000.0,
+              "gold": 5800000.0
             },
             "research": 0,
             "training": 2,
-            "seconds": 539.8000000000031,
-            "total": 16240000.0
+            "seconds": 699.1999999999953,
+            "total": 107000000.0
+          },
+          {
+            "name": "Character 2",
+            "gained": {
+              "food": 1000000.0,
+              "wood": 100000000.0,
+              "stone": 900000.0,
+              "gold": 1300000.0
+            },
+            "research": 0,
+            "training": 2,
+            "seconds": 903.1999999999989,
+            "total": 103200000.0
+          },
+          {
+            "name": "Character 3",
+            "gained": {
+              "food": 130000.0,
+              "wood": 300000.0,
+              "stone": 90000.0,
+              "gold": 10600000.0
+            },
+            "research": 0,
+            "training": 2,
+            "seconds": 548.9999999999964,
+            "total": 11120000.0
           },
           {
             "name": "Character 4",
             "gained": {
-              "food": 90000.0,
-              "wood": 90000.0,
-              "stone": 11700000.0,
-              "gold": 1500000.0
+              "stone": 7500000.0
             },
             "research": 0,
-            "training": 3,
-            "seconds": 572.8000000000052,
-            "total": 13380000.0
+            "training": 2,
+            "seconds": 437.1999999999989,
+            "total": 7500000.0
+          },
+          {
+            "name": "Character 6",
+            "gained": {
+              "stone": 7300000.0
+            },
+            "research": 0,
+            "training": 2,
+            "seconds": 327.99999999999454,
+            "total": 7300000.0
+          },
+          {
+            "name": "Character 14",
+            "gained": {
+              "gold": 6500000.0
+            },
+            "research": 0,
+            "training": 2,
+            "seconds": 435.6999999999971,
+            "total": 6500000.0
+          },
+          {
+            "name": "Character 13",
+            "gained": {
+              "gold": 3300000.0
+            },
+            "research": 0,
+            "training": 2,
+            "seconds": 736.6000000000058,
+            "total": 3300000.0
           },
           {
             "name": "Character 11",
             "gained": {
-              "wood": 170000.0,
-              "stone": 1200000.0,
-              "gold": 10900000.0
+              "food": 2800000.0,
+              "wood": 300000.0
             },
             "research": 0,
-            "training": 2,
-            "seconds": 672.600000000004,
-            "total": 12270000.0
+            "training": 9,
+            "seconds": 391.3999999999887,
+            "total": 3100000.0
+          },
+          {
+            "name": "Character 7",
+            "gained": {
+              "wood": 2800000.0
+            },
+            "research": 0,
+            "training": 9,
+            "seconds": 407.9000000000033,
+            "total": 2800000.0
+          },
+          {
+            "name": "Character 8",
+            "gained": {
+              "wood": 510000.0
+            },
+            "research": 0,
+            "training": 4,
+            "seconds": 368.90000000000873,
+            "total": 510000.0
+          },
+          {
+            "name": "Character 10",
+            "gained": {
+              "stone": 369999.9999999963
+            },
+            "research": 0,
+            "training": 5,
+            "seconds": 394.39999999999964,
+            "total": 369999.9999999963
           },
           {
             "name": "Character 12",
             "gained": {
-              "food": 800000.0,
-              "wood": 90000.0,
-              "gold": 7200000.0
+              "gold": 330000.0
             },
             "research": 0,
             "training": 2,
-            "seconds": 935.599999999994,
-            "total": 8090000.0
-          },
-          {
-            "name": "Character 1",
-            "gained": {
-              "food": 160000.0,
-              "wood": 140000.0,
-              "stone": 100000.0,
-              "gold": 7100000.0
-            },
-            "research": 0,
-            "training": 1,
-            "seconds": 632.2000000000053,
-            "total": 7500000.0
+            "seconds": 337.89999999999054,
+            "total": 330000.0
           },
           {
             "name": "Character 5",
-            "gained": {
-              "food": 3200000.0,
-              "wood": 3900000.0
-            },
-            "research": 2,
+            "gained": {},
+            "research": 0,
             "training": 2,
-            "seconds": 628.1999999999928,
-            "total": 7100000.0
+            "seconds": 327.300000000012,
+            "total": 0
+          },
+          {
+            "name": "Character 9",
+            "gained": {},
+            "research": 0,
+            "training": 4,
+            "seconds": 324.2999999999938,
+            "total": 0
+          }
+        ]
+      },
+      {
+        "day": "2026-11-27",
+        "cycles": 7,
+        "gained": {
+          "food": 10230000.0,
+          "wood": 14240000.000000013,
+          "stone": 51090000.0,
+          "gold": 65320000.0
+        },
+        "research": 2,
+        "training": 94,
+        "seconds": 12557.499999999989,
+        "cycle_seconds": 16266.600000000004,
+        "characters": [
+          {
+            "name": "Character 6",
+            "gained": {
+              "food": 80000.0,
+              "wood": 800000.0000000149,
+              "stone": 22000000.0,
+              "gold": 4900000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 693.5999999999985,
+            "total": 27780000.000000015
+          },
+          {
+            "name": "Character 4",
+            "gained": {
+              "food": 1100000.0,
+              "wood": 1200000.0,
+              "stone": 23100000.0,
+              "gold": 630000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 668.899999999996,
+            "total": 26030000.0
+          },
+          {
+            "name": "Character 3",
+            "gained": {
+              "food": 150000.0,
+              "wood": 5020000.0,
+              "stone": 90000.0,
+              "gold": 14900000.0
+            },
+            "research": 0,
+            "training": 2,
+            "seconds": 626.0999999999967,
+            "total": 20160000.0
+          },
+          {
+            "name": "Character 14",
+            "gained": {
+              "wood": 150000.0,
+              "stone": 1200000.0,
+              "gold": 15600000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 861.4999999999982,
+            "total": 16950000.0
           },
           {
             "name": "Character 13",
             "gained": {
               "food": 700000.0,
-              "stone": 5500000.0,
-              "gold": 550000.0
+              "wood": 69999.99999999814,
+              "gold": 14400000.0
             },
             "research": 0,
-            "training": 2,
-            "seconds": 567.8000000000102,
-            "total": 6750000.0
+            "training": 3,
+            "seconds": 1200.5000000000018,
+            "total": 15169999.999999998
           },
           {
             "name": "Character 7",
             "gained": {
-              "food": 4100000.0,
-              "stone": 100000.0,
-              "wood": 2400000.0
+              "food": 6400000.0,
+              "wood": 200000.0,
+              "stone": 1400000.0
             },
             "research": 0,
-            "training": 2,
-            "seconds": 851.9000000000028,
-            "total": 6600000.0
+            "training": 17,
+            "seconds": 850.5999999999967,
+            "total": 8000000.0
           },
           {
-            "name": "Character 14",
+            "name": "Character 5",
             "gained": {
-              "food": 2100000.0,
-              "stone": 2600000.0,
-              "gold": 10000.0
+              "wood": 800000.0,
+              "stone": 800000.0,
+              "gold": 5300000.0
             },
             "research": 0,
             "training": 3,
-            "seconds": 514.5000000000045,
-            "total": 4710000.0
+            "seconds": 711.8999999999942,
+            "total": 6900000.0
+          },
+          {
+            "name": "Character 1",
+            "gained": {
+              "gold": 6300000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 918.4999999999982,
+            "total": 6300000.0
           },
           {
             "name": "Character 9",
             "gained": {
-              "wood": 1200000.0000000075,
-              "stone": 1100000.0,
+              "food": 100000.0,
+              "wood": 4800000.0
+            },
+            "research": 2,
+            "training": 13,
+            "seconds": 1214.4000000000015,
+            "total": 4900000.0
+          },
+          {
+            "name": "Character 2",
+            "gained": {
+              "food": 900000.0,
+              "stone": 800000.0,
               "gold": 1400000.0
             },
             "research": 0,
             "training": 3,
-            "seconds": 983.1999999999996,
-            "total": 3700000.0000000075
+            "seconds": 965.1000000000022,
+            "total": 3100000.0
           },
           {
-            "name": "Character 10",
+            "name": "Character 12",
             "gained": {
-              "food": 1000000.0,
-              "stone": 800000.0,
-              "gold": 1400000.0
+              "food": 800000.0,
+              "gold": 1390000.0
             },
             "research": 0,
-            "training": 2,
-            "seconds": 751.999999999998,
-            "total": 3200000.0
-          },
-          {
-            "name": "Character 3",
-            "gained": {
-              "wood": 900000.0,
-              "stone": 800000.0,
-              "gold": 1500000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 576.0000000000041,
-            "total": 3200000.0
-          },
-          {
-            "name": "Character 6",
-            "gained": {
-              "food": 900000.0,
-              "wood": 970000.0,
-              "stone": 600000.0,
-              "gold": 500000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 438.3999999999962,
-            "total": 2970000.0
+            "training": 3,
+            "seconds": 767.0999999999985,
+            "total": 2190000.0
           },
           {
             "name": "Character 8",
             "gained": {
-              "food": 600000.0,
-              "wood": 500000.0,
-              "stone": 720000.0,
+              "wood": 1200000.0,
+              "gold": 500000.0
+            },
+            "research": 0,
+            "training": 11,
+            "seconds": 807.3000000000065,
+            "total": 1700000.0
+          },
+          {
+            "name": "Character 11",
+            "gained": {
+              "stone": 1200000.0
+            },
+            "research": 0,
+            "training": 15,
+            "seconds": 738.7000000000062,
+            "total": 1200000.0
+          },
+          {
+            "name": "Character 10",
+            "gained": {
+              "stone": 500000.0
+            },
+            "research": 0,
+            "training": 12,
+            "seconds": 1533.2999999999938,
+            "total": 500000.0
+          },
+          {
+            "name": "Character 15",
+            "gained": {},
+            "research": 0,
+            "training": 0,
+            "seconds": 0,
+            "total": 0
+          }
+        ]
+      },
+      {
+        "day": "2026-11-26",
+        "cycles": 6,
+        "gained": {
+          "food": 15630000.0,
+          "wood": 111870000.0,
+          "stone": 81810000.0,
+          "gold": 59060000.0
+        },
+        "research": 3,
+        "training": 86,
+        "seconds": 13958.4,
+        "cycle_seconds": 17383.799999999992,
+        "characters": [
+          {
+            "name": "Character 2",
+            "gained": {
+              "food": 800000.0,
+              "wood": 100000000.0,
+              "gold": 1300000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 956.8999999999942,
+            "total": 102100000.0
+          },
+          {
+            "name": "Character 6",
+            "gained": {
+              "food": 90000.0,
+              "wood": 900000.0,
+              "stone": 26400000.0,
+              "gold": 5100000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 803.099999999984,
+            "total": 32490000.0
+          },
+          {
+            "name": "Character 4",
+            "gained": {
+              "food": 1300000.0,
+              "wood": 1400000.0,
+              "stone": 26600000.0,
+              "gold": 560000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 862.3000000000065,
+            "total": 29860000.0
+          },
+          {
+            "name": "Character 12",
+            "gained": {
+              "food": 800000.0,
+              "stone": 15000000.0,
+              "gold": 1500000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 803.4000000000033,
+            "total": 17300000.0
+          },
+          {
+            "name": "Character 13",
+            "gained": {
+              "food": 700000.0,
+              "wood": 80000.0,
+              "gold": 16100000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 1031.5000000000036,
+            "total": 16880000.0
+          },
+          {
+            "name": "Character 5",
+            "gained": {
+              "food": 10000000.0,
+              "wood": 800000.0,
+              "stone": 800000.0,
+              "gold": 5100000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 780.8000000000102,
+            "total": 16700000.0
+          },
+          {
+            "name": "Character 3",
+            "gained": {
+              "food": 140000.0,
+              "wood": 950000.0,
+              "stone": 100000.0,
+              "gold": 12000000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 780.799999999992,
+            "total": 13190000.0
+          },
+          {
+            "name": "Character 14",
+            "gained": {
+              "wood": 150000.0,
+              "stone": 1100000.0,
+              "gold": 11600000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 846.5999999999967,
+            "total": 12850000.0
+          },
+          {
+            "name": "Character 9",
+            "gained": {
+              "wood": 3300000.0,
+              "stone": 5399999.999999993
+            },
+            "research": 0,
+            "training": 11,
+            "seconds": 1492.8999999999996,
+            "total": 8699999.999999993
+          },
+          {
+            "name": "Character 1",
+            "gained": {
+              "wood": 1100000.0,
+              "stone": 1100000.0,
+              "gold": 5300000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 1030.9000000000106,
+            "total": 7500000.0
+          },
+          {
+            "name": "Character 7",
+            "gained": {
+              "stone": 4300000.0
+            },
+            "research": 0,
+            "training": 16,
+            "seconds": 1735.5,
+            "total": 4300000.0
+          },
+          {
+            "name": "Character 11",
+            "gained": {
+              "food": 1700000.0,
+              "wood": 1900000.0
+            },
+            "research": 1,
+            "training": 11,
+            "seconds": 929.799999999992,
+            "total": 3600000.0
+          },
+          {
+            "name": "Character 8",
+            "gained": {
+              "food": 100000.0,
+              "wood": 1290000.0,
+              "stone": 400000.0,
+              "gold": 500000.0
+            },
+            "research": 1,
+            "training": 11,
+            "seconds": 890.1000000000004,
+            "total": 2290000.0
+          },
+          {
+            "name": "Character 10",
+            "gained": {
+              "stone": 610000.0
+            },
+            "research": 1,
+            "training": 10,
+            "seconds": 1013.8000000000065,
+            "total": 610000.0
+          }
+        ]
+      },
+      {
+        "day": "2026-11-25",
+        "cycles": 6,
+        "gained": {
+          "food": 113440000.0,
+          "wood": 15080000.0,
+          "stone": 66709999.99999994,
+          "gold": 131400000.0
+        },
+        "research": 3,
+        "training": 99,
+        "seconds": 12920.100000000028,
+        "cycle_seconds": 16834.200000000015,
+        "characters": [
+          {
+            "name": "Character 1",
+            "gained": {
+              "food": 100000000.0,
+              "wood": 1100000.0,
+              "stone": 1100000.0,
+              "gold": 6300000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 902.4999999999873,
+            "total": 108500000.0
+          },
+          {
+            "name": "Character 5",
+            "gained": {
+              "wood": 800000.0,
+              "stone": 700000.0,
+              "gold": 76890000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 729.5,
+            "total": 78390000.0
+          },
+          {
+            "name": "Character 6",
+            "gained": {
+              "food": 80000.0,
+              "wood": 800000.0,
+              "stone": 22799999.99999994,
+              "gold": 5200000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 724.3000000000102,
+            "total": 28879999.99999994
+          },
+          {
+            "name": "Character 4",
+            "gained": {
+              "food": 1100000.0,
+              "wood": 1200000.0,
+              "stone": 24900000.0,
+              "gold": 570000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 742.9999999999909,
+            "total": 27770000.0
+          },
+          {
+            "name": "Character 12",
+            "gained": {
+              "food": 900000.0,
+              "stone": 13400000.0,
+              "gold": 1340000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 792.4000000000087,
+            "total": 15640000.0
+          },
+          {
+            "name": "Character 3",
+            "gained": {
+              "food": 160000.0,
+              "wood": 130000.0,
+              "stone": 100000.0,
+              "gold": 15100000.0
+            },
+            "research": 0,
+            "training": 1,
+            "seconds": 699.300000000012,
+            "total": 15490000.0
+          },
+          {
+            "name": "Character 14",
+            "gained": {
+              "wood": 150000.0,
+              "stone": 1300000.0,
+              "gold": 13000000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 872.3999999999996,
+            "total": 14450000.0
+          },
+          {
+            "name": "Character 13",
+            "gained": {
+              "food": 700000.0,
+              "wood": 70000.0,
+              "gold": 10800000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 901.5000000000036,
+            "total": 11570000.0
+          },
+          {
+            "name": "Character 9",
+            "gained": {
+              "food": 3700000.0,
+              "wood": 3900000.0,
+              "stone": 1700000.0,
+              "gold": 100000.0
+            },
+            "research": 0,
+            "training": 14,
+            "seconds": 1265.8999999999924,
+            "total": 9400000.0
+          },
+          {
+            "name": "Character 7",
+            "gained": {
+              "food": 3400000.0000000075,
+              "wood": 4800000.0
+            },
+            "research": 2,
+            "training": 17,
+            "seconds": 1413.4999999999927,
+            "total": 8200000.000000007
+          },
+          {
+            "name": "Character 11",
+            "gained": {
+              "food": 3000000.0,
+              "wood": 1900000.0
+            },
+            "research": 1,
+            "training": 14,
+            "seconds": 968.3000000000156,
+            "total": 4900000.0
+          },
+          {
+            "name": "Character 2",
+            "gained": {
+              "food": 400000.0,
+              "gold": 1400000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 861.6000000000076,
+            "total": 1800000.0
+          },
+          {
+            "name": "Character 10",
+            "gained": {
+              "stone": 710000.0,
               "gold": 200000.0
             },
             "research": 0,
+            "training": 14,
+            "seconds": 1017.9000000000051,
+            "total": 910000.0
+          },
+          {
+            "name": "Character 8",
+            "gained": {
+              "wood": 230000.0,
+              "gold": 500000.0
+            },
+            "research": 0,
+            "training": 15,
+            "seconds": 1028.0000000000018,
+            "total": 730000.0
+          }
+        ]
+      },
+      {
+        "day": "2026-11-24",
+        "cycles": 7,
+        "gained": {
+          "food": 17340000.0,
+          "wood": 164800000.0,
+          "stone": 68080000.0,
+          "gold": 57660000.0
+        },
+        "research": 2,
+        "training": 65,
+        "seconds": 12677.800000000016,
+        "cycle_seconds": 15845.100000000002,
+        "characters": [
+          {
+            "name": "Character 2",
+            "gained": {
+              "food": 900000.0,
+              "wood": 100000000.0,
+              "stone": 800000.0,
+              "gold": 1400000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 1048.7999999999936,
+            "total": 103100000.0
+          },
+          {
+            "name": "Character 6",
+            "gained": {
+              "food": 90000.0,
+              "wood": 54690000.0,
+              "stone": 20700000.0,
+              "gold": 5400000.0
+            },
+            "research": 0,
+            "training": 4,
+            "seconds": 804.6000000000081,
+            "total": 80880000.0
+          },
+          {
+            "name": "Character 4",
+            "gained": {
+              "food": 1200000.0,
+              "wood": 1200000.0,
+              "stone": 22500000.0,
+              "gold": 610000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 747.7000000000046,
+            "total": 25510000.0
+          },
+          {
+            "name": "Character 14",
+            "gained": {
+              "wood": 230000.0,
+              "stone": 1700000.0,
+              "gold": 16400000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 937.0000000000055,
+            "total": 18330000.0
+          },
+          {
+            "name": "Character 9",
+            "gained": {
+              "food": 11500000.0,
+              "stone": 2400000.0,
+              "wood": 2300000.0
+            },
+            "research": 0,
+            "training": 7,
+            "seconds": 1179.8000000000043,
+            "total": 16200000.0
+          },
+          {
+            "name": "Character 3",
+            "gained": {
+              "food": 150000.0,
+              "wood": 130000.0,
+              "stone": 100000.0,
+              "gold": 15000000.0
+            },
+            "research": 0,
             "training": 2,
-            "seconds": 399.6999999999898,
-            "total": 2020000.0
+            "seconds": 833.1000000000067,
+            "total": 15380000.0
+          },
+          {
+            "name": "Character 12",
+            "gained": {
+              "stone": 11900000.0,
+              "gold": 1450000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 862.3000000000102,
+            "total": 13350000.0
+          },
+          {
+            "name": "Character 13",
+            "gained": {
+              "wood": 90000.0,
+              "gold": 11600000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 1171.599999999994,
+            "total": 11690000.0
+          },
+          {
+            "name": "Character 7",
+            "gained": {
+              "food": 2900000.0,
+              "wood": 3500000.0000000075,
+              "stone": 2700000.0
+            },
+            "research": 2,
+            "training": 8,
+            "seconds": 1098.6999999999928,
+            "total": 9100000.000000007
+          },
+          {
+            "name": "Character 1",
+            "gained": {
+              "wood": 1100000.0,
+              "stone": 1100000.0,
+              "gold": 5100000.0
+            },
+            "research": 0,
+            "training": 4,
+            "seconds": 1169.9999999999952,
+            "total": 7300000.0
+          },
+          {
+            "name": "Character 8",
+            "gained": {
+              "food": 300000.0,
+              "wood": 1460000.0,
+              "stone": 200000.0,
+              "gold": 500000.0
+            },
+            "research": 0,
+            "training": 8,
+            "seconds": 700.1999999999991,
+            "total": 2460000.0
+          },
+          {
+            "name": "Character 11",
+            "gained": {
+              "stone": 2100000.0
+            },
+            "research": 0,
+            "training": 8,
+            "seconds": 773.2000000000016,
+            "total": 2100000.0
+          },
+          {
+            "name": "Character 10",
+            "gained": {
+              "food": 300000.0,
+              "wood": 100000.0,
+              "stone": 1080000.0,
+              "gold": 200000.0
+            },
+            "research": 0,
+            "training": 6,
+            "seconds": 535.5999999999913,
+            "total": 1680000.0
+          },
+          {
+            "name": "Character 5",
+            "gained": {
+              "stone": 800000.0
+            },
+            "research": 0,
+            "training": 3,
+            "seconds": 815.2000000000085,
+            "total": 800000.0
           }
         ]
       },
@@ -208,7 +918,7 @@
         "cycle_seconds": 15158.0,
         "characters": [
           {
-            "name": "Character 9",
+            "name": "Character 1",
             "gained": {
               "food": 100000000.0,
               "wood": 1000000.0,
@@ -221,7 +931,7 @@
             "total": 106900000.0
           },
           {
-            "name": "Character 4",
+            "name": "Character 6",
             "gained": {
               "food": 40000.0,
               "wood": 40000.0,
@@ -234,7 +944,7 @@
             "total": 27480000.0
           },
           {
-            "name": "Character 2",
+            "name": "Character 4",
             "gained": {
               "stone": 24900000.0,
               "gold": 480000.0
@@ -245,7 +955,7 @@
             "total": 25380000.0
           },
           {
-            "name": "Character 1",
+            "name": "Character 3",
             "gained": {
               "stone": 90000.0,
               "gold": 14900000.0
@@ -256,7 +966,7 @@
             "total": 14990000.0
           },
           {
-            "name": "Character 13",
+            "name": "Character 12",
             "gained": {
               "food": 600000.0,
               "stone": 12600000.0,
@@ -268,7 +978,7 @@
             "total": 14460000.0
           },
           {
-            "name": "Character 11",
+            "name": "Character 14",
             "gained": {
               "wood": 140000.0,
               "stone": 1200000.0,
@@ -280,7 +990,7 @@
             "total": 12740000.0
           },
           {
-            "name": "Character 12",
+            "name": "Character 13",
             "gained": {
               "food": 600000.0,
               "wood": 70000.0,
@@ -292,7 +1002,7 @@
             "total": 10970000.0
           },
           {
-            "name": "Character 3",
+            "name": "Character 5",
             "gained": {
               "food": 2280000.0,
               "wood": 900000.0,
@@ -305,7 +1015,7 @@
             "total": 9410000.0
           },
           {
-            "name": "Character 14",
+            "name": "Character 11",
             "gained": {
               "food": 2300000.0,
               "wood": 2600000.0,
@@ -317,7 +1027,7 @@
             "total": 6300000.0
           },
           {
-            "name": "Character 7",
+            "name": "Character 9",
             "gained": {
               "stone": 4500000.0,
               "gold": 200000.0,
@@ -329,7 +1039,7 @@
             "total": 5700000.0
           },
           {
-            "name": "Character 5",
+            "name": "Character 7",
             "gained": {
               "food": 600000.0,
               "wood": 700000.0,
@@ -341,7 +1051,7 @@
             "total": 2800000.0
           },
           {
-            "name": "Character 10",
+            "name": "Character 2",
             "gained": {
               "food": 500000.0,
               "gold": 900000.0
@@ -352,7 +1062,7 @@
             "total": 1400000.0
           },
           {
-            "name": "Character 6",
+            "name": "Character 8",
             "gained": {
               "wood": 800000.0,
               "gold": 400000.0
@@ -363,7 +1073,7 @@
             "total": 1200000.0
           },
           {
-            "name": "Character 8",
+            "name": "Character 10",
             "gained": {
               "stone": 1020000.0,
               "gold": 100000.0
@@ -390,7 +1100,7 @@
         "cycle_seconds": 15709.4,
         "characters": [
           {
-            "name": "Character 4",
+            "name": "Character 6",
             "gained": {
               "food": 70000.0,
               "wood": 80000.0,
@@ -403,7 +1113,7 @@
             "total": 27950000.0
           },
           {
-            "name": "Character 2",
+            "name": "Character 4",
             "gained": {
               "food": 1200000.0,
               "stone": 25200000.0,
@@ -415,7 +1125,7 @@
             "total": 26960000.0
           },
           {
-            "name": "Character 12",
+            "name": "Character 13",
             "gained": {
               "food": 700000.0,
               "wood": 80000.0,
@@ -427,7 +1137,7 @@
             "total": 16080000.0
           },
           {
-            "name": "Character 1",
+            "name": "Character 3",
             "gained": {
               "food": 160000.0,
               "wood": 110000.0,
@@ -440,7 +1150,7 @@
             "total": 15760000.0
           },
           {
-            "name": "Character 13",
+            "name": "Character 12",
             "gained": {
               "food": 800000.0,
               "stone": 12500000.0,
@@ -452,7 +1162,7 @@
             "total": 14550000.0
           },
           {
-            "name": "Character 11",
+            "name": "Character 14",
             "gained": {
               "wood": 180000.0,
               "stone": 1500000.0,
@@ -464,7 +1174,7 @@
             "total": 10680000.0
           },
           {
-            "name": "Character 7",
+            "name": "Character 9",
             "gained": {
               "food": 6700000.0,
               "stone": 3600000.0
@@ -475,7 +1185,7 @@
             "total": 10300000.0
           },
           {
-            "name": "Character 10",
+            "name": "Character 2",
             "gained": {
               "food": 170000.0,
               "stone": 1300000.0,
@@ -487,7 +1197,7 @@
             "total": 6970000.0
           },
           {
-            "name": "Character 9",
+            "name": "Character 1",
             "gained": {
               "wood": 1200000.0,
               "stone": 1200000.0,
@@ -499,7 +1209,7 @@
             "total": 6800000.0
           },
           {
-            "name": "Character 14",
+            "name": "Character 11",
             "gained": {
               "food": 299999.99999999814,
               "wood": 2600000.0,
@@ -512,7 +1222,7 @@
             "total": 5479999.999999998
           },
           {
-            "name": "Character 3",
+            "name": "Character 5",
             "gained": {
               "food": 2970000.0,
               "stone": 800000.0,
@@ -524,7 +1234,7 @@
             "total": 4280000.0
           },
           {
-            "name": "Character 5",
+            "name": "Character 7",
             "gained": {
               "food": 1300000.0,
               "wood": 1099999.9999999925,
@@ -536,7 +1246,7 @@
             "total": 3999999.9999999925
           },
           {
-            "name": "Character 6",
+            "name": "Character 8",
             "gained": {
               "food": 100000.0,
               "wood": 1310000.0,
@@ -548,7 +1258,7 @@
             "total": 1510000.0
           },
           {
-            "name": "Character 8",
+            "name": "Character 10",
             "gained": {
               "stone": 930000.0
             },
@@ -574,7 +1284,7 @@
         "cycle_seconds": 15960.900000000003,
         "characters": [
           {
-            "name": "Character 4",
+            "name": "Character 6",
             "gained": {
               "food": 50000.0,
               "wood": 50000.0,
@@ -587,7 +1297,7 @@
             "total": 89600000.0
           },
           {
-            "name": "Character 2",
+            "name": "Character 4",
             "gained": {
               "food": 600000.0,
               "wood": 9040000.000000002,
@@ -600,7 +1310,7 @@
             "total": 40660000.0
           },
           {
-            "name": "Character 1",
+            "name": "Character 3",
             "gained": {
               "food": 140000.0,
               "wood": 120000.0,
@@ -613,7 +1323,7 @@
             "total": 13760000.0
           },
           {
-            "name": "Character 7",
+            "name": "Character 9",
             "gained": {
               "food": 6300000.0,
               "gold": 1400000.0
@@ -624,7 +1334,7 @@
             "total": 7700000.0
           },
           {
-            "name": "Character 3",
+            "name": "Character 5",
             "gained": {
               "food": 3640000.0,
               "wood": 700000.0,
@@ -637,7 +1347,7 @@
             "total": 5260000.0
           },
           {
-            "name": "Character 5",
+            "name": "Character 7",
             "gained": {
               "food": 1700000.0000000075,
               "wood": 1500000.0000000075,
@@ -649,7 +1359,7 @@
             "total": 4400000.000000015
           },
           {
-            "name": "Character 9",
+            "name": "Character 1",
             "gained": {
               "wood": 1100000.0,
               "stone": 1100000.0000000075,
@@ -661,7 +1371,7 @@
             "total": 3500000.0000000075
           },
           {
-            "name": "Character 13",
+            "name": "Character 12",
             "gained": {
               "food": 700000.0,
               "stone": 800000.0,
@@ -673,7 +1383,7 @@
             "total": 2740000.0
           },
           {
-            "name": "Character 10",
+            "name": "Character 2",
             "gained": {
               "food": 140000.0,
               "stone": 1200000.0,
@@ -685,7 +1395,7 @@
             "total": 2540000.0
           },
           {
-            "name": "Character 12",
+            "name": "Character 13",
             "gained": {
               "food": 700000.0,
               "wood": 80000.0,
@@ -697,7 +1407,7 @@
             "total": 1780000.0
           },
           {
-            "name": "Character 11",
+            "name": "Character 14",
             "gained": {
               "wood": 160000.0,
               "stone": 300000.0,
@@ -709,7 +1419,7 @@
             "total": 1760000.000000015
           },
           {
-            "name": "Character 6",
+            "name": "Character 8",
             "gained": {
               "wood": 1180000.0
             },
@@ -719,7 +1429,7 @@
             "total": 1180000.0
           },
           {
-            "name": "Character 8",
+            "name": "Character 10",
             "gained": {
               "stone": 500000.0,
               "gold": 200000.0
@@ -730,7 +1440,7 @@
             "total": 700000.0
           },
           {
-            "name": "Character 14",
+            "name": "Character 11",
             "gained": {
               "gold": 340000.0
             },
@@ -756,7 +1466,7 @@
         "cycle_seconds": 17288.100000000002,
         "characters": [
           {
-            "name": "Character 11",
+            "name": "Character 14",
             "gained": {
               "food": 100000000.0,
               "wood": 129999.99999999814,
@@ -768,7 +1478,7 @@
             "total": 101230000.0
           },
           {
-            "name": "Character 2",
+            "name": "Character 4",
             "gained": {
               "food": 1400000.0,
               "wood": 6840000.0,
@@ -781,7 +1491,7 @@
             "total": 39500000.0
           },
           {
-            "name": "Character 4",
+            "name": "Character 6",
             "gained": {
               "food": 80000.0,
               "wood": 90000.0,
@@ -794,7 +1504,7 @@
             "total": 38340000.0
           },
           {
-            "name": "Character 1",
+            "name": "Character 3",
             "gained": {
               "food": 60000.0,
               "wood": 100000.0,
@@ -807,7 +1517,7 @@
             "total": 14270000.0
           },
           {
-            "name": "Character 10",
+            "name": "Character 2",
             "gained": {
               "food": 130000.0,
               "wood": 10000000.0,
@@ -820,7 +1530,7 @@
             "total": 12630000.0
           },
           {
-            "name": "Character 14",
+            "name": "Character 11",
             "gained": {
               "food": 1599999.9999999981,
               "wood": 2600000.0,
@@ -833,7 +1543,7 @@
             "total": 6809999.999999998
           },
           {
-            "name": "Character 7",
+            "name": "Character 9",
             "gained": {
               "food": 1000000.0,
               "wood": 800000.0,
@@ -845,7 +1555,7 @@
             "total": 6600000.0
           },
           {
-            "name": "Character 3",
+            "name": "Character 5",
             "gained": {
               "food": 3880000.0,
               "wood": 900000.0,
@@ -858,7 +1568,7 @@
             "total": 5950000.0
           },
           {
-            "name": "Character 5",
+            "name": "Character 7",
             "gained": {
               "wood": 2900000.0,
               "stone": 2600000.0
@@ -869,7 +1579,7 @@
             "total": 5500000.0
           },
           {
-            "name": "Character 13",
+            "name": "Character 12",
             "gained": {
               "food": 700000.0,
               "stone": 900000.0,
@@ -881,7 +1591,7 @@
             "total": 3130000.0
           },
           {
-            "name": "Character 9",
+            "name": "Character 1",
             "gained": {
               "wood": 600000.0,
               "stone": 1200000.0,
@@ -893,7 +1603,7 @@
             "total": 3100000.0
           },
           {
-            "name": "Character 12",
+            "name": "Character 13",
             "gained": {
               "food": 700000.0,
               "wood": 80000.0,
@@ -905,7 +1615,7 @@
             "total": 1880000.0
           },
           {
-            "name": "Character 6",
+            "name": "Character 8",
             "gained": {
               "wood": 1050000.0,
               "gold": 200000.0
@@ -916,7 +1626,7 @@
             "total": 1250000.0
           },
           {
-            "name": "Character 8",
+            "name": "Character 10",
             "gained": {
               "stone": 750000.0,
               "gold": 199999.99999999627
@@ -937,13 +1647,13 @@
           "stone": 166840000.0,
           "gold": 27550000.000000007
         },
-        "research": 6,
-        "training": 37,
-        "seconds": 13554.19999999998,
-        "cycle_seconds": 17997.000000000004,
+        "research": 3,
+        "training": 25,
+        "seconds": 8727.299999999987,
+        "cycle_seconds": 11816.399999999998,
         "characters": [
           {
-            "name": "Character 12",
+            "name": "Character 13",
             "gained": {
               "food": 700000.0,
               "wood": 80000.0,
@@ -951,12 +1661,12 @@
               "gold": 1000000.0
             },
             "research": 0,
-            "training": 3,
-            "seconds": 671.9000000000074,
+            "training": 2,
+            "seconds": 379.30000000000155,
             "total": 101780000.0
           },
           {
-            "name": "Character 4",
+            "name": "Character 6",
             "gained": {
               "food": 80000.0,
               "wood": 80000.0,
@@ -964,12 +1674,12 @@
               "gold": 5740000.0
             },
             "research": 0,
-            "training": 3,
-            "seconds": 764.9999999999941,
+            "training": 2,
+            "seconds": 457.19999999999845,
             "total": 34400000.0
           },
           {
-            "name": "Character 2",
+            "name": "Character 4",
             "gained": {
               "food": 1100000.0,
               "wood": 30000.0,
@@ -977,12 +1687,12 @@
               "gold": 160000.0
             },
             "research": 0,
-            "training": 3,
-            "seconds": 763.8000000000015,
+            "training": 2,
+            "seconds": 456.200000000003,
             "total": 31890000.0
           },
           {
-            "name": "Character 1",
+            "name": "Character 3",
             "gained": {
               "food": 150000.0,
               "wood": 120000.0,
@@ -991,22 +1701,22 @@
             },
             "research": 0,
             "training": 2,
-            "seconds": 707.6999999999971,
+            "seconds": 407.1999999999971,
             "total": 14770000.0
           },
           {
-            "name": "Character 7",
+            "name": "Character 9",
             "gained": {
               "food": 600000.0,
               "wood": 10700000.0
             },
-            "research": 2,
-            "training": 2,
-            "seconds": 1596.5999999999935,
+            "research": 1,
+            "training": 0,
+            "seconds": 1005.7999999999979,
             "total": 11300000.0
           },
           {
-            "name": "Character 3",
+            "name": "Character 5",
             "gained": {
               "food": 3790000.0,
               "wood": 400000.0,
@@ -1015,829 +1725,97 @@
             },
             "research": 0,
             "training": 2,
-            "seconds": 735.4999999999991,
+            "seconds": 449.39999999999327,
             "total": 5210000.0
           },
           {
-            "name": "Character 9",
+            "name": "Character 1",
             "gained": {
               "wood": 1300000.0,
               "stone": 1400000.0,
               "gold": 1700000.0000000075
             },
             "research": 0,
-            "training": 3,
-            "seconds": 722.2000000000057,
+            "training": 2,
+            "seconds": 421.9000000000028,
             "total": 4400000.000000007
           },
           {
-            "name": "Character 5",
+            "name": "Character 7",
             "gained": {
               "wood": 1800000.0,
               "stone": 1500000.0
             },
-            "research": 1,
+            "research": 0,
             "training": 1,
-            "seconds": 1603.5000000000014,
+            "seconds": 1168.3000000000043,
             "total": 3300000.0
           },
           {
-            "name": "Character 13",
+            "name": "Character 12",
             "gained": {
               "food": 900000.0,
               "stone": 800000.0,
               "gold": 1530000.0
             },
             "research": 0,
-            "training": 3,
-            "seconds": 636.7999999999956,
+            "training": 2,
+            "seconds": 353.09999999999854,
             "total": 3230000.0
           },
           {
-            "name": "Character 11",
+            "name": "Character 14",
             "gained": {
               "wood": 140000.0,
               "stone": 1200000.0,
               "gold": 1400000.0
             },
             "research": 0,
-            "training": 3,
-            "seconds": 829.1000000000013,
+            "training": 2,
+            "seconds": 479.6000000000013,
             "total": 2740000.0
           },
           {
-            "name": "Character 10",
+            "name": "Character 2",
             "gained": {
               "stone": 1099999.9999999925,
               "gold": 1300000.0
             },
             "research": 0,
-            "training": 2,
-            "seconds": 714.0,
+            "training": 1,
+            "seconds": 439.5,
             "total": 2399999.9999999925
           },
           {
-            "name": "Character 6",
+            "name": "Character 8",
             "gained": {
               "wood": 1010000.0
             },
             "research": 1,
-            "training": 5,
-            "seconds": 902.6999999999912,
+            "training": 4,
+            "seconds": 591.299999999997,
             "total": 1010000.0
           },
           {
-            "name": "Character 8",
+            "name": "Character 10",
             "gained": {
               "stone": 740000.0,
               "gold": 200000.0
             },
-            "research": 1,
+            "research": 0,
             "training": 1,
-            "seconds": 1792.3999999999905,
+            "seconds": 1235.099999999995,
             "total": 940000.0
           },
           {
-            "name": "Character 14",
+            "name": "Character 11",
             "gained": {
               "food": 199999.99999999814
             },
             "research": 1,
-            "training": 4,
-            "seconds": 1113.0000000000027,
+            "training": 2,
+            "seconds": 883.3999999999969,
             "total": 199999.99999999814
-          }
-        ]
-      },
-      {
-        "day": "2026-11-18",
-        "cycles": 6,
-        "gained": {
-          "food": 110580000.0,
-          "wood": 16650000.0,
-          "stone": 81260000.0,
-          "gold": 28739999.999999993
-        },
-        "research": 4,
-        "training": 46,
-        "seconds": 14369.799999999992,
-        "cycle_seconds": 18019.5,
-        "characters": [
-          {
-            "name": "Character 11",
-            "gained": {
-              "food": 100000000.0,
-              "wood": 140000.0,
-              "stone": 1200000.0,
-              "gold": 1400000.0
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 797.4999999999973,
-            "total": 102740000.0
-          },
-          {
-            "name": "Character 2",
-            "gained": {
-              "food": 500000.0,
-              "wood": 100000.0,
-              "stone": 33400000.0,
-              "gold": 140000.0
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 753.9999999999964,
-            "total": 34140000.0
-          },
-          {
-            "name": "Character 4",
-            "gained": {
-              "food": 80000.0,
-              "wood": 80000.0,
-              "stone": 29400000.0,
-              "gold": 3330000.0
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 775.1000000000045,
-            "total": 32890000.0
-          },
-          {
-            "name": "Character 1",
-            "gained": {
-              "food": 140000.0,
-              "wood": 120000.0,
-              "stone": 100000.0,
-              "gold": 15800000.0
-            },
-            "research": 0,
-            "training": 1,
-            "seconds": 799.1000000000008,
-            "total": 16160000.0
-          },
-          {
-            "name": "Character 10",
-            "gained": {
-              "food": 139999.99999999907,
-              "wood": 10000000.0,
-              "stone": 1100000.0,
-              "gold": 1500000.0
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 741.4999999999986,
-            "total": 12740000.0
-          },
-          {
-            "name": "Character 6",
-            "gained": {
-              "food": 300000.0,
-              "wood": 1220000.0,
-              "stone": 9300000.0,
-              "gold": 200000.0
-            },
-            "research": 1,
-            "training": 4,
-            "seconds": 1307.2999999999897,
-            "total": 11020000.0
-          },
-          {
-            "name": "Character 5",
-            "gained": {
-              "food": 3000000.0,
-              "wood": 2900000.0
-            },
-            "research": 1,
-            "training": 2,
-            "seconds": 2179.999999999995,
-            "total": 5900000.0
-          },
-          {
-            "name": "Character 7",
-            "gained": {
-              "wood": 800000.0,
-              "stone": 3300000.0,
-              "gold": 1700000.0
-            },
-            "research": 1,
-            "training": 5,
-            "seconds": 1325.6000000000067,
-            "total": 5800000.0
-          },
-          {
-            "name": "Character 3",
-            "gained": {
-              "food": 3920000.0,
-              "wood": 100000.0,
-              "stone": 800000.0,
-              "gold": 140000.0
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 798.9999999999977,
-            "total": 4960000.0
-          },
-          {
-            "name": "Character 9",
-            "gained": {
-              "wood": 1100000.0,
-              "stone": 1100000.0,
-              "gold": 1500000.0
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 790.8000000000129,
-            "total": 3700000.0
-          },
-          {
-            "name": "Character 13",
-            "gained": {
-              "food": 900000.0,
-              "stone": 900000.0,
-              "gold": 1380000.0
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 716.2000000000016,
-            "total": 3180000.0
-          },
-          {
-            "name": "Character 12",
-            "gained": {
-              "food": 800000.0,
-              "wood": 90000.0,
-              "gold": 1300000.0
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 683.7999999999993,
-            "total": 2190000.0
-          },
-          {
-            "name": "Character 14",
-            "gained": {
-              "food": 800000.0,
-              "gold": 250000.0
-            },
-            "research": 0,
-            "training": 6,
-            "seconds": 933.5,
-            "total": 1050000.0
-          },
-          {
-            "name": "Character 8",
-            "gained": {
-              "stone": 660000.0,
-              "gold": 99999.99999999255
-            },
-            "research": 1,
-            "training": 4,
-            "seconds": 1766.3999999999915,
-            "total": 759999.9999999925
-          }
-        ]
-      },
-      {
-        "day": "2026-11-17",
-        "cycles": 5,
-        "gained": {
-          "food": 7380000.0,
-          "wood": 3880000.0,
-          "stone": 160400000.0,
-          "gold": 18670000.000000007
-        },
-        "research": 4,
-        "training": 38,
-        "seconds": 10773.400000000034,
-        "cycle_seconds": 11013.200000000008,
-        "characters": [
-          {
-            "name": "Character 12",
-            "gained": {
-              "food": 700000.0,
-              "wood": 80000.0,
-              "stone": 100000000.0,
-              "gold": 1200000.0
-            },
-            "research": 0,
-            "training": 1,
-            "seconds": 550.4000000000001,
-            "total": 101980000.0
-          },
-          {
-            "name": "Character 2",
-            "gained": {
-              "stone": 25900000.0,
-              "gold": 150000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 624.8999999999957,
-            "total": 26050000.0
-          },
-          {
-            "name": "Character 4",
-            "gained": {
-              "food": 70000.0,
-              "wood": 70000.0,
-              "stone": 24000000.0,
-              "gold": 120000.00000000093
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 555.1000000000055,
-            "total": 24260000.0
-          },
-          {
-            "name": "Character 1",
-            "gained": {
-              "stone": 90000.0,
-              "gold": 11900000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 598.6000000000043,
-            "total": 11990000.0
-          },
-          {
-            "name": "Character 14",
-            "gained": {
-              "food": 2100000.0,
-              "stone": 2800000.0,
-              "gold": 40000.0
-            },
-            "research": 0,
-            "training": 5,
-            "seconds": 582.200000000008,
-            "total": 4940000.0
-          },
-          {
-            "name": "Character 3",
-            "gained": {
-              "food": 3110000.0,
-              "wood": 700000.0,
-              "stone": 700000.0,
-              "gold": 120000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 547.399999999992,
-            "total": 4630000.0
-          },
-          {
-            "name": "Character 5",
-            "gained": {
-              "wood": 700000.0,
-              "stone": 2800000.0
-            },
-            "research": 0,
-            "training": 4,
-            "seconds": 1388.5,
-            "total": 3500000.0
-          },
-          {
-            "name": "Character 9",
-            "gained": {
-              "stone": 1200000.0,
-              "gold": 1600000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 593.2000000000047,
-            "total": 2800000.0
-          },
-          {
-            "name": "Character 7",
-            "gained": {
-              "food": 700000.0,
-              "wood": 1600000.0
-            },
-            "research": 1,
-            "training": 4,
-            "seconds": 727.9000000000087,
-            "total": 2300000.0
-          },
-          {
-            "name": "Character 10",
-            "gained": {
-              "stone": 1000000.0,
-              "gold": 1200000.0000000075
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 596.3000000000054,
-            "total": 2200000.0000000075
-          },
-          {
-            "name": "Character 11",
-            "gained": {
-              "stone": 500000.0,
-              "gold": 1600000.0
-            },
-            "research": 0,
-            "training": 1,
-            "seconds": 589.3000000000065,
-            "total": 2100000.0
-          },
-          {
-            "name": "Character 13",
-            "gained": {
-              "food": 700000.0,
-              "stone": 700000.0,
-              "gold": 340000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 557.8000000000006,
-            "total": 1740000.0
-          },
-          {
-            "name": "Character 6",
-            "gained": {
-              "wood": 730000.0,
-              "gold": 400000.0
-            },
-            "research": 2,
-            "training": 3,
-            "seconds": 1490.2000000000025,
-            "total": 1130000.0
-          },
-          {
-            "name": "Character 8",
-            "gained": {
-              "stone": 710000.0
-            },
-            "research": 1,
-            "training": 4,
-            "seconds": 1371.6000000000004,
-            "total": 710000.0
-          }
-        ]
-      },
-      {
-        "day": "2026-11-16",
-        "cycles": 6,
-        "gained": {
-          "food": 53509999.99999999,
-          "wood": 111430000.0,
-          "stone": 56070000.0,
-          "gold": 18450000.0
-        },
-        "research": 6,
-        "training": 48,
-        "seconds": 9659.80000000001,
-        "cycle_seconds": 9365.600000000002,
-        "characters": [
-          {
-            "name": "Character 13",
-            "gained": {
-              "food": 9100000.0,
-              "wood": 100000000.0,
-              "stone": 1000000.0,
-              "gold": 160000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 748.4000000000037,
-            "total": 110260000.0
-          },
-          {
-            "name": "Character 9",
-            "gained": {
-              "food": 32700000.0,
-              "stone": 1300000.0,
-              "gold": 1500000.0
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 536.3,
-            "total": 35500000.0
-          },
-          {
-            "name": "Character 2",
-            "gained": {
-              "food": 1200000.0,
-              "wood": 120000.0,
-              "stone": 24700000.0,
-              "gold": 130000.0
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 491.60000000000946,
-            "total": 26150000.0
-          },
-          {
-            "name": "Character 4",
-            "gained": {
-              "food": 10000.0,
-              "wood": 20000.0,
-              "stone": 22500000.0,
-              "gold": 90000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 524.5000000000007,
-            "total": 22620000.0
-          },
-          {
-            "name": "Character 1",
-            "gained": {
-              "food": 110000.0,
-              "stone": 100000.0,
-              "gold": 10800000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 535.6999999999978,
-            "total": 11010000.0
-          },
-          {
-            "name": "Character 7",
-            "gained": {
-              "food": 3199999.9999999925,
-              "wood": 3299999.9999999925,
-              "stone": 2700000.0
-            },
-            "research": 2,
-            "training": 7,
-            "seconds": 1006.5999999999979,
-            "total": 9199999.999999985
-          },
-          {
-            "name": "Character 5",
-            "gained": {
-              "food": 2800000.0,
-              "wood": 2700000.0,
-              "stone": 100000.0,
-              "gold": 1300000.0
-            },
-            "research": 0,
-            "training": 7,
-            "seconds": 981.5,
-            "total": 6900000.0
-          },
-          {
-            "name": "Character 3",
-            "gained": {
-              "food": 3190000.0,
-              "wood": 800000.0,
-              "stone": 800000.0,
-              "gold": 170000.0
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 517.2000000000007,
-            "total": 4960000.0
-          },
-          {
-            "name": "Character 11",
-            "gained": {
-              "wood": 190000.0,
-              "stone": 1500000.0,
-              "gold": 1700000.0
-            },
-            "research": 0,
-            "training": 3,
-            "seconds": 497.10000000000355,
-            "total": 3390000.0
-          },
-          {
-            "name": "Character 10",
-            "gained": {
-              "food": 100000.0,
-              "wood": 1130000.0,
-              "stone": 700000.0,
-              "gold": 900000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 434.5,
-            "total": 2830000.0
-          },
-          {
-            "name": "Character 12",
-            "gained": {
-              "food": 1000000.0,
-              "wood": 120000.0,
-              "gold": 1200000.0
-            },
-            "research": 0,
-            "training": 0,
-            "seconds": 504.10000000000355,
-            "total": 2320000.0
-          },
-          {
-            "name": "Character 6",
-            "gained": {
-              "food": 100000.0,
-              "wood": 1250000.0,
-              "gold": 500000.0
-            },
-            "research": 1,
-            "training": 2,
-            "seconds": 889.0999999999971,
-            "total": 1850000.0
-          },
-          {
-            "name": "Character 14",
-            "gained": {
-              "wood": 1800000.0
-            },
-            "research": 2,
-            "training": 8,
-            "seconds": 1058.1000000000022,
-            "total": 1800000.0
-          },
-          {
-            "name": "Character 8",
-            "gained": {
-              "stone": 670000.0
-            },
-            "research": 1,
-            "training": 4,
-            "seconds": 935.0999999999927,
-            "total": 670000.0
-          }
-        ]
-      },
-      {
-        "day": "2026-11-15",
-        "cycles": 6,
-        "gained": {
-          "food": 60460000.0,
-          "wood": 13829999.999999993,
-          "stone": 75380000.00000006,
-          "gold": 26580000.0
-        },
-        "research": 2,
-        "training": 57,
-        "seconds": 6933.600000000003,
-        "cycle_seconds": 9516.599999999999,
-        "characters": [
-          {
-            "name": "Character 9",
-            "gained": {
-              "food": 44000000.0,
-              "wood": 1100000.0,
-              "stone": 1200000.0,
-              "gold": 1500000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 320.1999999999998,
-            "total": 47800000.0
-          },
-          {
-            "name": "Character 2",
-            "gained": {
-              "food": 600000.0,
-              "wood": 50000.0,
-              "stone": 33600000.00000006,
-              "gold": 140000.0
-            },
-            "research": 0,
-            "training": 1,
-            "seconds": 355.09999999999764,
-            "total": 34390000.00000006
-          },
-          {
-            "name": "Character 4",
-            "gained": {
-              "food": 90000.0,
-              "wood": 90000.0,
-              "stone": 31800000.0,
-              "gold": 150000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 339.4999999999977,
-            "total": 32130000.0
-          },
-          {
-            "name": "Character 1",
-            "gained": {
-              "food": 90000.0,
-              "wood": 100000.0,
-              "stone": 110000.0,
-              "gold": 16000000.0
-            },
-            "research": 0,
-            "training": 1,
-            "seconds": 366.4999999999977,
-            "total": 16300000.0
-          },
-          {
-            "name": "Character 13",
-            "gained": {
-              "food": 9700000.0,
-              "gold": 500000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 362.70000000000437,
-            "total": 10200000.0
-          },
-          {
-            "name": "Character 7",
-            "gained": {
-              "wood": 3699999.9999999925,
-              "stone": 3200000.0,
-              "gold": 1700000.0
-            },
-            "research": 0,
-            "training": 7,
-            "seconds": 540.4000000000015,
-            "total": 8599999.999999993
-          },
-          {
-            "name": "Character 10",
-            "gained": {
-              "food": 180000.0,
-              "wood": 4510000.0,
-              "stone": 1300000.0,
-              "gold": 1900000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 342.1000000000031,
-            "total": 7890000.0
-          },
-          {
-            "name": "Character 3",
-            "gained": {
-              "food": 3300000.0,
-              "wood": 900000.0,
-              "stone": 900000.0,
-              "gold": 420000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 342.40000000000146,
-            "total": 5520000.0
-          },
-          {
-            "name": "Character 5",
-            "gained": {
-              "food": 2500000.0,
-              "wood": 2300000.0
-            },
-            "research": 0,
-            "training": 12,
-            "seconds": 591.9999999999968,
-            "total": 4800000.0
-          },
-          {
-            "name": "Character 11",
-            "gained": {
-              "gold": 2800000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 351.80000000000064,
-            "total": 2800000.0
-          },
-          {
-            "name": "Character 14",
-            "gained": {
-              "stone": 2200000.0,
-              "gold": 170000.0
-            },
-            "research": 0,
-            "training": 12,
-            "seconds": 402.6999999999971,
-            "total": 2370000.0
-          },
-          {
-            "name": "Character 6",
-            "gained": {
-              "wood": 1080000.0,
-              "stone": 100000.0,
-              "gold": 100000.0
-            },
-            "research": 1,
-            "training": 5,
-            "seconds": 1317.800000000002,
-            "total": 1280000.0
-          },
-          {
-            "name": "Character 12",
-            "gained": {
-              "gold": 1200000.0
-            },
-            "research": 0,
-            "training": 0,
-            "seconds": 343.8000000000038,
-            "total": 1200000.0
-          },
-          {
-            "name": "Character 8",
-            "gained": {
-              "stone": 970000.0000000019
-            },
-            "research": 1,
-            "training": 7,
-            "seconds": 956.5999999999995,
-            "total": 970000.0000000019
           }
         ]
       }

@@ -7,6 +7,7 @@ import { createStore, pcExpected } from "./store.js";
 import { coerce, fieldFor } from "./fields.js";
 import { EXPIRED_KEYS, SESSION_DAYS, leaveKeys, mayCheck, mayPoll, mayReload, safely, sessionOver } from "./shell.js";
 import { movePill, patch, settle, startWeather } from "./motion.js";
+import { setZone } from "./format.js";
 import * as home from "./pages/home.js";
 import * as summary from "./pages/summary.js";
 import * as tasks from "./pages/tasks.js";
@@ -94,6 +95,9 @@ function draw({ whole = false } = {}) {
   const focused = document.activeElement && document.activeElement.id;
   document.body.classList.toggle("connecting", name === "connect");
   view.connected = Boolean(store);
+  // Every page's times in UTC and the user's zone (contract 12).
+  setZone(store && store.state.files.status && store.state.files.status.data
+    && store.state.files.status.data.zone);
   const html = safely(() =>
     (name === "connect" ? connect.render(store, view, now()) : PAGES[name].render(store, view, now())));
   if (entering || whole) page.innerHTML = html;

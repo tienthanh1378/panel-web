@@ -250,6 +250,7 @@ h3.feature { animation-delay: 3.1s; }
 .next-k .dot { width: 8px; height: 8px; }
 .next-v { font-size: 20px; font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; min-width: 0; overflow-wrap: anywhere; }
 .next-day { font-size: 12px; font-weight: 600; color: var(--header-soft); }
+.next-zone { font-size: 13px; font-weight: 600; color: var(--header-soft); white-space: nowrap; }
 .next-sub { font-size: 12px; color: var(--header-soft); }
 .top > .next { margin-top: 10px; }
 

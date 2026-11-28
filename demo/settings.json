@@ -1,17 +1,13 @@
 {
-  "contract": 11,
-  "at": 1795535696.3318775,
+  "contract": 12,
+  "at": 1795877170.9480495,
   "data": {
     "settings": {
-      "characters": "all",
+      "characters": "chosen",
       "chosen_characters": [
         [
-          "Character 9",
-          true
-        ],
-        [
-          "Character 10",
-          true
+          "Character 15",
+          false
         ],
         [
           "Character 1",
@@ -46,11 +42,15 @@
           true
         ],
         [
-          "Character 11",
-          false
+          "Character 9",
+          true
         ],
         [
-          "Character 12",
+          "Character 10",
+          true
+        ],
+        [
+          "Character 14",
           true
         ],
         [
@@ -58,7 +58,11 @@
           true
         ],
         [
-          "Character 14",
+          "Character 12",
+          true
+        ],
+        [
+          "Character 11",
           true
         ]
       ],
@@ -76,6 +80,7 @@
       "run_games": "both",
       "launch_game": true,
       "close_game": true,
+      "time_zone": "auto",
       "report_zone": "utc",
       "keep_days": 10,
       "always_admin": true,
@@ -255,7 +260,7 @@
           },
           "blacksmith": {
             "produce": true,
-            "material": "bone"
+            "material": "highest"
           },
           "expedition": {
             "buy_statue": true,
@@ -266,17 +271,17 @@
           },
           "farm_alliance_gold": {
             "march": 1,
-            "rebuild": false
+            "rebuild": true
           },
           "fortress": {
             "march": 7,
             "r4": true,
+            "r4_cycle": true,
             "r4_at_a": true,
             "r4_at_a_h": 0,
-            "r4_at_b": true,
+            "r4_at_b": false,
             "r4_at_b_h": 12,
-            "r4_cycle": true,
-            "r4_hold": false,
+            "r4_hold": true,
             "r4_hold_from": 14
           },
           "farm": {
@@ -442,7 +447,7 @@
           },
           "blacksmith": {
             "produce": true,
-            "material": "bone"
+            "material": "highest"
           },
           "expedition": {
             "buy_statue": true,
@@ -458,11 +463,11 @@
           "fortress": {
             "march": 7,
             "r4": false,
+            "r4_cycle": true,
             "r4_at_a": false,
             "r4_at_a_h": 0,
             "r4_at_b": false,
             "r4_at_b_h": 12,
-            "r4_cycle": true,
             "r4_hold": false,
             "r4_hold_from": 14
           },
@@ -505,13 +510,13 @@
       }
     },
     "farm_resources": {
-      "id:1000011": "gold",
       "id:1000012": "gold",
-      "id:1000013": "gold"
+      "id:1000013": "gold",
+      "id:1000014": "gold"
     },
     "rally": {
       "on": true,
-      "character": "Character 11"
+      "character": "Character 14"
     }
   }
 }

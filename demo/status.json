@@ -1,16 +1,21 @@
 {
-  "contract": 11,
-  "at": 1795535696.3318775,
+  "contract": 12,
+  "at": 1795877170.9480495,
   "data": {
-    "state": "waiting",
-    "line": "Waiting - next cycle at 09:43",
+    "state": "running",
+    "line": "Running",
     "running": true,
-    "cycle": 6,
-    "next_cycle_at": 1795542205.3976934,
+    "cycle": 4,
+    "next_cycle_at": null,
     "asleep_until": null,
     "panel": {
       "version": "example",
       "elevated": true
+    },
+    "zone": {
+      "abbr": "PST",
+      "offset": -480,
+      "name": null
     }
   }
 }

@@ -10,7 +10,7 @@
 // Home and its switch (`set_rally`). 9 and 10 added to `live` only (the day's
 // counts; the R4 sweeps and when the rally switches itself off).
 export const CONTRACT = 2;
-export const CONTRACTS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+export const CONTRACTS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 export const KINDS = ["set_setting", "set_often", "set_tick", "set_option", "set_same_as_high",
   "set_farm_resource", "set_separate", "reload_characters", "set_rally"];
 

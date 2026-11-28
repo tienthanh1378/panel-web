@@ -1,6 +1,6 @@
 {
-  "contract": 11,
-  "at": 1795535696.3318775,
+  "contract": 12,
+  "at": 1795877170.9480495,
   "data": {
     "sections": [
       {
@@ -672,7 +672,7 @@
             "heading": "R4",
             "default": false,
             "depends_on": "",
-            "help": "When the marker is there but the lode is not, put a new one up: Alliance > Territory > Alliance Resource Center > Alliance Mother Lode, placed by the marker on the nearest clear ground, and the march picked above sent to build it. It costs the alliance 375K gold, and only an R4 account is offered the BUILD at all. A new lode is set to take at most 100,000 per troop, so one march cannot fill it alone.",
+            "help": "When the marker is there but the lode is not, put a new one up: Alliance > Territory > Alliance Resource Center > Alliance Mother Lode, placed by the marker on the nearest clear ground, and the march picked above sent to build it. It costs the alliance 375K gold, and only an R4 account is offered the BUILD at all, so only a character Build 1 troop's R4 option found with the R4 flag tries; the others skip it. A new lode is set to take at most 100,000 per troop, so one march cannot fill it alone.",
             "editable": true
           }
         ]
@@ -708,6 +708,16 @@
             "default": false,
             "depends_on": "",
             "help": "Only acts on an account whose fortress popup shows the purple R4 flag. Reads every member's Individual Credit in the BUILD list and returns the troops at exactly 20,000 - nobody else's. The switches below say when: with each cycle, at set UTC hours, or after a hold. Troops still under 20,000 wait for the next time.",
+            "editable": true
+          },
+          {
+            "type": "flag",
+            "id": "r4_cycle",
+            "label": "R4: return every cycle",
+            "heading": "R4",
+            "default": true,
+            "depends_on": "r4",
+            "help": "Each cycle returns the troops at 20,000, as it always has. Off: cycles leave them alone and only the extra returns (and the hold's, at 0 UTC) do it.",
             "editable": true
           },
           {
@@ -756,16 +766,6 @@
             "default": 12,
             "depends_on": "r4_at_b",
             "help": "The UTC hour of the second extra return.",
-            "editable": true
-          },
-          {
-            "type": "flag",
-            "id": "r4_cycle",
-            "label": "R4: return every cycle",
-            "heading": "R4",
-            "default": true,
-            "depends_on": "r4",
-            "help": "Each cycle returns the troops at 20,000, as it always has. Off: cycles leave them alone and only the extra returns (and the hold's, at 0 UTC) do it.",
             "editable": true
           },
           {
@@ -952,8 +952,7 @@
       {
         "type": "priority",
         "items": [
-          "Character 9",
-          "Character 10",
+          "Character 15",
           "Character 1",
           "Character 2",
           "Character 3",
@@ -962,10 +961,12 @@
           "Character 6",
           "Character 7",
           "Character 8",
-          "Character 11",
-          "Character 12",
+          "Character 9",
+          "Character 10",
+          "Character 14",
           "Character 13",
-          "Character 14"
+          "Character 12",
+          "Character 11"
         ],
         "ordered": false,
         "when": {
@@ -977,11 +978,7 @@
         "heading": "Characters",
         "default": [
           [
-            "Character 9",
-            false
-          ],
-          [
-            "Character 10",
+            "Character 15",
             false
           ],
           [
@@ -1017,11 +1014,15 @@
             false
           ],
           [
-            "Character 11",
+            "Character 9",
             false
           ],
           [
-            "Character 12",
+            "Character 10",
+            false
+          ],
+          [
+            "Character 14",
             false
           ],
           [
@@ -1029,7 +1030,11 @@
             false
           ],
           [
-            "Character 14",
+            "Character 12",
+            false
+          ],
+          [
+            "Character 11",
             false
           ]
         ],
@@ -1228,6 +1233,123 @@
         "type": "choice",
         "choices": [
           [
+            "auto",
+            "Auto - this PC (PST, UTC-8)"
+          ],
+          [
+            "UTC",
+            "UTC"
+          ],
+          [
+            "Pacific/Honolulu",
+            "Honolulu (HST, UTC-10)"
+          ],
+          [
+            "America/Anchorage",
+            "Anchorage (AKST, UTC-9)"
+          ],
+          [
+            "America/Los_Angeles",
+            "Los Angeles, Pacific (PST, UTC-8)"
+          ],
+          [
+            "America/Phoenix",
+            "Phoenix (MST, UTC-7)"
+          ],
+          [
+            "America/Denver",
+            "Denver, Mountain (MST, UTC-7)"
+          ],
+          [
+            "America/Chicago",
+            "Chicago, Central (CST, UTC-6)"
+          ],
+          [
+            "America/New_York",
+            "New York, Eastern (EST, UTC-5)"
+          ],
+          [
+            "America/Sao_Paulo",
+            "Sao Paulo (UTC-3)"
+          ],
+          [
+            "Europe/London",
+            "London (GMT, UTC)"
+          ],
+          [
+            "Europe/Paris",
+            "Paris, Berlin (CET, UTC+1)"
+          ],
+          [
+            "Europe/Moscow",
+            "Moscow (MSK, UTC+3)"
+          ],
+          [
+            "Asia/Dubai",
+            "Dubai (UTC+4)"
+          ],
+          [
+            "Asia/Kolkata",
+            "India (IST, UTC+5:30)"
+          ],
+          [
+            "Asia/Bangkok",
+            "Bangkok (UTC+7)"
+          ],
+          [
+            "Asia/Ho_Chi_Minh",
+            "Ho Chi Minh, Hanoi (UTC+7)"
+          ],
+          [
+            "Asia/Jakarta",
+            "Jakarta (WIB, UTC+7)"
+          ],
+          [
+            "Asia/Singapore",
+            "Singapore (UTC+8)"
+          ],
+          [
+            "Asia/Shanghai",
+            "China (CST, UTC+8)"
+          ],
+          [
+            "Asia/Taipei",
+            "Taipei (CST, UTC+8)"
+          ],
+          [
+            "Asia/Manila",
+            "Manila (PST, UTC+8)"
+          ],
+          [
+            "Asia/Seoul",
+            "Seoul (KST, UTC+9)"
+          ],
+          [
+            "Asia/Tokyo",
+            "Tokyo (JST, UTC+9)"
+          ],
+          [
+            "Australia/Sydney",
+            "Sydney (AEDT, UTC+11)"
+          ],
+          [
+            "Pacific/Auckland",
+            "Auckland (NZDT, UTC+13)"
+          ]
+        ],
+        "dropdown": true,
+        "id": "time_zone",
+        "label": "My time zone",
+        "heading": "Report time zone",
+        "default": "auto",
+        "depends_on": "",
+        "help": "Every time is shown in UTC and in this zone: 14:00 UTC (6:00 PST). Auto is this PC's own zone, daylight saving and all. The active hours and their schedules are set in it.",
+        "editable": true
+      },
+      {
+        "type": "choice",
+        "choices": [
+          [
             "utc",
             "UTC"
           ],
@@ -1378,51 +1500,51 @@
     "characters": [
       {
         "id": "id:1000001",
-        "name": "Character 9"
+        "name": "Character 15"
       },
       {
         "id": "id:1000002",
-        "name": "Character 10"
-      },
-      {
-        "id": "id:1000003",
         "name": "Character 1"
       },
       {
-        "id": "id:1000004",
+        "id": "id:1000003",
         "name": "Character 2"
       },
       {
-        "id": "id:1000005",
+        "id": "id:1000004",
         "name": "Character 3"
       },
       {
-        "id": "id:1000006",
+        "id": "id:1000005",
         "name": "Character 4"
       },
       {
-        "id": "id:1000007",
+        "id": "id:1000006",
         "name": "Character 5"
       },
       {
-        "id": "id:1000008",
+        "id": "id:1000007",
         "name": "Character 6"
       },
       {
-        "id": "id:1000009",
+        "id": "id:1000008",
         "name": "Character 7"
       },
       {
-        "id": "id:1000010",
+        "id": "id:1000009",
         "name": "Character 8"
       },
       {
+        "id": "id:1000010",
+        "name": "Character 9"
+      },
+      {
         "id": "id:1000011",
-        "name": "Character 11"
+        "name": "Character 10"
       },
       {
         "id": "id:1000012",
-        "name": "Character 12"
+        "name": "Character 14"
       },
       {
         "id": "id:1000013",
@@ -1430,7 +1552,11 @@
       },
       {
         "id": "id:1000014",
-        "name": "Character 14"
+        "name": "Character 12"
+      },
+      {
+        "id": "id:1000015",
+        "name": "Character 11"
       }
     ],
     "farm_resource": {

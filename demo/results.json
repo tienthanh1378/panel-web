@@ -1,8 +1,45 @@
 {
-  "contract": 11,
-  "at": 1795535696.3318775,
+  "contract": 12,
+  "at": 1795877170.9480495,
   "data": {
     "results": [
+      {
+        "id": "37b98a37-deee-440a-aa65-74d2582f4023",
+        "status": "applied",
+        "message": "",
+        "at": 1795832998.3032477,
+        "kind": "set_setting",
+        "args": {
+          "id": "characters",
+          "value": "all",
+          "seen": "chosen"
+        }
+      },
+      {
+        "id": "98efd3be-996c-4c54-b2f5-d389fa6d0429",
+        "status": "applied",
+        "message": "",
+        "at": 1795818378.5490677,
+        "kind": "set_option",
+        "args": {
+          "section": "high",
+          "task": "blacksmith",
+          "option": "material",
+          "value": "highest",
+          "seen": "bone"
+        }
+      },
+      {
+        "id": "75afee13-0ecb-45d5-afc7-105cc6fdc072",
+        "status": "applied",
+        "message": "",
+        "at": 1795736927.4249682,
+        "kind": "set_rally",
+        "args": {
+          "value": false,
+          "seen": true
+        }
+      },
       {
         "id": "e07bd8eb-4455-46d4-bfbc-b99feb8e9cf1",
         "status": "applied",
@@ -38,7 +75,7 @@
         "at": 1794932789.11032,
         "kind": "set_farm_resource",
         "args": {
-          "character": "id:1000013",
+          "character": "id:1000014",
           "value": "gold",
           "seen": ""
         }

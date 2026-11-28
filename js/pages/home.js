@@ -1,7 +1,7 @@
 // Home: where the PC is, and the run as the panel's Home has it - the dial
 // and the bar of the cycle's progress, the count tiles, a card per character,
 // the latest happenings.
-import { esc, amount, duration, minutesLeft, clockTime } from "../format.js";
+import { esc, amount, duration, minutesLeft, clockTime, clockReading, setZone, wallClock } from "../format.js";
 // contract 10: live.r4 (the R4 sweeps) and live.rally.off_at
 // contract 11: live.rally.ap and use_ap (the Action Points gauge)
 import { pcLine } from "../store.js";
@@ -43,13 +43,10 @@ function between(from, to) {
   return a === null || b === null ? null : (b - a + 86400) % 86400;
 }
 
-/** The PC's clock at the moment its file was built, taking the PC to be in
- *  this device's zone (the file holds only Unix seconds). */
+/** The PC's clock at the moment its file was built: the user's zone
+ *  (status.zone, contract 12), or this device's before a PC says. */
 function clockOf(unixSeconds) {
-  if (typeof unixSeconds !== "number") return null;
-  const d = new Date(unixSeconds * 1000);
-  const two = (n) => String(n).padStart(2, "0");
-  return `${two(d.getHours())}:${two(d.getMinutes())}:${two(d.getSeconds())}`;
+  return wallClock(unixSeconds);
 }
 
 /** The words for a task: the schema's, the run's own, or its id. */
@@ -403,10 +400,13 @@ function progress(live, mode) {
   return { dial, bar };
 }
 
-/** "Mon 09:46" / "09:46" on this device's clock, the day part small. */
+/** "14:00 UTC (6:00 PST)" (28 Nov), a day in front small, the user's zone
+ *  after it smaller. */
 function when(unixSeconds, now) {
-  const m = /^(?:(\w{3}) )?(\d\d:\d\d)$/.exec(clockTime(unixSeconds, now));
-  return m ? `${m[1] ? `<small class="next-day">${m[1]}</small> ` : ""}${m[2]}` : "";
+  const m = /^(?:(\w{3}) )?(\d\d:\d\d UTC)(?: \((.*)\))?$/.exec(clockTime(unixSeconds, now));
+  if (!m) return "";
+  return `${m[1] ? `<small class="next-day">${m[1]}</small> ` : ""}${m[2]}`
+    + (m[3] ? ` <small class="next-zone">(${esc(m[3])})</small>` : "");
 }
 
 const countdown = (unixSeconds, now) => {
@@ -456,6 +456,8 @@ function held(live, view) {
 }
 
 export function render(store, view, now) {
+  // Every time on the page in UTC and the user's zone (contract 12).
+  setZone(((store.state.files.status || {}).data || {}).zone);
   const live = dataOf(store, "live");
   const schema = dataOf(store, "schema");
   const { mode, text } = pcLine(store.state.files.status, now);
@@ -501,7 +503,7 @@ export function render(store, view, now) {
   const all = list(live.events);
   const shown = view.open && view.open.has("more:events") ? all : all.slice(0, EVENTS_SHOWN);
   const events = shown
-    .map((e) => `<li class="ev ev-${word(e.kind, "info")}"><time>${esc(hhmm(e.at))}</time> `
+    .map((e) => `<li class="ev ev-${word(e.kind, "info")}"><time>${esc(clockReading(hhmm(e.at), now))}</time> `
       + `<span class="ev-who">${esc(e.who)}</span> ${esc(e.text)}</li>`).join("");
 
   return header
