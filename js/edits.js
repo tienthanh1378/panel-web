@@ -50,6 +50,52 @@ export function currentValue(settings, kind, args = {}) {
   }
 }
 
+/** pc/settings.json with `value` where an edit of kind/args puts it - a copy. */
+export function withValue(settings, kind, args = {}, value) {
+  const s = JSON.parse(JSON.stringify(settings || {}));
+  const sec = (name) => {
+    s.sections = s.sections || {};
+    s.sections[name] = s.sections[name] || {};
+    return s.sections[name];
+  };
+  switch (kind) {
+    case "set_setting": (s.settings = s.settings || {})[args.id] = value; break;
+    case "set_often": (s.how_often = s.how_often || {})[args.task] = value; break;
+    case "set_tick": { const x = sec(args.section); (x.tasks = x.tasks || {})[args.task] = value; break; }
+    case "set_option": {
+      const x = sec(args.section);
+      x.params = x.params || {};
+      (x.params[args.task] = x.params[args.task] || {})[args.option] = value;
+      break;
+    }
+    case "set_same_as_high": sec("lower").same_as_high = value; break;
+    case "set_farm_resource": (s.farm_resources = s.farm_resources || {})[args.character] = value; break;
+    case "set_separate": { const x = sec("lower"); (x.separate = x.separate || {})[args.task] = value; break; }
+    case "set_rally": (s.rally = s.rally || {}).on = value; break;
+    default: break;
+  }
+  return s;
+}
+
+/** A change made on this device and not saved yet (28 Nov: "allow me to
+ *  change anything, then press Save"): {kind, args, value}, kept by target. */
+export const isDraft = (d) => Boolean(d && typeof d === "object" && typeof d.kind === "string" && "value" in d);
+
+/** pc/settings.json as this device shows it: with its drafts (a Map of
+ *  targetKey -> draft) put in, so a switch's options follow the switch. */
+export function drafted(settings, drafts) {
+  if (!settings || !(drafts instanceof Map) || !drafts.size) return settings;
+  let s = settings;
+  for (const d of drafts.values()) if (isDraft(d)) s = withValue(s, d.kind, d.args, d.value);
+  return s;
+}
+
+/** The draft value for a target, or undefined. */
+export function draftOf(view, key) {
+  const d = view && view.staged instanceof Map ? view.staged.get(key) : undefined;
+  return isDraft(d) ? d.value : undefined;
+}
+
 /** The edit file for a change, carrying the value the page was showing. */
 export function makeEdit(kind, args, settings, { id, now, device }) {
   if (!KINDS.includes(kind)) throw new Error(`not a kind of edit: ${kind}`);

@@ -1,7 +1,7 @@
 // Settings: the panel's groups in the panel's order, then what belongs to
 // this device alone.
 import { esc } from "../format.js";
-import { targetKey } from "../edits.js";
+import { draftOf, drafted, targetKey } from "../edits.js";
 import { control, groups } from "../fields.js";
 import { EMPTY, dataOf, plural, rejectedNotices, top } from "./parts.js";
 
@@ -114,7 +114,8 @@ function reload(store, canEdit) {
 
 export function render(store, view, now) {
   const schema = dataOf(store, "schema");
-  const settings = dataOf(store, "settings");
+  // As this device shows it: with the changes made here, not saved yet.
+  const settings = drafted(dataOf(store, "settings"), view.staged);
   const header = top("Settings", store, "settings", view, now) + rejectedNotices(store);
   if (!schema || !settings) return `${header}<div class="groups">${EMPTY}${device(view)}</div>`;
 
@@ -134,7 +135,7 @@ export function render(store, view, now) {
       return control(field, values[field.id], {
         kind: "set_setting", args, pending: store.pending(targetKey("set_setting", args)),
         enabled: canEdit && (!field.depends_on || values[field.depends_on] === true),
-        staged: view.staged instanceof Map ? view.staged.get(targetKey("set_setting", args)) : undefined,
+        staged: draftOf(view, targetKey("set_setting", args)),
       });
     }).join("")
     + (group.heading === "Characters" && Array.isArray(schema.characters) ? reload(store, canEdit) : "")

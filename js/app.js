@@ -8,6 +8,7 @@ import { coerce, fieldFor } from "./fields.js";
 import { EXPIRED_KEYS, SESSION_DAYS, leaveKeys, mayCheck, mayPoll, mayReload, safely, sessionOver } from "./shell.js";
 import { movePill, patch, settle, startWeather } from "./motion.js";
 import { setZone } from "./format.js";
+import { currentValue, isDraft, targetKey } from "./edits.js";
 import * as home from "./pages/home.js";
 import * as summary from "./pages/summary.js";
 import * as tasks from "./pages/tasks.js";
@@ -47,7 +48,8 @@ const view = {
   theme: THEMES.includes(keep.get("panel.theme")) ? keep.get("panel.theme") : "device",
   demo: false, connectError: "", repo: keep.get("panel.repo") || "",
   connected: false,
-  // Priority lists rearranged here and not sent yet, by target.
+  // Changes made here and not saved yet (28 Nov: every control, not only a
+  // priority list), by target: {kind, args, value}. Save sends them all.
   staged: new Map(),
 };
 let store = null;
@@ -102,6 +104,7 @@ function draw({ whole = false } = {}) {
     (name === "connect" ? connect.render(store, view, now()) : PAGES[name].render(store, view, now())));
   if (entering || whole) page.innerHTML = html;
   else patch(page, html);
+  drawSaveBar();
   if (entering) window.scrollTo(0, 0);
   for (const link of document.querySelectorAll("[data-nav]")) {
     if (link.dataset.nav === name) link.setAttribute("aria-current", "page");
@@ -230,8 +233,16 @@ function startDemo() {
   refresh();
 }
 
-/** Send one change, and show it pending, or say why it was not sent. */
-async function change(element, kind, args, raw) {
+/** What the PC has for a target now. */
+const pcValue = (kind, args) =>
+  currentValue(store && store.state.files.settings && store.state.files.settings.data, kind, args);
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+
+/** Keep one change on this device until Save (28 Nov: "allow me to change
+ *  anything, then press Save ... it's applying automatically but hard to
+ *  change its subtask or accidentally changes"). Back to what the PC has,
+ *  it is no change. A value the field refuses is said on its row. */
+function change(element, kind, args, raw) {
   const schema = store.state.files.schema && store.state.files.schema.data;
   const field = fieldFor(schema, kind, args);
   const result = field ? coerce(field.type, raw, field) : { error: "This cannot be changed here" };
@@ -244,26 +255,85 @@ async function change(element, kind, args, raw) {
     }
     return;
   }
-  try {
-    const sending = store.submit(kind, { ...args, value: result.value });
-    draw();
-    await sending;
-  } catch (error) {
-    toast(error && error.kind ? "Couldn't send the change. Nothing was changed." : (error && error.message) || "Not sent.");
-    draw({ whole: true });      // the control goes back to what the PC has
-    return false;
-  }
+  const key = targetKey(kind, args);
+  if (same(result.value, pcValue(kind, args))) view.staged.delete(key);
+  else view.staged.set(key, { kind, args, value: result.value });
   draw();
-  return true;
 }
 
-/** A priority list is rearranged here first and sent when it is right: every
- *  edit waits for the PC, and a list takes more than one move. */
+/** A priority list rearranged here: a draft like any other. */
 function stage(ol, list) {
-  const row = ol.closest(".row");
-  if (row && row.dataset.key) view.staged.set(row.dataset.key, list);
+  const edit = editOf(ol);
+  if (edit) change(ol, edit.kind, edit.args, list);
+}
+
+/** Drafts that need nothing any more: the PC has that value now, or an
+ *  edit for the target is already on its way. */
+function prune() {
+  if (!store) return;
+  for (const [key, draft] of view.staged) {
+    if (!isDraft(draft) || store.pending(key) || same(draft.value, pcValue(draft.kind, draft.args)))
+      view.staged.delete(key);
+  }
+}
+
+let saving = false;
+
+/** Save: every draft sent, one after another; one that could not be sent
+ *  stays a draft and is said. */
+async function saveAll() {
+  if (!store || saving) return;
+  saving = true;
+  drawSaveBar();
+  let failed = 0;
+  for (const [key, draft] of [...view.staged]) {
+    if (!isDraft(draft)) {
+      view.staged.delete(key);
+      continue;
+    }
+    try {
+      await store.submit(draft.kind, { ...draft.args, value: draft.value });
+      view.staged.delete(key);
+    } catch (error) {
+      failed += 1;
+      if (failed === 1)
+        toast(error && error.kind ? "Couldn't send a change. It is kept here - try Save again."
+          : (error && error.message) || "Not sent.");
+    }
+    draw();
+  }
+  saving = false;
   draw();
 }
+
+/** The bar along the foot of the page while something is not saved. */
+const saveBar = document.createElement("div");
+saveBar.className = "savebar";
+saveBar.hidden = true;
+saveBar.setAttribute("role", "region");
+saveBar.setAttribute("aria-label", "Changes not saved");
+document.body.appendChild(saveBar);
+
+function drawSaveBar() {
+  prune();
+  const count = view.staged.size;
+  const on = Boolean(store) && count > 0 && store.canEdit();
+  saveBar.hidden = !on;
+  document.body.classList.toggle("has-savebar", on);
+  if (!on) return;
+  const words = `${count} change${count === 1 ? "" : "s"} not saved`;
+  const html = `<span class="savebar-words">${saving ? "Saving\u2026" : words}</span>`
+    + `<button type="button" class="savebar-discard" data-discard-all${saving ? " disabled" : ""}>Discard</button>`
+    + `<button type="button" class="savebar-save" data-save-all${saving ? " disabled" : ""}>Save</button>`;
+  if (saveBar.innerHTML !== html) saveBar.innerHTML = html;
+}
+
+// Leaving with changes not saved asks first.
+window.addEventListener("beforeunload", (event) => {
+  if (!view.staged.size) return;
+  event.preventDefault();
+  event.returnValue = "";
+});
 
 /** The list a priority control is showing, as [[name, on], ...]. */
 const listOf = (ol) => [...ol.querySelectorAll("li")].map((li) =>
@@ -314,13 +384,16 @@ document.addEventListener("click", async (event) => {
     if (to < 0 || to >= list.length) return;
     [list[from], list[to]] = [list[to], list[from]];
     return stage(ol, list);
-  } else if ((hit = on("[data-send]")) || (hit = on("[data-reset]"))) {
+  } else if ((hit = on("[data-reset]"))) {
+    // Undo on a row: back to what the PC has.
     const row = hit.closest(".row");
-    const ol = row && row.querySelector("ol[data-kind]");
-    const edit = ol && editOf(ol);
-    if (!row || !edit) return;
-    if (hit.matches("[data-send]") && !(await change(ol, edit.kind, edit.args, listOf(ol)))) return;
+    if (!row) return;
     view.staged.delete(row.dataset.key);
+    return draw({ whole: true });
+  } else if (on("[data-save-all]")) return saveAll();
+  else if (on("[data-discard-all]")) {
+    view.staged.clear();
+    return draw({ whole: true });
   } else if (on("[data-disconnect]")) return leave();
   else if (on("[data-demo]")) return startDemo();
   else return;

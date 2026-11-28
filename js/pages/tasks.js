@@ -8,7 +8,7 @@
 // one card for both halls - "All halls" - and gives Lower Hall a switch and
 // options of its own only when its "Different for Lower Hall" is on.
 import { esc } from "../format.js";
-import { targetKey } from "../edits.js";
+import { draftOf, drafted, targetKey } from "../edits.js";
 import { control, groups } from "../fields.js";
 import { EMPTY, dataOf, pick, plural, rejectedNotices, top } from "./parts.js";
 
@@ -54,7 +54,8 @@ function perCharacter(store, schema, settings, canEdit, draw) {
  *  in one (the section is then "high"). */
 export function column(store, view, section, merged = false) {
   const schema = dataOf(store, "schema");
-  const settings = dataOf(store, "settings");
+  // As this device shows it: with the changes made here, not saved yet.
+  const settings = drafted(dataOf(store, "settings"), view.staged);
   if (!schema || !settings) return EMPTY;
   const canEdit = store.canEdit();
   const sections = settings.sections || {};
@@ -71,7 +72,7 @@ export function column(store, view, section, merged = false) {
   const draw = (field, value, kind, args, enabled, idTag = "") =>
     control(field, value, {
       kind, args, pending: store.pending(targetKey(kind, args)), enabled, idTag,
-      staged: view.staged instanceof Map ? view.staged.get(targetKey(kind, args)) : undefined,
+      staged: draftOf(view, targetKey(kind, args)),
     });
 
   /** The options of a task for one section. */
@@ -143,7 +144,7 @@ export function column(store, view, section, merged = false) {
 
 /** Join rally fort's switch (contract 8): its other options are the PC's,
  *  so only this - on or off, as its Save there does. */
-function rallySwitch(store, settings) {
+function rallySwitch(store, settings, view) {
   const rally = settings && settings.rally;
   if (!rally || typeof rally !== "object") return "";
   const who = rally.character ? `For ${rally.character}. ` : "Choose its character on the PC first. ";
@@ -151,12 +152,13 @@ function rallySwitch(store, settings) {
     { id: "rally", type: "flag", label: "Join rally fort",
       help: `${who}Its other options are set on the PC.` },
     rally.on === true, { kind: "set_rally", args: {}, pending: store.pending(targetKey("set_rally", {})),
+      staged: draftOf(view, targetKey("set_rally", {})),
       enabled: store.canEdit() && (rally.on === true || Boolean(rally.character)) })}</div>`;
 }
 
 export function render(store, view, now) {
   const schema = dataOf(store, "schema");
-  const settings = dataOf(store, "settings");
+  const settings = drafted(dataOf(store, "settings"), view.staged);
   const waiting = store.state.edits.length;
   const merged = Boolean(schema && settings && knowsSeparate(settings));
   // Merged: one list for both halls, so no chip for the second.
@@ -167,7 +169,7 @@ export function render(store, view, now) {
     + (sections.length ? `<div class="picks picks-top">${sections.map((s) =>
       pick("section", s.id, s.label, s.id === section)).join("")}</div>` : "");
   const header = top("Tasks", store, "settings", view, now, sub) + rejectedNotices(store)
-    + rallySwitch(store, settings);
+    + rallySwitch(store, settings, view);
   if (!schema || !settings) return header + EMPTY;
 
   if (section === SPECIAL)

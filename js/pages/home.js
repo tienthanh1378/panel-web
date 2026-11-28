@@ -7,6 +7,7 @@ import { esc, amount, duration, minutesLeft, clockTime, clockReading, setZone, w
 import { pcLine } from "../store.js";
 import { EMPTY, dataOf, top } from "./parts.js";
 import { control } from "../fields.js";
+import { draftOf, drafted } from "../edits.js";
 
 const WORD = { now: "Now", trouble: "Trouble", done: "Done", pending: "To come" };
 const RESOURCES = [["food", "Food"], ["wood", "Wood"], ["stone", "Stone"], ["gold", "Gold"]];
@@ -237,7 +238,7 @@ function apGauge(ap) {
 /** Join rally fort (contract 8): on Home only while it is on, as the panel's
  *  own Home has it - what it is doing, each march out on a rally, and its
  *  switch (off from here; on from Tasks). */
-function rallyCard(rally, store, now) {
+function rallyCard(rally, store, now, view = {}) {
   if (!rally || typeof rally !== "object") return "";
   const until = typeof rally.until === "number" ? rally.until : null;
   const phase = String(rally.phase || "");
@@ -260,10 +261,11 @@ function rallyCard(rally, store, now) {
   const offAt = typeof rally.off_at === "number" ? rally.off_at : null;
   const off = offAt && offAt - now > 0
     ? `<p class="rally-off">Turns itself off at ${esc(clockTime(offAt, now))} · ${ticking(offAt, now, "now")} left</p>` : "";
-  const settings = dataOf(store, "settings") || {};
+  const settings = drafted(dataOf(store, "settings"), view.staged) || {};
   const on = Boolean((settings.rally || {}).on);
   const toggle = control({ id: "rally", type: "flag", label: "On" }, on, {
-    kind: "set_rally", args: {}, pending: store.pending("rally"), enabled: store.canEdit() });
+    kind: "set_rally", args: {}, pending: store.pending("rally"), enabled: store.canEdit(),
+    staged: draftOf(view, "rally") });
   return `<section class="card rally"><div class="rally-head"><span class="rally-flag" aria-hidden="true"></span>`
     + `<h2>Join rally fort</h2><span class="rally-who">${esc(rally.character)}</span>`
     + `<span class="rally-count">${marches.length}/${number(rally.max) || 1}</span></div>`
@@ -507,7 +509,7 @@ export function render(store, view, now) {
       + `<span class="ev-who">${esc(e.who)}</span> ${esc(e.text)}</li>`).join("");
 
   return header
-    + rallyCard(live.rally, store, now)
+    + rallyCard(live.rally, store, now, view)
     + `<div class="tiles tiles-home">${tiles}</div>`
     + held(live, view)
     + needs(live, view, label)

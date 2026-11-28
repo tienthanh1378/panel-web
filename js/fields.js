@@ -101,9 +101,9 @@ export function groups(fields) {
 
 /** One row: the label, the control, and what is pending on it.
  *  opts: {kind, args, pending, enabled, idTag, staged}. idTag tells two
- *  controls for the same target apart when a page draws both. staged is a
- *  priority list rearranged on this device and not sent yet: a list takes
- *  several moves to put right, and each edit waits for the PC. */
+ *  controls for the same target apart when a page draws both. staged is the
+ *  value changed on this device and not saved yet (28 Nov: any control, not
+ *  only a priority list) - the page's Save sends them all at once. */
 export function control(field, value, { kind, args, pending = null, enabled = true, idTag = "", staged }) {
   const key = targetKey(kind, args);
   const id = `f-${`${key} ${idTag}`.trim().replace(/[^\w]+/g, "-")}`;
@@ -113,7 +113,7 @@ export function control(field, value, { kind, args, pending = null, enabled = tr
     ? ` data-kind="${esc(kind)}" data-args="${esc(JSON.stringify(args))}" data-type="${esc(field.type)}"`
     : "";
   const off = live ? "" : " disabled";
-  const working = live && field.type === "priority" && Array.isArray(staged);
+  const working = live && staged !== undefined && (field.type !== "priority" || Array.isArray(staged));
   const current = pending ? pending.args.value : working ? staged : value;
   const label = esc(field.prefix ? `${field.prefix} ${field.label}` : field.label);
 
@@ -157,8 +157,8 @@ export function control(field, value, { kind, args, pending = null, enabled = tr
     note = `<p class="row-note"><span class="chip pending-chip">Pending</span> Was ${esc(shown(field, pending.args.seen))}. `
       + `<button type="button" class="link" data-cancel="${esc(pending.id)}">Cancel</button></p>`;
   else if (working)
-    note = '<p class="row-note">Not sent yet. <button type="button" class="link" data-send>Send</button> '
-      + '<button type="button" class="link" data-reset>Reset</button></p>';
+    note = '<p class="row-note"><span class="chip draft-chip">Not saved</span> '
+      + '<button type="button" class="link" data-reset>Undo</button></p>';
   const help = field.help ? `<p class="row-help">${esc(field.help)}</p>` : "";
   const classes = ["row", `row-${esc(field.type)}`, pending ? "pending" : "", working ? "staged" : "", live ? "" : "off"]
     .filter(Boolean).join(" ");
