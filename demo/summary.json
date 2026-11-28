@@ -1,6 +1,6 @@
 {
   "contract": 12,
-  "at": 1795877170.9480495,
+  "at": 1795878273.6452222,
   "data": {
     "zone": "utc",
     "today": "2026-11-28",
@@ -9,14 +9,14 @@
         "day": "2026-11-28",
         "cycles": 3,
         "gained": {
-          "food": 103930000.0,
-          "wood": 105110000.0,
-          "stone": 16159999.999999996,
-          "gold": 27830000.0
+          "food": 105720000.0,
+          "wood": 107050000.0,
+          "stone": 28559999.999999996,
+          "gold": 39660000.0
         },
         "research": 0,
-        "training": 50,
-        "seconds": 7139.7999999999865,
+        "training": 54,
+        "seconds": 8008.699999999984,
         "cycle_seconds": 8389.199999999988,
         "characters": [
           {
@@ -45,6 +45,31 @@
             "total": 103200000.0
           },
           {
+            "name": "Character 6",
+            "gained": {
+              "food": 90000.0,
+              "wood": 900000.0,
+              "stone": 12700000.0,
+              "gold": 5200000.0
+            },
+            "research": 0,
+            "training": 2,
+            "seconds": 499.69999999999527,
+            "total": 18890000.0
+          },
+          {
+            "name": "Character 4",
+            "gained": {
+              "food": 800000.0,
+              "stone": 13500000.0,
+              "gold": 530000.0
+            },
+            "research": 0,
+            "training": 2,
+            "seconds": 523.5999999999967,
+            "total": 14830000.0
+          },
+          {
             "name": "Character 3",
             "gained": {
               "food": 130000.0,
@@ -58,24 +83,16 @@
             "total": 11120000.0
           },
           {
-            "name": "Character 4",
+            "name": "Character 5",
             "gained": {
-              "stone": 7500000.0
+              "wood": 900000.0,
+              "stone": 700000.0,
+              "gold": 5600000.0
             },
             "research": 0,
             "training": 2,
-            "seconds": 437.1999999999989,
-            "total": 7500000.0
-          },
-          {
-            "name": "Character 6",
-            "gained": {
-              "stone": 7300000.0
-            },
-            "research": 0,
-            "training": 2,
-            "seconds": 327.99999999999454,
-            "total": 7300000.0
+            "seconds": 476.40000000001055,
+            "total": 7200000.0
           },
           {
             "name": "Character 14",
@@ -98,6 +115,17 @@
             "total": 3300000.0
           },
           {
+            "name": "Character 7",
+            "gained": {
+              "food": 400000.0,
+              "wood": 2800000.0
+            },
+            "research": 0,
+            "training": 11,
+            "seconds": 598.4000000000033,
+            "total": 3200000.0
+          },
+          {
             "name": "Character 11",
             "gained": {
               "food": 2800000.0,
@@ -109,24 +137,17 @@
             "total": 3100000.0
           },
           {
-            "name": "Character 7",
-            "gained": {
-              "wood": 2800000.0
-            },
-            "research": 0,
-            "training": 9,
-            "seconds": 407.9000000000033,
-            "total": 2800000.0
-          },
-          {
             "name": "Character 8",
             "gained": {
-              "wood": 510000.0
+              "food": 500000.0,
+              "wood": 650000.0,
+              "stone": 300000.0,
+              "gold": 500000.0
             },
             "research": 0,
-            "training": 4,
-            "seconds": 368.90000000000873,
-            "total": 510000.0
+            "training": 6,
+            "seconds": 511.10000000000946,
+            "total": 1950000.0
           },
           {
             "name": "Character 10",
@@ -149,19 +170,11 @@
             "total": 330000.0
           },
           {
-            "name": "Character 5",
-            "gained": {},
-            "research": 0,
-            "training": 2,
-            "seconds": 327.300000000012,
-            "total": 0
-          },
-          {
             "name": "Character 9",
             "gained": {},
             "research": 0,
             "training": 4,
-            "seconds": 324.2999999999938,
+            "seconds": 453.2999999999938,
             "total": 0
           }
         ]
