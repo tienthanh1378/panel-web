@@ -1,6 +1,6 @@
 {
-  "contract": 12,
-  "at": 1795878273.6452222,
+  "contract": 13,
+  "at": 1795886028.2185435,
   "data": {
     "sections": [
       {
@@ -28,6 +28,12 @@
       {
         "id": "farm",
         "label": "Farming"
+      }
+    ],
+    "special_tabs": [
+      {
+        "id": "attack",
+        "label": "Attack"
       }
     ],
     "tasks": [
@@ -638,7 +644,8 @@
             "default": 19,
             "depends_on": "",
             "help": "Claimed at the end of the UTC day, when the day's objectives are done: not before this hour (UTC). 19 leaves five hours - room for at least one cycle of three and a half.",
-            "editable": true
+            "editable": true,
+            "inline": true
           }
         ]
       },
@@ -742,7 +749,8 @@
             "default": 0,
             "depends_on": "r4_at_a",
             "help": "The UTC hour of this return - 0 UTC is the start of the day's 20,000 credit.",
-            "editable": true
+            "editable": true,
+            "inline": true
           },
           {
             "type": "flag",
@@ -766,7 +774,8 @@
             "default": 12,
             "depends_on": "r4_at_b",
             "help": "The UTC hour of the second extra return.",
-            "editable": true
+            "editable": true,
+            "inline": true
           },
           {
             "type": "flag",
@@ -790,7 +799,8 @@
             "default": 14,
             "depends_on": "r4_hold",
             "help": "When the hold starts, on the UTC clock. It ends at 0 UTC.",
-            "editable": true
+            "editable": true,
+            "inline": true
           }
         ]
       },
@@ -877,12 +887,29 @@
       {
         "id": "assist_resources",
         "label": "Assist resources",
-        "description": "Sends resources to another city: ASSIST on the city at the coordinates below, one bar dragged all the way right, Transport - and again, until that resource runs out. Runs alone, on the current character only.",
+        "description": "Sends resources to another city: ASSIST on a character's city or the city at the coordinates below, one bar dragged all the way right, Transport - and again, until that resource runs out. Runs alone, on the current character only.",
         "tab": "special",
         "feature": "",
         "excludes": [],
         "often": false,
         "params": [
+          {
+            "type": "choice",
+            "choices": [
+              [
+                "place",
+                "The coordinates below"
+              ]
+            ],
+            "dropdown": true,
+            "id": "send_to",
+            "label": "Send to",
+            "heading": "City",
+            "default": "place",
+            "depends_on": "",
+            "help": "A character's city - where it was last seen: every cycle notes each character's city when it goes to the map - or the coordinates below. The city must be in your alliance for the game to offer ASSIST.",
+            "editable": true
+          },
           {
             "type": "choice",
             "choices": [
@@ -913,7 +940,306 @@
             "heading": "Send which",
             "default": "highest",
             "depends_on": "",
-            "help": "Which bar to fill. 'Highest one' fills whichever you hold most of, read again before every transport, and goes on to the next when that one runs out. A resource counts as run out when a full drag loads less than 1,000,000.",
+            "help": "Which bar to fill. 'Highest one' fills whichever you hold most of, read again before every transport, and goes on to the next when that one runs out, until all four have. A resource counts as run out when its counter is under 10M, or a full drag loads less than 10M and less than the loads before it.",
+            "editable": true
+          },
+          {
+            "type": "choice",
+            "choices": [
+              [
+                "none",
+                "No"
+              ],
+              [
+                "some",
+                "Enough to free the slots below"
+              ],
+              [
+                "all",
+                "All gathering marches"
+              ]
+            ],
+            "dropdown": false,
+            "id": "return_troops",
+            "label": "Call troops home first",
+            "heading": "Before starting",
+            "default": "none",
+            "depends_on": "",
+            "help": "Every transport is a march. 'All gathering marches' calls every gathering march home before the first transport; 'Enough to free' calls back only as many as it takes for the number of slots below to be free (a march already coming home counts as free). Only marches that say Gathering are called back - never a rally or a garrison.",
+            "editable": true
+          },
+          {
+            "type": "number",
+            "min": 1,
+            "max": 5,
+            "picker": "",
+            "prefix": "Free",
+            "id": "free_slots",
+            "label": "Slots to free",
+            "heading": "Before starting",
+            "default": 2,
+            "depends_on": "",
+            "help": "With 'Enough to free': how many march slots should be free when the transports start - 2 of a 5-march queue leaves 3 gathering.",
+            "editable": true
+          }
+        ]
+      },
+      {
+        "id": "rally_fort",
+        "label": "Join rally fort",
+        "description": "Joins Barbarian Fort rallies in the wait between cycles, inside a daily window, with the character and marches chosen here.",
+        "tab": "special",
+        "special_tab": "attack",
+        "switch": "set_rally",
+        "feature": "Alliance",
+        "excludes": [
+          "assist_resources"
+        ],
+        "often": false,
+        "params": [
+          {
+            "type": "choice",
+            "choices": [
+              [
+                "",
+                "Choose a character"
+              ],
+              [
+                "id:1000001",
+                "Character 15"
+              ],
+              [
+                "id:1000002",
+                "Character 1"
+              ],
+              [
+                "id:1000003",
+                "Character 2"
+              ],
+              [
+                "id:1000004",
+                "Character 3"
+              ],
+              [
+                "id:1000005",
+                "Character 4"
+              ],
+              [
+                "id:1000006",
+                "Character 5"
+              ],
+              [
+                "id:1000007",
+                "Character 6"
+              ],
+              [
+                "id:1000008",
+                "Character 7"
+              ],
+              [
+                "id:1000009",
+                "Character 8"
+              ],
+              [
+                "id:1000010",
+                "Character 9"
+              ],
+              [
+                "id:1000011",
+                "Character 10"
+              ],
+              [
+                "id:1000012",
+                "Character 11"
+              ],
+              [
+                "id:1000013",
+                "Character 12"
+              ],
+              [
+                "id:1000014",
+                "Character 13"
+              ],
+              [
+                "id:1000015",
+                "Character 14"
+              ]
+            ],
+            "dropdown": true,
+            "id": "character",
+            "label": "Character",
+            "heading": "Character",
+            "default": "",
+            "depends_on": "",
+            "help": "Who joins the rallies. The panel fills the list with the characters it knows.",
+            "editable": true
+          },
+          {
+            "type": "number",
+            "min": 1,
+            "max": 5,
+            "picker": "{n} at a time",
+            "prefix": "",
+            "id": "marches",
+            "label": "Join with up to",
+            "heading": "Marches",
+            "default": 1,
+            "depends_on": "",
+            "help": "How many rallies may have one of this character's marches in them at once. Join sends whichever troops the game puts in: no march preset is picked.",
+            "editable": true
+          },
+          {
+            "type": "flag",
+            "id": "recall",
+            "label": "Recall a gathering march when every march is out",
+            "heading": "Marches",
+            "default": true,
+            "depends_on": "",
+            "help": "When every march is out, a march that is only gathering is called back to join the rally.",
+            "editable": true
+          },
+          {
+            "type": "flag",
+            "id": "use_ap",
+            "label": "Use AP items when Action Points run short",
+            "heading": "Action Points",
+            "default": false,
+            "depends_on": "",
+            "help": "When a join costs more Action Points than are left, the free daily recovery (500) is claimed first, then AP items from the bag are used (the smallest first) until there are enough. Off: only the free daily recovery is claimed; after that, no more joins until AP has refilled by itself. Items bought with gems are never used.",
+            "editable": true
+          },
+          {
+            "type": "flag",
+            "id": "km_limit",
+            "label": "Only rallies within",
+            "heading": "Distance",
+            "default": false,
+            "depends_on": "",
+            "help": "",
+            "editable": true
+          },
+          {
+            "type": "number",
+            "min": 1,
+            "max": 500,
+            "picker": "",
+            "prefix": "",
+            "id": "km",
+            "label": "km",
+            "heading": "Distance",
+            "default": 50,
+            "depends_on": "km_limit",
+            "help": "Rallies farther than this from the city are left.",
+            "editable": true
+          },
+          {
+            "type": "flag",
+            "id": "hours",
+            "label": "Only between these times",
+            "heading": "Time of day",
+            "default": true,
+            "depends_on": "",
+            "help": "Join rallies only between these times, on the local clock. Off: in every wait between cycles, any time of day.",
+            "editable": true
+          },
+          {
+            "type": "number",
+            "min": 0,
+            "max": 23,
+            "picker": "{n:02d}",
+            "prefix": "From",
+            "inline": true,
+            "id": "start_hour",
+            "label": "h",
+            "heading": "Time of day",
+            "default": 8,
+            "depends_on": "hours",
+            "help": "When joining starts, on the local clock.",
+            "editable": true
+          },
+          {
+            "type": "number",
+            "min": 0,
+            "max": 59,
+            "picker": "{n:02d}",
+            "prefix": "",
+            "inline": true,
+            "id": "start_minute",
+            "label": "min",
+            "heading": "Time of day",
+            "default": 0,
+            "depends_on": "hours",
+            "help": "When joining starts, on the local clock.",
+            "editable": true
+          },
+          {
+            "type": "number",
+            "min": 0,
+            "max": 23,
+            "picker": "{n:02d}",
+            "prefix": "Until",
+            "inline": true,
+            "id": "end_hour",
+            "label": "h",
+            "heading": "Time of day",
+            "default": 23,
+            "depends_on": "hours",
+            "help": "When joining stops. Earlier than the start means over midnight.",
+            "editable": true
+          },
+          {
+            "type": "number",
+            "min": 0,
+            "max": 59,
+            "picker": "{n:02d}",
+            "prefix": "",
+            "inline": true,
+            "id": "end_minute",
+            "label": "min",
+            "heading": "Time of day",
+            "default": 0,
+            "depends_on": "hours",
+            "help": "When joining stops. Earlier than the start means over midnight.",
+            "editable": true
+          },
+          {
+            "type": "flag",
+            "id": "auto_off",
+            "label": "Turn itself off after",
+            "heading": "Switch off",
+            "default": false,
+            "depends_on": "",
+            "help": "Each time Join rally fort is switched on, it switches itself off again once this time has passed - as if turned off by hand.",
+            "editable": true
+          },
+          {
+            "type": "number",
+            "min": 0,
+            "max": 24,
+            "picker": "{n}",
+            "prefix": "",
+            "inline": true,
+            "id": "auto_off_hours",
+            "label": "h",
+            "heading": "Switch off",
+            "default": 1,
+            "depends_on": "auto_off",
+            "help": "How long after it is switched on.",
+            "editable": true
+          },
+          {
+            "type": "number",
+            "min": 0,
+            "max": 59,
+            "picker": "{n:02d}",
+            "prefix": "",
+            "inline": true,
+            "id": "auto_off_minutes",
+            "label": "min",
+            "heading": "Switch off",
+            "default": 0,
+            "depends_on": "auto_off",
+            "help": "How long after it is switched on. With 0 h, at least 5 minutes.",
             "editable": true
           }
         ]
@@ -963,10 +1289,10 @@
           "Character 8",
           "Character 9",
           "Character 10",
-          "Character 14",
-          "Character 13",
+          "Character 11",
           "Character 12",
-          "Character 11"
+          "Character 13",
+          "Character 14"
         ],
         "ordered": false,
         "when": {
@@ -1022,11 +1348,7 @@
             false
           ],
           [
-            "Character 14",
-            false
-          ],
-          [
-            "Character 13",
+            "Character 11",
             false
           ],
           [
@@ -1034,7 +1356,11 @@
             false
           ],
           [
-            "Character 11",
+            "Character 13",
+            false
+          ],
+          [
+            "Character 14",
             false
           ]
         ],
@@ -1064,7 +1390,8 @@
         "default": 3,
         "depends_on": "repeat",
         "help": "Shortest gap between runs. Each cycle waits a random time between this and the maximum.",
-        "editable": true
+        "editable": true,
+        "inline": true
       },
       {
         "type": "number",
@@ -1078,7 +1405,8 @@
         "default": 30,
         "depends_on": "repeat",
         "help": "Shortest gap between runs.",
-        "editable": true
+        "editable": true,
+        "inline": true
       },
       {
         "type": "number",
@@ -1092,7 +1420,8 @@
         "default": 4,
         "depends_on": "repeat",
         "help": "Longest gap between runs. A fresh wait is drawn for every cycle, so the schedule is never the same twice.",
-        "editable": true
+        "editable": true,
+        "inline": true
       },
       {
         "type": "number",
@@ -1106,7 +1435,8 @@
         "default": 30,
         "depends_on": "repeat",
         "help": "Longest gap between runs.",
-        "editable": true
+        "editable": true,
+        "inline": true
       },
       {
         "type": "flag",
@@ -1130,7 +1460,8 @@
         "default": 8,
         "depends_on": "start_at",
         "help": "When the panel may start working, on the local clock.",
-        "editable": true
+        "editable": true,
+        "inline": true
       },
       {
         "type": "number",
@@ -1144,7 +1475,8 @@
         "default": 0,
         "depends_on": "start_at",
         "help": "When the panel may start working, on the local clock.",
-        "editable": true
+        "editable": true,
+        "inline": true
       },
       {
         "type": "flag",
@@ -1168,7 +1500,8 @@
         "default": 23,
         "depends_on": "end_at",
         "help": "When it stops, on the local clock.",
-        "editable": true
+        "editable": true,
+        "inline": true
       },
       {
         "type": "number",
@@ -1182,7 +1515,8 @@
         "default": 0,
         "depends_on": "end_at",
         "help": "When it stops, on the local clock.",
-        "editable": true
+        "editable": true,
+        "inline": true
       },
       {
         "type": "choice",
@@ -1544,19 +1878,19 @@
       },
       {
         "id": "id:1000012",
-        "name": "Character 14"
+        "name": "Character 11"
       },
       {
         "id": "id:1000013",
-        "name": "Character 13"
-      },
-      {
-        "id": "id:1000014",
         "name": "Character 12"
       },
       {
+        "id": "id:1000014",
+        "name": "Character 13"
+      },
+      {
         "id": "id:1000015",
-        "name": "Character 11"
+        "name": "Character 14"
       }
     ],
     "farm_resource": {

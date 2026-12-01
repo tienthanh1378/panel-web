@@ -19,7 +19,10 @@ function listOf(field, value) {
   return items.map((name) => [name, false]);
 }
 
-const picked = (field, n) => (field.picker ? String(field.picker).replace("{n}", n) : String(n));
+// "{n}", or "{n:02d}" for two digits (a timer's "08"), as the PC's own format has it.
+const picked = (field, n) => (field.picker
+  ? String(field.picker).replace(/\{n(?::0(\d)d)?\}/g, (_, width) => String(n).padStart(Number(width || 0), "0"))
+  : String(n));
 
 /** A value as its control reads: "on", a choice's label, a picked number,
  *  the ticked names of a list. */

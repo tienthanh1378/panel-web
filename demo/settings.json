@@ -1,9 +1,9 @@
 {
-  "contract": 12,
-  "at": 1795878273.6452222,
+  "contract": 13,
+  "at": 1795886028.2185435,
   "data": {
     "settings": {
-      "characters": "chosen",
+      "characters": "all",
       "chosen_characters": [
         [
           "Character 15",
@@ -50,11 +50,7 @@
           true
         ],
         [
-          "Character 14",
-          true
-        ],
-        [
-          "Character 13",
+          "Character 11",
           true
         ],
         [
@@ -62,7 +58,11 @@
           true
         ],
         [
-          "Character 11",
+          "Character 13",
+          true
+        ],
+        [
+          "Character 14",
           true
         ]
       ],
@@ -500,11 +500,31 @@
       },
       "special": {
         "tasks": {
-          "assist_resources": false
+          "assist_resources": false,
+          "rally_fort": true
         },
         "params": {
           "assist_resources": {
-            "resource": "highest"
+            "send_to": "place",
+            "resource": "highest",
+            "return_troops": "none",
+            "free_slots": 2
+          },
+          "rally_fort": {
+            "character": "id:1000012",
+            "marches": 2,
+            "recall": true,
+            "use_ap": true,
+            "km_limit": false,
+            "km": 50,
+            "hours": true,
+            "start_hour": 8,
+            "start_minute": 0,
+            "end_hour": 23,
+            "end_minute": 0,
+            "auto_off": true,
+            "auto_off_hours": 2,
+            "auto_off_minutes": 30
           }
         }
       }
@@ -516,7 +536,7 @@
     },
     "rally": {
       "on": true,
-      "character": "Character 14"
+      "character": "Character 11"
     }
   }
 }
