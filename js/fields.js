@@ -35,6 +35,7 @@ export function shown(field, value) {
       return choice ? String(choice[1]) : String(value);
     }
     case "number": return picked(field, value);
+    case "text": return value === "" ? "none" : String(value);
     case "priority": {
       const ticked = listOf(field, value).filter(([, on]) => on).map(([name]) => name);
       return ticked.length ? ticked.join(", ") : "none";
@@ -54,6 +55,12 @@ export function coerce(type, raw, field) {
       if (!/^-?\d+$/.test(text)) return { error: `A whole number, ${range}` };
       const number = Number(text);
       return number >= field.min && number <= field.max ? { value: number } : { error: range };
+    }
+    case "text": {
+      const text = String(raw ?? "").trim();
+      if (/\s/.test(text)) return { error: "No spaces" };
+      return text.length <= field.maxlength
+        ? { value: text } : { error: `At most ${field.maxlength} characters` };
     }
     case "choice":
       return (field.choices || []).some(([v]) => v === raw)
@@ -142,6 +149,10 @@ export function control(field, value, { kind, args, pending = null, enabled = tr
       }
       break;
     }
+    case "text":
+      // As typed: a phone must not capitalise or correct a code.
+      body = `<input id="${id}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="${esc(field.maxlength)}" value="${esc(current)}"${edit}${off}>`;
+      break;
     case "priority": {
       const list = listOf(field, current);
       body = `<ol id="${id}" class="priority"${edit}>${list.map(([name, on], i) =>
